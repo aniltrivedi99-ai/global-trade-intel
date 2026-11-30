@@ -1,126 +1,60 @@
-# Automatic Google Search Console Sitemap Submission
+# GTI Google Search Discovery and Indexing — No Additional Cloud Billing
 
-## What this automation does
+## Purpose
 
-When a PASS article is committed to `main` in `src/data/articles.ts`, GitHub Actions:
+GTI's publishing process should make every successfully published Insights article discoverable to Google without requiring Anil to submit an individual URL each week or activate a paid Google Cloud billing account.
 
-1. Waits for the Vercel production page and regenerated sitemap to contain the new article.
-2. Confirms that `robots.txt` still references `https://www.globaltradeintell.com/sitemap.xml`.
-3. Authenticates to Google through GitHub Actions Workload Identity Federation (OIDC).
-4. Calls the Google Search Console Sitemaps API to submit the existing sitemap URL again.
-5. Reads the sitemap record back and logs Google's recorded submission/download dates and error counts.
+This workflow provides automatic sitemap-based discovery and indexing-status monitoring. It does not and cannot guarantee that Google will crawl or index every article.
 
-This is automatic sitemap notification, not a request to Google's restricted Indexing API. Sitemap submission is a hint: Google decides when to crawl and whether to index each URL. It does not guarantee indexing.
+## Existing website setup
 
-## One-time setup required
+- Website: https://www.globaltradeintell.com
+- Sitemap: https://www.globaltradeintell.com/sitemap.xml
+- robots.txt: https://www.globaltradeintell.com/robots.txt
+- Repository: aniltrivedi99-ai/global-trade-intel
+- Production branch: main
+- Article data: src/data/articles.ts
+- Sitemap generation: scripts/prerender.mjs
 
-The workflow is committed and will trigger on article-data changes, but it remains safely inactive until the Google Cloud identity and Search Console permission are configured once. It requires no long-lived service-account private key.
+The production build regenerates the sitemap from the current article records and includes each article URL and its last-modified date. The stable sitemap URL is already submitted in Google Search Console. The site's robots.txt references the same sitemap URL.
 
-### 1. Create or select a Google Cloud project
+When an article passes GTI's integrity gate and is deployed successfully, the build therefore updates the sitemap automatically. Google can retrieve the updated sitemap through its already-known sitemap URL and robots.txt discovery. No new Google Cloud project, API enablement, service account, Workload Identity Federation setup, GitHub Actions variable, service-account key or billing account is required for this existing discovery route.
 
-Use a Google Cloud project that you control. Set its ID in your terminal:
+## Post-publication checks
 
-```bash
-export PROJECT_ID="YOUR_GOOGLE_CLOUD_PROJECT_ID"
-export SERVICE_ACCOUNT_ID="gti-gsc-sitemap-bot"
-export POOL_ID="gti-github-actions"
-export PROVIDER_ID="gti-global-trade-intel"
-export REPOSITORY="aniltrivedi99-ai/global-trade-intel"
-```
+For every successfully deployed article:
 
-Enable the APIs required for Search Console API access and Workload Identity Federation:
+1. Verify that the public article URL returns HTTP 200 and has the expected canonical URL and indexable content.
+2. Verify that https://www.globaltradeintell.com/sitemap.xml returns HTTP 200 and contains the new article URL with the correct lastmod date.
+3. Verify that https://www.globaltradeintell.com/robots.txt still references the stable sitemap URL.
+4. Use the connected IndexGlow Google URL Inspection integration, when available, to inspect the exact article URL. Record Google's coverage state, indexing state, Google-selected canonical, last crawl time and any reported issue.
+5. Use the connected IndexGlow sitemap status report to read Google's last-submitted and last-downloaded timestamps and any sitemap errors or warnings.
+6. If Google reports that the URL is unknown or not indexed, report that state accurately and continue monitoring. Do not claim indexing merely because the page is live or listed in the sitemap.
 
-```bash
-gcloud services enable searchconsole.googleapis.com iam.googleapis.com iamcredentials.googleapis.com sts.googleapis.com --project="$PROJECT_ID"
-```
+These are read-only monitoring checks. Do not attempt to call an unavailable IndexGlow write action or claim a sitemap/API submission that was not confirmed by a successful tool result.
 
-Create the dedicated service account:
+## Google crawling and indexing limitations
 
-```bash
-gcloud iam service-accounts create "$SERVICE_ACCOUNT_ID" \
-  --project="$PROJECT_ID" \
-  --display-name="GTI Search Console Sitemap Automation"
-```
+- A sitemap is a discovery signal, not a guarantee that Google will crawl or index every listed URL.
+- Google controls crawl timing and indexing decisions. New pages may take several days or longer to be discovered and evaluated.
+- The Google Indexing API is not available for ordinary GTI Insights articles; it is limited to eligible job-posting and livestream pages.
+- Do not request manual indexing of each article as a routine weekly task.
+- Do not resubmit the same stable sitemap on every publication merely to try to accelerate crawling. Keep its contents, lastmod data, public accessibility and robots.txt reference correct.
+- If Google identifies a material technical or indexing issue, diagnose the specific issue before proposing a change. Never promise instant or guaranteed indexing.
 
-Get the project number and service-account email:
+## Billing and security
 
-```bash
-export PROJECT_NUMBER="$(gcloud projects describe "$PROJECT_ID" --format='value(projectNumber)')"
-export SERVICE_ACCOUNT_EMAIL="$SERVICE_ACCOUNT_ID@$PROJECT_ID.iam.gserviceaccount.com"
-```
+This workflow intentionally avoids requiring GTI to link a Cloud Billing account or activate a free trial. The Google Search Console API itself is free of charge, but Google Cloud projects without an active billing account may be unable to use Google Cloud services, including otherwise free services. Do not ask Anil to enable billing, add a payment method, start a free trial, create a service-account key or configure a paid cloud resource for this sitemap-discovery process.
 
-### 2. Configure GitHub Workload Identity Federation
+## Completion report
 
-Create a workload identity pool:
+Report:
+- Article URL and publication date
+- Successful HTTP response and canonical verification
+- Sitemap inclusion and lastmod verification
+- robots.txt sitemap reference
+- Actual Google URL Inspection state, when available
+- Actual Google sitemap status and last download date, when available
+- Any crawl/indexing limitations or issue requiring attention
 
-```bash
-gcloud iam workload-identity-pools create "$POOL_ID" \
-  --project="$PROJECT_ID" \
-  --location="global" \
-  --display-name="GTI GitHub Actions"
-```
-
-Create an OIDC provider restricted to this repository and the production branch:
-
-```bash
-gcloud iam workload-identity-pools providers create-oidc "$PROVIDER_ID" \
-  --project="$PROJECT_ID" \
-  --location="global" \
-  --workload-identity-pool="$POOL_ID" \
-  --display-name="GTI production repository" \
-  --issuer-uri="https://token.actions.githubusercontent.com" \
-  --attribute-mapping="google.subject=assertion.sub,attribute.repository=assertion.repository,attribute.ref=assertion.ref" \
-  --attribute-condition="assertion.repository == '$REPOSITORY' && assertion.ref == 'refs/heads/main'"
-```
-
-Allow only this repository identity to impersonate the dedicated service account:
-
-```bash
-gcloud iam service-accounts add-iam-policy-binding "$SERVICE_ACCOUNT_EMAIL" \
-  --project="$PROJECT_ID" \
-  --role="roles/iam.workloadIdentityUser" \
-  --member="principalSet://iam.googleapis.com/projects/$PROJECT_NUMBER/locations/global/workloadIdentityPools/$POOL_ID/attribute.repository/$REPOSITORY"
-```
-
-The provider condition limits accepted GitHub tokens to the `main` branch. Do not grant this service account broad project roles; its Google-side access is controlled by its Search Console property permission.
-
-### 3. Give the service account access to the GTI Search Console property
-
-Open [Google Search Console](https://search.google.com/search-console), select the exact property:
-
-`https://www.globaltradeintell.com/`
-
-Go to **Settings → Users and permissions → Add user**. Add the value of `SERVICE_ACCOUNT_EMAIL` and grant **Full** permission. Do not grant ownership or broader Google Cloud roles unless independently required.
-
-### 4. Add two GitHub repository Actions variables
-
-Open the repository:
-
-[GitHub repository settings](https://github.com/aniltrivedi99-ai/global-trade-intel/settings/variables/actions)
-
-Under **Actions → Variables**, create:
-
-| Variable name | Value |
-|---|---|
-| `GCPWORKLOADIDENTITYPROVIDER` | `projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/gti-github-actions/providers/gti-global-trade-intel` |
-| `GSCSERVICEACCOUNTEMAIL` | `gti-gsc-sitemap-bot@PROJECT_ID.iam.gserviceaccount.com` |
-
-Replace `PROJECT_NUMBER` and `PROJECT_ID` with the values from your project. These identifiers are not private keys, so repository Actions variables are sufficient.
-
-### 5. Test the workflow once
-
-After saving both variables and granting the Search Console permission, open:
-
-[GitHub Actions – Submit GTI sitemap to Google Search Console](https://github.com/aniltrivedi99-ai/global-trade-intel/actions/workflows/submit-gsc-sitemap.yml)
-
-Run **Submit published sitemap → Run workflow**. A successful run should show that the production sitemap was checked, Google's Search Console API accepted the sitemap submission, and the sitemap record was read back.
-
-Every subsequent commit that changes `src/data/articles.ts` on `main` will trigger the same workflow automatically, after the production page and sitemap are available.
-
-## Security and limitations
-
-- The workflow uses short-lived GitHub OIDC credentials through Workload Identity Federation. It does not store a service-account JSON private key in GitHub.
-- The workflow requests only the `https://www.googleapis.com/auth/webmasters` OAuth scope for Search Console API operations.
-- It does not use Google's Indexing API, submit individual editorial URLs to that restricted API, or claim guaranteed/instant indexing.
-- A successful sitemap API response confirms submission acceptance, not sitemap download, page crawl, indexing or ranking.
-- If the configuration variables are missing, the workflow logs a warning and skips the submission. It does not silently claim success.
+Distinguish successful website publication and sitemap discovery from actual Google crawling and indexing.
