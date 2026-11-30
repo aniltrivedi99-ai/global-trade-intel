@@ -433,4 +433,144 @@ export const articles: Article[] = [
       },
     ],
   },
+
+  {
+    slug: "verify-overseas-buyer-before-exporting",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    imageAlt: "Export compliance checklist with pen and coffee under warm lamp light",
+    title: "Before You Ship: 7 Checks to Verify an Overseas Buyer",
+    excerpt: "A new export enquiry is only the starting point. Use seven evidence-led checks to confirm the buyer's legal identity, ownership, operating footprint, transaction profile and payment capacity before you commit production or ship goods.",
+    category: "Compliance",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "5 min",
+    seoTitle: "How to Verify an Overseas Buyer Before Exporting | GTI",
+    seoDescription: "Use seven practical checks to verify a foreign buyer, assess ownership, screen relevant sanctions and reduce payment risk before accepting an export order.",
+    searchKeywords: [
+      "how to verify an overseas buyer",
+      "foreign buyer due diligence",
+      "export buyer verification checklist",
+      "international buyer KYC checks",
+      "sanctions screening for exporters",
+      "overseas buyer credit risk",
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        id: "verify-overseas-buyer-legal-identity",
+        heading: "1. Verify the buyer's legal identity",
+        paragraphs: [
+          "A signed purchase order and a polished website do not establish that an overseas buyer is genuine or creditworthy. Before committing production, shipment or open-account terms, verify the legal entity and the transaction. This is a general commercial checklist, not a substitute for product-specific export-control, sanctions or local-law advice.",
+          "Request the buyer’s full registered name, company number, jurisdiction, registered and operating addresses, tax or VAT number where applicable, website, corporate email and authorised signatory. Record the payer’s bank-account name, product, quantity, destination, end-user, intended end-use and intermediaries. Match details across the enquiry, purchase order, contract, shipping instructions and payment documents."
+        ]
+      },
+      {
+        id: "verify-company-registry-beneficial-ownership",
+        heading: "2. Check the registry and trace ownership",
+        paragraphs: [
+          "Search the official company registry. Check active status, filing history, officers, address, accounts and beneficial-ownership information where available. FATF Recommendation 24 calls for adequate, accurate and up-to-date beneficial-ownership information, but public access differs by country. Treat registry data as a starting point: Companies House says information filed by companies is not verified by the registry."
+        ]
+      },
+      {
+        id: "corroborate-overseas-buyer-operations",
+        heading: "3. Corroborate the operating footprint",
+        paragraphs: [
+          "Corroborate the buyer’s operations independently. Check its corporate domain and email, call a number obtained independently, and compare its stated business with its products, facilities, staff, licences and import capability. Seek trade references and, where appropriate, a bank reference or independent credit report. Trade.gov identifies sparse information and mismatched email domains as possible warning signs; one indicator alone does not prove fraud."
+        ]
+      },
+      {
+        id: "screen-buyer-sanctions-goods-destination",
+        heading: "4. Screen the parties, goods and route",
+        paragraphs: [
+          "Screen the buyer, parent, beneficial owners and relevant transaction parties—including end-user, intermediaries, banks and freight parties—against lists applicable to the transaction. Assess the goods, destination, end-use and route too. The UN Consolidated List covers UN Security Council measures, not every national or regional restriction. OFAC lists and U.S. BIS rules have their own jurisdictional scope. A name alert is not automatically a confirmed match: compare identifiers and escalate unresolved similarities."
+        ]
+      },
+      {
+        id: "test-export-order-red-flags",
+        heading: "5. Test whether the order makes commercial sense",
+        paragraphs: [
+          "Investigate unusual quantities, specifications inconsistent with the buyer’s business, unexplained third-country routing, refusal to identify the end-user, unrelated payers, personal bank accounts, sudden bank-detail changes or requests to misstate origin or value. For transactions subject to the U.S. Export Administration Regulations, BIS guidance says relevant red flags should be investigated, not ignored."
+        ]
+      },
+      {
+        id: "assess-overseas-buyer-credit-risk",
+        heading: "6. Assess payment capacity and exposure",
+        paragraphs: [
+          "Assess payment capacity using available financial statements, credit information, trade references and credit insurance. Set a first-order exposure limit and choose payment terms proportionate to the evidence and risk. A registry entry or clear sanctions-list search does not establish creditworthiness or guarantee payment."
+        ]
+      },
+      {
+        id: "document-and-refresh-buyer-due-diligence",
+        heading: "7. Record the decision and refresh checks",
+        paragraphs: [
+          "Keep an evidence file recording checks, sources, dates, gaps, decision-maker and approved limits. Refresh checks before shipment and when ownership, payer, destination, route or end-user changes. Pause and escalate material inconsistencies or possible sanctions matches. GTI’s Buyer Verification & Commercial Due Diligence service can help assemble and assess a documented counterparty review before a commercial commitment."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "What information should I request from a new overseas buyer?",
+        answer: "Start with the buyer’s full legal name, company registration number and jurisdiction, registered and operating addresses, authorised signatory, corporate contact details, proposed payer, product and quantity, destination, end-user, intended end-use and any intermediaries. The exact documents depend on the country, product and transaction risk."
+      },
+      {
+        question: "Does an active company-registry entry prove that a buyer is genuine and creditworthy?",
+        answer: "No. A registry can help confirm that a legal entity is recorded and show filed information, but it does not by itself prove current operations, beneficial ownership, purchasing authority or ability to pay. Some registries expressly state that they do not verify the accuracy of company-submitted information."
+      },
+      {
+        question: "Which sanctions lists should exporters screen?",
+        answer: "Screen against the lists and restrictions applicable to the exporter, goods, destination, parties, route and any relevant financial or jurisdictional nexus. The UN Consolidated List covers UN Security Council measures; national and regional lists, such as OFAC lists, have separate scope. A single list is not a universal clearance."
+      },
+      {
+        question: "Does a clean sanctions search mean it is safe to ship?",
+        answer: "No. Sanctions screening is only one part of due diligence. You must also assess the buyer, ownership, end-user, end-use, product classification, destination, route, payment risk and any applicable export-control or licensing requirements."
+      },
+      {
+        question: "When should buyer checks be repeated?",
+        answer: "Refresh checks before shipment and when there is a material change in ownership, payer, end-user, destination, routing, product or transaction structure. For ongoing accounts, set a risk-based review cycle and retain dated evidence of each review."
+      }
+    ],
+    sources: [
+      {
+        label: "U.S. International Trade Administration — Company and Partner Risk",
+        url: "https://www.trade.gov/company-and-partner-risk"
+      },
+      {
+        label: "U.S. International Trade Administration — Commercial Service Tips on Background Checks",
+        url: "https://www.trade.gov/feature-article/commercial-service-tips-background-checks"
+      },
+      {
+        label: "Financial Action Task Force — Guidance on Beneficial Ownership of Legal Persons (Recommendation 24, 10 March 2023)",
+        url: "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-Beneficial-Ownership-Legal-Persons.html"
+      },
+      {
+        label: "Companies House — Official disclaimer on company-register information and verification",
+        url: "https://resources.companieshouse.gov.uk/disclaimer.shtml"
+      },
+      {
+        label: "United Nations Security Council — Consolidated List (current version updated 20 November 2026)",
+        url: "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+      },
+      {
+        label: "U.S. Treasury OFAC — Sanctions List Service",
+        url: "https://ofac.treasury.gov/sanctions-list-service"
+      },
+      {
+        label: "U.S. Bureau of Industry and Security — Export Administration Regulations, Part 732 and Supplement No. 3: Know Your Customer Guidance and Red Flags (current through 29 November 2026)",
+        url: "https://media.bis.gov/regulations/ear/732"
+      },
+      {
+        label: "GTI related guide — Export Compliance Checklist for New Exporters",
+        url: "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+      },
+      {
+        label: "GTI service — Buyer Verification & Commercial Due Diligence",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
 ];
