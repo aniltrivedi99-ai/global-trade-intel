@@ -102,8 +102,8 @@ Under **Actions → Variables**, create:
 
 | Variable name | Value |
 |---|---|
-| `GCP_WORKLOAD_IDENTITY_PROVIDER` | `projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/gti-github-actions/providers/gti-global-trade-intel` |
-| `GSC_SERVICE_ACCOUNT_EMAIL` | `gti-gsc-sitemap-bot@PROJECT_ID.iam.gserviceaccount.com` |
+| `GCPWORKLOADIDENTITYPROVIDER` | `projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/gti-github-actions/providers/gti-global-trade-intel` |
+| `GSCSERVICEACCOUNTEMAIL` | `gti-gsc-sitemap-bot@PROJECT_ID.iam.gserviceaccount.com` |
 
 Replace `PROJECT_NUMBER` and `PROJECT_ID` with the values from your project. These identifiers are not private keys, so repository Actions variables are sufficient.
 
