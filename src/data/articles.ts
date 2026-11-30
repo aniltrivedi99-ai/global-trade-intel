@@ -1279,8 +1279,7 @@ export const articles: Article[] = [
         "url": "https://www.globaltradeintell.com/services"
       }
     ]
-  }
-
+  },
   {
     slug: "canada-canned-vegetable-safeguard-indian-exporters-2026",
     image: __complianceChecklistImg__,
