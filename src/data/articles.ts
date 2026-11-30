@@ -1280,4 +1280,719 @@ export const articles: Article[] = [
       }
     ]
   }
+
+  {
+    slug: "canada-canned-vegetable-safeguard-indian-exporters-2026",
+    image: __complianceChecklistImg__,
+    imageAvif: __complianceChecklistAvif__,
+    imageWebp: __complianceChecklistWebp__,
+    imageAlt: "Export compliance checklist, paperwork and pen on a warm-lit desk",
+    title: "Canada’s Canned Vegetable Safeguard Starts 1 December: What Indian Exporters Must Check",
+    excerpt: "Canada’s final safeguard introduces a tariff-rate quota for specified canned vegetables from 1 December 2026. Indian-origin products are not listed in the developing-country exclusion, so exporters and Canadian importers should confirm product scope, origin and shipment-specific permits before dispatch.",
+    category: "Trade Policy",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "6 min",
+    seoTitle: "Canada Canned Vegetable Safeguard 2026: India Exporter Guide | GTI",
+    seoDescription: "Understand Canada’s 1 December 2026 canned vegetable safeguard, 13 million kg first-year quota, shipment permits, 50% above-quota surtax and India’s origin position.",
+    searchKeywords: [
+      "Canada canned vegetable safeguard 2026",
+      "Indian canned vegetable exports to Canada",
+      "Canada canned vegetables tariff-rate quota",
+      "CBSA Customs Notice 26-30",
+      "Canada shipment-specific import permit",
+      "canned chickpeas safeguard Canada"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "canada-safeguard-start-date",
+        "heading": "What changes from 1 December 2026?",
+        "paragraphs": [
+          "Canada’s final safeguard on specified canned vegetable imports takes effect on 1 December 2026 and is scheduled to run through 17 June 2029. It replaces the provisional safeguard that applied from 19 June to 30 November 2026. The final measure is a tariff-rate quota (TRQ): covered imports admitted within the available quota under a valid shipment-specific permit are not subject to the safeguard surtax; imports without the required permit are treated as over-quota and face the applicable surtax.",
+          "For the first year, the total quota is 13 million kilograms. The above-quota surtax is 50% in the first period, with the rate scheduled to decline over later periods. This is a safeguard measure on the covered goods, not a general 50% duty on every vegetable product entering Canada."
+        ]
+      },
+      {
+        "id": "canada-covered-products-origin",
+        "heading": "Which products and origins are covered?",
+        "paragraphs": [
+          "The order covers specified canned corn, peas, green beans, wax beans, peas-and-carrots mixes, mixed vegetables, and canned white, black, red and pinto beans, as well as canned chickpeas, when classified under the tariff items listed in the order. The measure applies across retail, food-service, industrial and bulk packaging. It concerns vegetables packed in metal cans; vegetables in glass jars are excluded. Fresh, dried and frozen vegetables, certain meals in which vegetables are not the primary component, and specified substantially altered products are also outside the measure.",
+          "The order excludes certain named trade partners and developing countries or territories listed in Appendix B to CBSA Customs Notice 26-30. India does not appear in that Appendix B list. Indian exporters of covered products should therefore not assume that the developing-country exclusion protects their goods. Origin must be determined under the applicable Canadian origin rules; transshipment alone does not change origin."
+        ]
+      },
+      {
+        "id": "canada-trq-permit-process",
+        "heading": "How the quota and permit process works",
+        "paragraphs": [
+          "Global Affairs Canada administers shipment-specific import permits through its import-control system, while CBSA administers the surtax and customs accounting. Portions of the first-year quota are reserved for the United States, the European Union and Thailand; the remaining quantity is available to other origins subject to the measure. Importers should confirm the relevant sub-period allocation and permit before the shipment is dispatched, not assume that quota space will remain available at arrival.",
+          "CBSA Notice 26-30 specifies separate safeguard codes for covered goods entered with a valid permit and those entered without one. Importers and brokers should use the correct code and customs-accounting treatment. The notice also explains that, for some shipments imported before 1 December, the relevant accounting date may affect which safeguard rate applies."
+        ]
+      },
+      {
+        "id": "canada-exporter-action-checklist",
+        "heading": "What Indian exporters should do now",
+        "paragraphs": [
+          "Map each SKU to the Canadian tariff classification and compare the product’s physical form, packaging and composition with the order’s exact scope. Obtain written confirmation from the Canadian importer that a shipment-specific permit is available for the relevant quota period. Confirm country of origin, the available quota balance, the applicable safeguard code and who bears any surtax under the contract and delivery terms. Rework landed-cost calculations before issuing or renewing quotations.",
+          "GTI can help organise product-classification, origin and trade-compliance checks for a Canada-bound shipment. The existing export compliance checklist and GTI services page are included in further reading."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "Does the 50% safeguard apply to every canned vegetable imported into Canada?",
+        "answer": "No. It applies to the specified canned vegetable products and tariff classifications in the order. Glass-jar products, fresh, dried or frozen vegetables and several other defined categories are excluded."
+      },
+      {
+        "question": "Are Indian-origin canned chickpeas exempt as developing-country goods?",
+        "answer": "India is not listed in Appendix B to CBSA Customs Notice 26-30. Indian exporters should not assume the developing-country exclusion applies. Confirm the product classification and origin against the order and customs notice."
+      },
+      {
+        "question": "How can a Canadian importer avoid the above-quota surtax?",
+        "answer": "The importer must obtain a valid shipment-specific permit from Global Affairs Canada and ensure the goods are accounted for within the applicable quota allocation and sub-period."
+      },
+      {
+        "question": "Does the measure apply to shipments already in transit on 1 December?",
+        "answer": "The statutory order includes a specific in-transit exception. The importer should check the exact transit conditions and supporting evidence in SOR/2026-135 and CBSA Notice 26-30 before relying on it."
+      }
+    ],
+    sources: [
+      {
+        "label": "CBSA Customs Notice 26-30 — Final safeguard measure and product, origin and permit rules",
+        "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-30-eng.html"
+      },
+      {
+        "label": "Department of Finance Canada — Final safeguard measure on canned vegetables, 25 November 2026",
+        "url": "https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html"
+      },
+      {
+        "label": "Global Affairs Canada — Notice to Importers No. 1171, effective 1 December 2026",
+        "url": "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1171.aspx?lang=eng"
+      },
+      {
+        "label": "Certain Canned Vegetable Goods Surtax Order, SOR/2026-135 — Exceptions and in-transit provision",
+        "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2026-135/section-2.html"
+      },
+      {
+        "label": "GTI related guide — Export Compliance Checklist for New Exporters",
+        "url": "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+      },
+      {
+        "label": "GTI services — Trade compliance and export-import advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
+  {
+    slug: "canada-indonesia-cepa-entry-into-force-2026",
+    image: __emergingMarketsImg__,
+    imageAvif: __emergingMarketsAvif__,
+    imageWebp: __emergingMarketsWebp__,
+    imageAlt: "World trade map and business planning materials on a desk",
+    title: "Canada–Indonesia CEPA Takes Effect 1 December: Tariff and Origin Checks for Exporters",
+    excerpt: "Eligible Indonesian-origin goods receive Canada’s Indonesia Tariff treatment from 1 December 2026. Indian exporters competing in Canada should compare product-level tariff treatment while all businesses verify origin, classification and the agreement’s rules before claiming preferences.",
+    category: "Market Trends",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "5 min",
+    seoTitle: "Canada–Indonesia CEPA 2026: Tariffs, Origin and Export Impact | GTI",
+    seoDescription: "Canada–Indonesia CEPA takes effect on 1 December 2026. Learn how IDT tariff code 36, product schedules and rules of origin affect exporters and Canadian importers.",
+    searchKeywords: [
+      "Canada Indonesia CEPA 2026",
+      "Indonesia Tariff IDT code 36",
+      "Canada preferential tariff Indonesia",
+      "Canada Indonesia rules of origin",
+      "Canadian import tariff schedule 2026",
+      "Indian exporters competing in Canada"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "canada-indonesia-cepa-entry-date",
+        "heading": "What changes on 1 December 2026?",
+        "paragraphs": [
+          "The Canada–Indonesia Comprehensive Economic Partnership Agreement (CEPA) enters into force on 1 December 2026. CBSA Customs Notice 26-29 confirms that eligible Indonesian-origin goods imported into Canada receive Indonesia Tariff treatment from that date. The Canadian Customs Tariff identifies this treatment as IDT, code 36, and the updated tariff publication reflects the applicable rates across tariff items in Chapters 1 to 99.",
+          "This is a preferential tariff framework, not a blanket zero-duty announcement. The actual rate depends on the Canadian tariff item and the applicable staging in Canada’s schedule. Some lines may receive immediate reductions while others follow staged reductions or retain duties."
+        ]
+      },
+      {
+        "id": "canada-indonesia-product-rate-check",
+        "heading": "Check the tariff line, not just the agreement headline",
+        "paragraphs": [
+          "Exporters and importers should use the 2026 Canadian tariff and the CEPA tariff schedule to compare the normal treatment with the IDT rate for the precise product. Classification at the Canadian tariff-item level matters: a broad commercial description or an HS heading alone may not identify the applicable preference. The CBSA notice also reminds importers that they may seek a ruling where there is doubt about origin, classification or value for duty.",
+          "The agreement’s tariff-reduction schedule states that year-one reductions take effect on the date the agreement enters into force; subsequent annual stages take effect on 1 January of each following year. A product’s exact concession should therefore be read from the relevant schedule rather than inferred from a summary of the agreement."
+        ]
+      },
+      {
+        "id": "canada-indonesia-origin-documentation",
+        "heading": "Preferential treatment depends on origin",
+        "paragraphs": [
+          "Goods must satisfy the CEPA rules of origin to qualify for IDT treatment. Shipping a product through Indonesia, invoicing it from an Indonesian trader or carrying out minor handling there does not by itself make the goods Indonesian-origin. The exporter and importer should identify the product-specific origin rule, determine whether the goods are wholly obtained or sufficiently produced under the relevant rule, and retain the records needed to support the claim.",
+          "Before claiming preference, confirm the agreement’s origin procedures and certification requirements, the correct tariff classification, the applicable rate and the evidence that the importer must hold. Where inputs come from third countries, retain supplier declarations and production records that support the origin analysis."
+        ]
+      },
+      {
+        "id": "canada-indonesia-india-exporter-implications",
+        "heading": "What Indian exporters should review",
+        "paragraphs": [
+          "For Indian suppliers competing with Indonesian products in Canada, the agreement may change relative landed costs on specific tariff lines. It does not automatically make Indonesian products more competitive across every sector, and it does not create a new preference for Indian-origin goods. The commercial effect must be tested product by product against the Canadian tariff, freight, specifications, origin compliance and supplier pricing.",
+          "Indian exporters should identify products where Indonesia is a direct competitor, compare the new IDT rate with the tariff treatment applicable to India, and discuss any sourcing or price changes with Canadian buyers. GTI can assist with product-level tariff comparisons, origin-document checks and export-market readiness; see the related ASEAN FTA guide and GTI services in further reading."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "When does the Canada–Indonesia CEPA enter into force?",
+        "answer": "The agreement enters into force on 1 December 2026. CBSA Customs Notice 26-29 confirms Indonesia Tariff treatment for eligible Indonesian-origin goods from that date."
+      },
+      {
+        "question": "Does every Indonesian product enter Canada duty-free from 1 December?",
+        "answer": "No. The applicable rate depends on the Canadian tariff item and the CEPA tariff schedule. Some reductions are staged, and origin requirements must be met."
+      },
+      {
+        "question": "What is Canada’s IDT tariff treatment code?",
+        "answer": "CBSA identifies the Indonesia Tariff as IDT, code 36, in the Canadian Customs Tariff."
+      },
+      {
+        "question": "Can goods shipped through Indonesia automatically claim CEPA preference?",
+        "answer": "No. The product must meet the applicable CEPA rule of origin and the importer must retain the required evidence and origin documentation."
+      }
+    ],
+    sources: [
+      {
+        "label": "CBSA Customs Notice 26-29 — Indonesia Tariff treatment from 1 December 2026",
+        "url": "https://www.cbsa.gc.ca/publications/cn-ad/cn26-29-eng.html"
+      },
+      {
+        "label": "Global Affairs Canada — Canada–Indonesia CEPA status and agreement resources",
+        "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/index.aspx?lang=eng"
+      },
+      {
+        "label": "Global Affairs Canada — Full text of the Canada–Indonesia CEPA, including tariff schedules",
+        "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/text-texte.aspx?lang=eng"
+      },
+      {
+        "label": "Indonesia Ministry of Trade — Indonesia–Canada CEPA and implementation resources",
+        "url": "https://ditjenppi.kemendag.go.id/bilateral/amerika/kanada"
+      },
+      {
+        "label": "GTI related guide — ASEAN Free Trade Agreements: Opportunities for Exporters",
+        "url": "https://www.globaltradeintell.com/insights/asean-free-trade-agreements"
+      },
+      {
+        "label": "GTI services — Market-entry and trade-compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
+  {
+    slug: "ustr-brazil-section-301-sugar-aircraft-proposal-2026",
+    image: __complianceChecklistImg__,
+    imageAvif: __complianceChecklistAvif__,
+    imageWebp: __complianceChecklistWebp__,
+    imageAlt: "Trade compliance checklist and export documents on a business desk",
+    title: "USTR’s Brazil Section 301 Proposal: Why Sugar and Aircraft Exporters Should Watch",
+    excerpt: "A separate U.S. Section 301 proceeding proposes changes to duties on certain sugar products and finished aircraft linked to Brazil. The sugar proposal is framed on a non-discriminatory basis, so exporters from other origins should also assess potential exposure if it is adopted.",
+    category: "Trade Policy",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "5 min",
+    seoTitle: "Brazil Section 301 Proposal 2026: Sugar and Aircraft Tariffs | GTI",
+    seoDescription: "USTR’s separate Brazil Section 301 proposal covers certain sugar imports and finished aircraft. Review the proposal status, consultation dates and possible implications for other sugar origins.",
+    searchKeywords: [
+      "Brazil Section 301 proposal November 2026",
+      "USTR Brazil sugar tariff proposal",
+      "US tariff proposal sugar imports 2026",
+      "finished aircraft 10 percent USTR",
+      "Section 301 consultation December 2026",
+      "Indian sugar exporters US market"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "brazil-section301-separate-proceeding",
+        "heading": "A separate Section 301 proceeding—not the 14-economy investigation",
+        "paragraphs": [
+          "On 25 November 2026, the Office of the United States Trade Representative (USTR) invited public comment on proposed modifications to the existing Section 301 action concerning Brazil. This is separate from USTR’s 25 November determinations and proposals covering 14 economies, including India. The two proceedings have different investigation histories, products, proposed actions and consultation dates; they should not be combined when assessing a shipment.",
+          "The background matters. The United States imposed a 25% Section 301 tariff on certain Brazilian goods in July 2026, subject to the exclusions then specified. The new notice proposes changes to the treatment of certain sugar products and finished aircraft. No new effective date for these proposed modifications is established in the notice."
+        ]
+      },
+      {
+        "id": "brazil-sugar-proposal-scope",
+        "heading": "What USTR is proposing for sugar and aircraft",
+        "paragraphs": [
+          "For certain raw and refined sugar products, USTR proposes replacing the existing 25% ad valorem Section 301 tariff with an additional specific tariff. The proposal is framed on a non-discriminatory basis. USTR explains that sugar is fungible and that a Brazil-only measure could be undermined if Brazilian supply were redirected through other sugar-producing origins. If adopted as proposed, the measure could therefore affect relevant sugar imports from origins beyond Brazil, subject to the final tariff description and exclusions.",
+          "For finished aircraft from Brazil, USTR proposes terminating the current exemption and applying a 10% ad valorem Section 301 duty. The proposal concerns finished aircraft; it should not be extended by assumption to every aircraft component, part or aerospace product. Importers must match the final legal tariff lines and product descriptions if the proposal advances."
+        ]
+      },
+      {
+        "id": "brazil-section301-consultation-dates",
+        "heading": "Consultation dates and current legal status",
+        "paragraphs": [
+          "The proposal is open for public comment. Requests to appear at the hearing, together with a summary of testimony, are due by 7 December 2026. Written comments are due by 30 December 2026. USTR has scheduled the public hearing for 14 January 2027. These are consultation milestones, not tariff commencement dates.",
+          "Businesses should distinguish the existing July 2026 duties on specified Brazilian goods from the new sugar and aircraft modifications, which remain proposals. Do not add a proposed specific sugar duty or the proposed aircraft rate to a current landed-cost calculation as though it were already in force."
+        ]
+      },
+      {
+        "id": "brazil-proposal-exporter-actions",
+        "heading": "What exporters and U.S. importers should do",
+        "paragraphs": [
+          "Sugar exporters from India and other origins should ask U.S. importers to monitor the proposed non-discriminatory sugar treatment, identify the relevant U.S. tariff lines and model scenarios separately from current duties. Brazilian sugar suppliers and aircraft manufacturers should examine the product scope and consider whether to provide evidence during the consultation. Importers should retain origin and classification records and avoid assuming that routing through a third country changes origin.",
+          "GTI already has a separate guide to the 14-economy Section 301 proposal. This Brazil proceeding is distinct, but both demonstrate why exporters should maintain product-level tariff and origin registers. GTI can help organise classification, origin and customs-compliance information before commercial pricing decisions."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "Are the proposed Brazil Section 301 changes already in force?",
+        "answer": "No. The November 25 notice invites public comments on proposed modifications. It does not establish a commencement date for the sugar or finished-aircraft proposals."
+      },
+      {
+        "question": "Could the proposed sugar tariff affect Indian-origin sugar?",
+        "answer": "The proposal is described as non-discriminatory. If adopted in that form, it could cover relevant sugar imports from origins beyond Brazil. The final tariff lines, rate and exclusions must be checked in the enacted measure."
+      },
+      {
+        "question": "What tariff is proposed for finished aircraft from Brazil?",
+        "answer": "USTR proposes removing the existing exemption and applying a 10% ad valorem Section 301 duty to finished aircraft imports from Brazil."
+      },
+      {
+        "question": "What are the consultation deadlines?",
+        "answer": "Requests to appear at the hearing with a testimony summary are due 7 December 2026; written comments are due 30 December 2026; and the hearing is scheduled for 14 January 2027."
+      }
+    ],
+    sources: [
+      {
+        "label": "USTR — Proposed modifications to the Section 301 action regarding Brazil, 25 November 2026",
+        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
+      },
+      {
+        "label": "Federal Register — Proposed modification of the Brazil Section 301 action, 30 November 2026 (FR Doc. 2026-24231)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24231.htm"
+      },
+      {
+        "label": "United States Code — Trade Act of 1974, Section 307 (19 U.S.C. § 2417), authority to modify Section 301 actions",
+        "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title19-section2417&num=0&edition=prelim"
+      },
+      {
+        "label": "GTI related article — U.S. Section 301 Proposals: India and 13 Other Economies",
+        "url": "https://www.globaltradeintell.com/insights/us-section-301-proposed-tariffs-india-14-economies-2026"
+      },
+      {
+        "label": "GTI services — Trade compliance and export-import advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
+  {
+    slug: "japan-antidumping-duties-steel-bpa-potassium-hydroxide-2026",
+    image: __complianceChecklistImg__,
+    imageAvif: __complianceChecklistAvif__,
+    imageWebp: __complianceChecklistWebp__,
+    imageAlt: "Trade compliance papers and checklist on a warm-lit desk",
+    title: "Japan Confirms New Trade Remedies on Steel and BPA, Extends Potassium Hydroxide Duties",
+    excerpt: "Japan has confirmed definitive anti-dumping duties on specified Korean and Chinese galvanized steel and on Korean and Taiwanese Bisphenol A from 3 December 2026. It has also decided to extend duties on Korean and Chinese potassium hydroxide, with the final Cabinet Order scheduled for publication on 2 December.",
+    category: "Trade Policy",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "6 min",
+    seoTitle: "Japan Anti-Dumping Duties 2026: Steel, BPA and KOH | GTI",
+    seoDescription: "Review Japan’s December 2026 anti-dumping measures on galvanized steel and BPA, plus the extension of potassium hydroxide duties by country of origin.",
+    searchKeywords: [
+      "Japan anti-dumping duties December 2026",
+      "Japan galvanized steel duty Korea China",
+      "Japan Bisphenol A anti-dumping Taiwan Korea",
+      "Japan potassium hydroxide duty extension",
+      "Japan trade remedy exporters 2026",
+      "Indian chemical exporters Japan"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "japan-trade-remedy-december-2026",
+        "heading": "Three separate trade-remedy decisions announced on 27 November",
+        "paragraphs": [
+          "Japan’s Ministry of Finance announced three Cabinet decisions on 27 November 2026. Two introduce definitive anti-dumping duties from 3 December on specified products from named origins. The third extends the taxable period for existing anti-dumping duties on potassium hydroxide from South Korea and China. These are origin-specific trade remedies, not general duties on the same products from every country.",
+          "Importers should distinguish the product descriptions and country-of-origin conditions in each decision. A product’s commercial name or supplier address alone is not enough to establish whether a measure applies."
+        ]
+      },
+      {
+        "id": "japan-galvanized-steel-duty",
+        "heading": "Hot-dipped galvanized steel: definitive duties on Korea and China",
+        "paragraphs": [
+          "Japan will impose definitive anti-dumping duties on hot-dipped galvanized steel coil, sheet and strip originating in South Korea and mainland China, excluding Hong Kong and Macao. The duties are scheduled to apply from 3 December 2026 through 2 December 2031. The rates remain within the 29.2% to 55.3% range, depending on the exporter, matching the provisional rates imposed during the investigation.",
+          "The product is used in construction and manufacturing, including guardrails, housing, fencing and electrical-appliance components. Japanese buyers and customs brokers should match the product’s technical description and origin to the Cabinet Order and exporter-specific rate rather than relying only on a broad steel category."
+        ]
+      },
+      {
+        "id": "japan-bisphenol-a-duty",
+        "heading": "Bisphenol A: duties on specified Korean and Taiwanese origin",
+        "paragraphs": [
+          "Japan has also decided to impose anti-dumping duties on Bisphenol A originating in South Korea and Taiwan from 3 December 2026 through 2 December 2031. The announced rates range from 2.4% to 8.7%, depending on the exporter. Products of LG Chem, Ltd. are excluded from the stated Korean-origin measure. BPA is used as a feedstock for polycarbonate and epoxy resins, so downstream resin and chemical manufacturers should check their supplier and origin records."
+        ]
+      },
+      {
+        "id": "japan-potassium-hydroxide-extension",
+        "heading": "Potassium hydroxide: extension decision awaits publication of the order",
+        "paragraphs": [
+          "Japan’s Cabinet has decided to extend the taxable period for anti-dumping duties on potassium hydroxide originating in South Korea and China until 1 December 2031. The Ministry of Finance says the Cabinet Order is scheduled for publication on 2 December 2026. Its background states the existing rates as 49.5% for Korea and 73.7% for China. Importers should check the published order for the exact application period and exporter treatment before relying on those rates for an entry.",
+          "Indian manufacturers may examine potential supply opportunities where Japanese buyers currently source from affected origins, but no automatic market opportunity follows. Product specifications, Japanese customer qualification, classification, quality requirements and genuine Indian origin remain essential. GTI’s related EU trade-defence article and services page provide further context for trade-remedy and compliance reviews."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "When do Japan’s new galvanized-steel and BPA duties begin?",
+        "answer": "The announced definitive duties on specified galvanized steel and BPA are scheduled to apply from 3 December 2026 through 2 December 2031."
+      },
+      {
+        "question": "Do the steel duties apply to Indian-origin steel?",
+        "answer": "The announced measure is origin-specific to South Korea and mainland China, with Hong Kong and Macao excluded from the China reference. Indian-origin goods are not covered merely because they are the same product, but origin must be established correctly."
+      },
+      {
+        "question": "What are the announced BPA duty rates?",
+        "answer": "The Ministry of Finance states a range of 2.4% to 8.7%, depending on exporter. It also identifies an exclusion for products of LG Chem, Ltd. from the Korean-origin measure."
+      },
+      {
+        "question": "What should importers know about potassium hydroxide?",
+        "answer": "Japan has decided to extend the period until 1 December 2031. The Cabinet Order is scheduled for publication on 2 December 2026, so importers should verify the final order and application period before customs entry."
+      }
+    ],
+    sources: [
+      {
+        "label": "Japan Ministry of Finance — Definitive anti-dumping duties on hot-dipped galvanized steel from Korea and China",
+        "url": "https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-1_e.html"
+      },
+      {
+        "label": "Japan Ministry of Finance — Anti-dumping duties on BPA from Korea and Taiwan",
+        "url": "https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-2_e.html"
+      },
+      {
+        "label": "Japan Ministry of Finance — Extension of potassium hydroxide anti-dumping duties",
+        "url": "https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-3_e.html"
+      },
+      {
+        "label": "Japan Ministry of Finance — Anti-dumping duty information and trade-remedy announcements",
+        "url": "https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/anti-dumping-duty.htm"
+      },
+      {
+        "label": "GTI related article — EU Trade Defence: What Indian Steel and PVDF Exporters Need to Know",
+        "url": "https://www.globaltradeintell.com/insights/eu-trade-defence-indian-steel-pvdf-exports-2026"
+      },
+      {
+        "label": "GTI services — Trade compliance and market-access advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
+  {
+    slug: "india-silver-customs-tariff-value-revised-november-2026",
+    image: __complianceChecklistImg__,
+    imageAvif: __complianceChecklistAvif__,
+    imageWebp: __complianceChecklistWebp__,
+    imageAlt: "Customs valuation paperwork and an export-import checklist on a desk",
+    title: "India Revises Notified Customs Tariff Value for Specified Silver Imports to USD 1,293/kg",
+    excerpt: "CBIC Notification 97/2026-Customs (N.T.), dated 26 November and effective 27 November 2026, sets the notified tariff value at USD 1,293 per kilogram for specified silver categories, replacing the value notified three days earlier.",
+    category: "Trade Policy",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "4 min",
+    seoTitle: "India Silver Customs Tariff Value 2026: USD 1,293/kg | GTI",
+    seoDescription: "CBIC Notification 97/2026 sets the notified tariff value for specified silver imports at USD 1,293/kg from 27 November 2026. Check the precise scope and exclusions.",
+    searchKeywords: [
+      "India silver tariff value November 2026",
+      "Notification 97/2026 Customs NT",
+      "silver customs tariff value 1293 per kg",
+      "CBIC silver import valuation",
+      "India customs silver tariff value 2026",
+      "Notification 96/2026 Customs NT"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "india-silver-tariff-value-effective-date",
+        "heading": "What changed from 27 November 2026?",
+        "paragraphs": [
+          "The Central Board of Indirect Taxes and Customs issued Notification No. 97/2026-Customs (N.T.) on 26 November 2026 under Section 14(2) of the Customs Act, 1962. It replaces the tariff-value tables under Notification 36/2001-Customs (N.T.) and comes into force on 27 November 2026. For specified silver categories, the notified customs tariff value is USD 1,293 per kilogram.",
+          "The change follows Notification No. 96/2026-Customs (N.T.), dated 23 November and effective 24 November, which had specified USD 1,496 per kilogram for the relevant silver entries. Notification 97 therefore superseded that value after only a short interval. Importers should use the notification in force on the relevant customs date rather than rely on an earlier worksheet or broker circular."
+        ]
+      },
+      {
+        "id": "india-silver-tariff-value-scope",
+        "heading": "The notified value has a defined product scope",
+        "paragraphs": [
+          "Notification 97 updates specified silver entries under Tables 2 of the tariff-value notification. The Gazette text covers silver in the categories described in the notification, including specified forms under headings 71 or 98 and the stated forms under heading 71. Its explanation expressly excludes foreign-currency coins, jewellery made of silver and articles made of silver from the relevant general silver entry. The treatment of medallions, silver coins and semi-manufactured forms is defined by the exact entry and import channel.",
+          "This is not a universal USD 1,293 valuation for every item containing silver. Importers must read the full entry description, tariff heading, benefit reference and stated exclusions together. A jewellery article, silver utensil or other finished article should not be brought within the notified silver entry simply because it contains silver."
+        ]
+      },
+      {
+        "id": "india-silver-tariff-value-meaning",
+        "heading": "A tariff value is a customs benchmark, not a market quotation",
+        "paragraphs": [
+          "Section 14(2) authorises the Board to fix tariff values by notification for classes of imported or exported goods. Where a tariff value is fixed for the relevant goods, customs duty is chargeable with reference to that notified value. It should not be described as the current bullion-market price, the importer’s commercial purchase price or a general valuation of all silver transactions.",
+          "The legal effect depends on whether the imported product falls within the notified entry. Classification, form, purity, packaging and the applicable exemption or benefit reference can therefore be material to the assessment."
+        ]
+      },
+      {
+        "id": "india-silver-importer-actions",
+        "heading": "Practical checks for silver importers and customs teams",
+        "paragraphs": [
+          "Update valuation reference tables and customs checklists to reflect the 27 November effective date. Before filing a Bill of Entry, confirm the silver category, tariff heading, whether the goods are in a covered form, whether any stated exclusion applies and which notification is current on the relevant date. Reconcile the customs broker’s declaration with the invoice, packing list, assay or purity evidence and product description.",
+          "Where classification or scope is uncertain, obtain a documented review before clearance rather than applying the per-kilogram figure to every silver product. GTI can assist with import-documentation and product-classification checks through its trade-compliance advisory services."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "What is the revised silver tariff value under Notification 97/2026?",
+        "answer": "USD 1,293 per kilogram for the specified silver entries covered by Notification No. 97/2026-Customs (N.T.), effective 27 November 2026."
+      },
+      {
+        "question": "What was the previous notified value?",
+        "answer": "Notification No. 96/2026-Customs (N.T.), effective 24 November 2026, specified USD 1,496 per kilogram for the relevant silver entry. Notification 97 replaced the tables from 27 November."
+      },
+      {
+        "question": "Does the USD 1,293 value apply to silver jewellery and articles?",
+        "answer": "The notification’s explanation excludes foreign-currency coins, silver jewellery and articles made of silver from the relevant general silver entry. The exact entry and product form must be checked."
+      },
+      {
+        "question": "Is USD 1,293/kg the market price of silver?",
+        "answer": "No. It is a notified customs tariff value under Section 14(2) for specified categories, not a general market quotation."
+      }
+    ],
+    sources: [
+      {
+        "label": "Gazette of India — Notification No. 97/2026-Customs (N.T.), dated 26 November 2026",
+        "url": "https://egazette.gov.in/WriteReadData/2026/278190.pdf"
+      },
+      {
+        "label": "Gazette of India — Notification No. 96/2026-Customs (N.T.), dated 23 November 2026",
+        "url": "https://egazette.gov.in/WriteReadData/2026/278152.pdf"
+      },
+      {
+        "label": "CBIC Tax Information Portal — Customs Act, 1962, Section 14: Valuation of goods",
+        "url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000028/1000002"
+      },
+      {
+        "label": "GTI services — Import documentation and customs-compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
+  {
+    slug: "new-zealand-high-value-goods-stored-value-instruments-reporting-2026",
+    image: __complianceChecklistImg__,
+    imageAvif: __complianceChecklistAvif__,
+    imageWebp: __complianceChecklistWebp__,
+    imageAlt: "Cross-border compliance checklist and customs paperwork on a desk",
+    title: "New Zealand’s NZD 10,000 Border Reporting Now Covers Precious Metals and Stones",
+    excerpt: "New Zealand Customs has highlighted reporting requirements for cash and specified stored value instruments, including precious metals and precious stones, valued at NZD 10,000 or more. Unaccompanied movements require advance reporting; the SVI paper form should be arranged before dispatch.",
+    category: "Compliance",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "5 min",
+    seoTitle: "New Zealand NZD 10,000 Border Report: Precious Metals and Gems | GTI",
+    seoDescription: "New Zealand’s NZCS 337 report covers specified stored value instruments worth NZD 10,000 or more, including precious metals and stones. Check who reports and the 72-hour rule.",
+    searchKeywords: [
+      "New Zealand stored value instruments reporting 2026",
+      "NZCS 337 precious metals reporting",
+      "New Zealand NZD 10000 border report",
+      "New Zealand precious stones export declaration",
+      "New Zealand unaccompanied shipment 72 hours",
+      "AML CFT cross-border reporting New Zealand"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "new-zealand-svi-reporting-what-changed",
+        "heading": "The reporting scope includes stored value instruments",
+        "paragraphs": [
+          "On 25 November 2026, New Zealand Customs issued an important notice reminding importers, exporters, freight forwarders, customs brokers and logistics operators of expanded border reporting for high-value goods. A Border Cash and Stored Value Instruments Report, form NZCS 337, is required when cash and/or covered stored value instruments worth NZD 10,000 or more, or the foreign-currency equivalent, are brought into or taken out of New Zealand, sent overseas as an unaccompanied shipment, or received from overseas.",
+          "This is not a new rule that first commenced on 25 November. The Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 amended the statutory framework on 19 May 2026 to define stored value instruments and extend reporting to them. Customs’ November notice explains the practical coverage for traders and logistics businesses."
+        ]
+      },
+      {
+        "id": "new-zealand-what-assets-covered",
+        "heading": "Which assets and instruments are covered?",
+        "paragraphs": [
+          "The statutory definition includes portable devices representing monetary value that can be redeemed for cash, such as vouchers or casino chips, and expressly includes gold, silver, precious metals and precious stones. New Zealand Customs’ guidance refers to qualifying precious metals and precious stones moving across the border. Debit cards and credit cards are excluded from the statutory definition.",
+          "The threshold applies to the value of the cash or instruments moved, not simply to the invoice value of an ordinary shipment. Businesses handling bullion, precious-metal feedstock, gemstones or other qualifying instruments should identify whether a consignment or movement falls within the legal definition and threshold before arranging transport."
+        ]
+      },
+      {
+        "id": "new-zealand-reporting-deadlines-and-form",
+        "heading": "Who reports, and when must the report be filed?",
+        "paragraphs": [
+          "For accompanied movements, the report is provided when the person presents themselves to Customs on arrival or departure. For unaccompanied movements, section 70 of the Act requires advance reporting at least 72 hours before the relevant receipt into New Zealand, departure from New Zealand, or receipt by the New Zealand recipient, as applicable. The person sending or receiving the asset should coordinate responsibility with the freight forwarder and Customs broker rather than assume the normal cargo declaration replaces this report.",
+          "Customs states that paper form NZCS 337 can be used for both cash and stored value instruments. Its online border cash form currently supports cash only, not stored value instruments. A business moving SVIs should therefore arrange the paper form and filing route in advance."
+        ]
+      },
+      {
+        "id": "new-zealand-business-action",
+        "heading": "Practical steps for exporters, importers and logistics operators",
+        "paragraphs": [
+          "Screen the contents and value of a movement before booking the shipment. Determine whether the item is a statutory stored value instrument, establish the value in NZ dollars or its foreign-currency equivalent, identify who is the sender and receiver, and confirm whether the movement is accompanied or unaccompanied. Build the 72-hour advance-reporting requirement into dispatch instructions where it applies.",
+          "Keep a copy of the NZCS 337 report and supporting valuation or ownership records with the shipment file. Tell the New Zealand consignee and freight forwarder about the reporting requirement before dispatch. GTI can help incorporate destination-specific customs and documentation checks into an export or import shipment SOP."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "What is the reporting threshold in New Zealand?",
+        "answer": "NZD 10,000 or more, or the equivalent in another currency, for cash and qualifying stored value instruments moved into or out of New Zealand."
+      },
+      {
+        "question": "Do precious metals and gemstones count as stored value instruments?",
+        "answer": "Yes. The statutory definition expressly includes gold, silver, precious metals and precious stones, along with qualifying portable instruments such as vouchers or casino chips."
+      },
+      {
+        "question": "How early must an unaccompanied shipment be reported?",
+        "answer": "The Act requires the report at least 72 hours before the relevant receipt into New Zealand or departure from New Zealand, depending on the movement."
+      },
+      {
+        "question": "Can the online form be used for precious-metal or gemstone shipments?",
+        "answer": "Customs currently says the online form supports cash only. Paper form NZCS 337 can be used for both cash and stored value instruments."
+      }
+    ],
+    sources: [
+      {
+        "label": "New Zealand Customs — New reporting requirements for high-value goods crossing the border, 25 November 2026",
+        "url": "https://www.customs.govt.nz/about-us/news/important-notices/new-reporting-requirements-for-high-value-goods-crossing-new-zealands-border"
+      },
+      {
+        "label": "New Zealand Legislation — Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026, sections 17–20",
+        "url": "https://www.legislation.govt.nz/act/public/2026/16/en/latest/sections/LMS1017352/"
+      },
+      {
+        "label": "New Zealand Legislation — AML/CFT Act 2009, cross-border movement and reporting provisions",
+        "url": "https://www.legislation.govt.nz/act/public/2009/0035/latest/whole.html"
+      },
+      {
+        "label": "New Zealand Customs — Border Cash Report and Stored Value Instruments Report (NZCS 337)",
+        "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/border-cash-report-and-stored-value-instruments-report"
+      },
+      {
+        "label": "GTI services — Export-import documentation and compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
+  {
+    slug: "south-africa-zambia-customs-data-exchange-corridor-2026",
+    image: __supplyChainImg__,
+    imageAvif: __supplyChainAvif__,
+    imageWebp: __supplyChainWebp__,
+    imageAlt: "Cargo and supply-chain logistics moving through an international freight corridor",
+    title: "South Africa and Zambia Agree to Pre-Arrival Customs Data Exchange: What Traders Should Know",
+    excerpt: "South Africa’s SARS and Zambia’s ZRA have signed an interconnectivity agreement to exchange customs information before consignments reach the border. The initiative is designed to support risk assessment and data quality, but the announcement does not set a trader implementation date or new document requirement.",
+    category: "Supply Chain",
+    date: "Nov 30, 2026",
+    dateISO: "2026-11-30",
+    dateModifiedISO: "2026-11-30",
+    autoPublished: true,
+    readTime: "5 min",
+    seoTitle: "South Africa–Zambia Customs Data Exchange 2026: Trader Guide | GTI",
+    seoDescription: "SARS and Zambia’s ZRA signed a pre-arrival customs data exchange agreement. Understand its intended use, current limitations and practical preparation for regional shipments.",
+    searchKeywords: [
+      "South Africa Zambia customs data exchange 2026",
+      "SARS ZRA customs interconnectivity agreement",
+      "Southern Africa pre-arrival customs data",
+      "Zambia South Africa logistics corridor",
+      "SADC customs cooperation",
+      "cross-border customs information exchange"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        "id": "south-africa-zambia-agreement-announcement",
+        "heading": "A new customs-to-customs interconnectivity agreement",
+        "paragraphs": [
+          "The South African Revenue Service (SARS) announced on 23 November 2026 that it had signed an interconnectivity agreement with the Zambia Revenue Authority (ZRA) on the preceding Friday. The arrangement is intended to let the two customs administrations exchange information electronically about consignments before goods reach the border. The authorities describe it as a step toward a regional, pre-arrival customs corridor.",
+          "SARS says it signed a similar arrangement with the Malawi Revenue Authority on 30 July 2026. Engagement with Zimbabwe is advancing, while the Democratic Republic of Congo has been identified for possible future inclusion. The Zambia agreement is therefore part of a wider effort to connect customs administrations and support data-led controls in Southern Africa."
+        ]
+      },
+      {
+        "id": "south-africa-zambia-how-data-exchange-works",
+        "heading": "What the arrangement is designed to support",
+        "paragraphs": [
+          "The authorities describe electronic exchange of customs information on consignments moving between the two customs territories. The intended uses include pre-arrival and post-arrival risk assessment, better targeting of inspections, improved reconciliation of export and import information, more reliable trade data and the possibility of pre-populated customs declarations. The stated objective is to help customs administrations identify issues earlier while allowing compliant consignments to move through controls more predictably.",
+          "The arrangement is a customs cooperation and digitalisation development. It is not a new preferential tariff, a rules-of-origin concession or an announcement that customs inspections will be removed. The public announcements reviewed for this article do not specify an operational commencement date, the precise data fields to be exchanged or a new trader-facing filing procedure."
+        ]
+      },
+      {
+        "id": "south-africa-zambia-what-has-not-changed",
+        "heading": "What traders should—and should not—assume",
+        "paragraphs": [
+          "Exporters, importers and carriers should not assume that a new declaration, permit or registration is already required solely because the agreement has been signed. Nor should businesses promise customers a particular reduction in border-clearing time: the authorities have described the system’s intended benefits but have not published a measured time saving or a trader implementation timetable.",
+          "The value for traders will depend on how the customs administrations operationalise the exchange, how data is matched to declarations and how local border agencies communicate procedures. Existing customs, transit, licensing, product-control and origin requirements continue to apply unless the competent authorities announce a specific change."
+        ]
+      },
+      {
+        "id": "south-africa-zambia-trader-preparation",
+        "heading": "Practical preparation for regional supply chains",
+        "paragraphs": [
+          "Businesses moving goods between South Africa and Zambia should maintain consistent commercial invoices, packing lists, transport documents, product descriptions, tariff classifications and origin information across export and import declarations. Freight forwarders and customs brokers should monitor instructions from SARS, ZRA and the relevant border agencies and confirm any new data requirements before changing shipment SOPs.",
+          "Indian exporters using South African logistics routes to serve Zambian customers should discuss pre-arrival information and declaration consistency with their local importer and logistics provider. This is prudent preparation, not a new legal filing instruction. GTI can help review cross-border documentation and supply-chain compliance workflows."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "When was the South Africa–Zambia customs agreement announced?",
+        "answer": "SARS announced the interconnectivity agreement on 23 November 2026 and said it had been signed on the preceding Friday."
+      },
+      {
+        "question": "Does the agreement create a new tariff or customs preference?",
+        "answer": "No. The announcement describes electronic customs information exchange and risk-assessment cooperation. It does not announce a tariff concession or rules-of-origin preference."
+      },
+      {
+        "question": "Is there a confirmed implementation date for traders?",
+        "answer": "The public SARS and ZRA announcements reviewed for this article do not specify an operational commencement date or new trader-facing filing requirements."
+      },
+      {
+        "question": "What should exporters do now?",
+        "answer": "Maintain consistent shipment data across invoices, packing lists, transport documents and customs declarations, and monitor the competent customs authorities for operational instructions."
+      }
+    ],
+    sources: [
+      {
+        "label": "South African Revenue Service — Connected customs corridor with Zambia, 23 November 2026",
+        "url": "https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/"
+      },
+      {
+        "label": "Zambia Revenue Authority — SARS and ZRA sign customs-to-customs data exchange agreement, 26 November 2026",
+        "url": "https://www.zra.org.zm/zra-sars-sign-customs-to-customs-data-exchange-agreement/"
+      },
+      {
+        "label": "South African Government News Agency — Connected customs corridor across Southern Africa",
+        "url": "https://www.sanews.gov.za/index.php/south-africa/sa-advances-connected-customs-corridor-accelerate-southern-africa-trade"
+      },
+      {
+        "label": "GTI related article — Supply Chain Resilience: Lessons from 2025",
+        "url": "https://www.globaltradeintell.com/insights/supply-chain-resilience-lessons"
+      },
+      {
+        "label": "GTI services — Export-import logistics and compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+  }
 ];
