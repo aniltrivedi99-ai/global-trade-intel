@@ -26,8 +26,8 @@ jobs:
         id: config
         shell: bash
         env:
-          WIF_PROVIDER: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
-          SERVICE_ACCOUNT: ${{ vars.GSC_SERVICE_ACCOUNT_EMAIL }}
+          WIF_PROVIDER: ${{ vars.GCPWORKLOADIDENTITYPROVIDER }}
+          SERVICE_ACCOUNT: ${{ vars.GSCSERVICEACCOUNTEMAIL }}
         run: |
           if [[ -n "$WIF_PROVIDER" && -n "$SERVICE_ACCOUNT" ]]; then
             echo "ready=true" >> "$GITHUB_OUTPUT"
@@ -116,8 +116,8 @@ jobs:
         id: google-auth
         uses: google-github-actions/auth@v3
         with:
-          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
-          service_account: ${{ vars.GSC_SERVICE_ACCOUNT_EMAIL }}
+          workload_identity_provider: ${{ vars.GCPWORKLOADIDENTITYPROVIDER }}
+          service_account: ${{ vars.GSCSERVICEACCOUNTEMAIL }}
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/webmasters
 
