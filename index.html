@@ -49,6 +49,23 @@
       ]
     }
     </script>
+    <!-- GTI GA4 tracking: enabled only on the canonical production hostname. -->
+    <script>
+      if (window.location.hostname === "www.globaltradeintell.com") {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
+        window.gtag("js", new Date());
+        window.gtag("config", "G-NSTJJPSD8B");
+
+        var gaScript = document.createElement("script");
+        gaScript.async = true;
+        gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-NSTJJPSD8B";
+        document.head.appendChild(gaScript);
+      }
+    </script>
+
   </head>
 
   <body>
