@@ -42,6 +42,8 @@ It does not need write access to Analytics and the workflow does not modify Anal
 
 An existing Google Cloud project can be used. If a project is not available, create/select one in Google Cloud Console. Enable the **Google Analytics Data API** (`analyticsdata.googleapis.com`) in that project.
 
+**Billing prerequisite:** Google's documented Workload Identity Federation setup asks you to verify that billing is enabled on the Google Cloud project before configuring the pool/provider. This GTI workflow does not create BigQuery datasets or use a paid reporting intermediary, but the Cloud project may still need an active billing account for this authentication route. Do not link a billing account, enable billing, add a payment method or create resources that may incur charges without Anil's explicit approval. If the selected project does not already have billing enabled, stop and ask Anil before proceeding. Google reference: [Workload Identity Federation setup](https://docs.cloud.google.com/iam/docs/workload-identity-federation-with-deployment-pipelines).
+
 ### Create the service account and Workload Identity Federation
 
 The following are example commands for Google Cloud Shell. Replace `YOUR_GCP_PROJECT_ID` with the actual Google Cloud project ID. The numeric Google Analytics Property ID (566494631) is not the same as the Google Cloud project ID.
@@ -104,7 +106,7 @@ In the repository `aniltrivedi99-ai/global-trade-intel`, open Settings → Secre
 
 These are configuration identifiers, not service-account private keys. The workflow uses OIDC and does not require a JSON key or another credential to be stored in GitHub.
 
-Set `GA4_TRACKING_START_DATE` only after the production tag has been deployed and a real page view has been verified. The website will continue using publication-date order until the complete 28-day reporting window begins on or after this date.
+Set `GA4_TRACKING_START_DATE` only after the production tag has been deployed and a real page view has been verified. Use the first complete India-local calendar day after that verification date, not the potentially partial verification day. The website will continue using publication-date order until the complete 28-day reporting window begins on or after this date.
 
 ## Weekly schedule and ranking logic
 
@@ -122,5 +124,7 @@ Set `GA4_TRACKING_START_DATE` only after the production tag has been deployed an
 
 - No Supermetrics subscription is used.
 - The workflow uses Google's read-only Analytics Data API and GitHub OIDC federation.
-- It does not create a BigQuery dataset, enable billing, add payment details or store a long-lived service-account key.
+- It does not create a BigQuery dataset, purchase Supermetrics or store a long-lived service-account key.
+- Google's documented WIF setup requires verifying that billing is enabled on the Cloud project. GTI will not enable billing or attach a payment method without Anil's explicit approval.
+- The weekly GA4 Data API calls are read-only and use the property's standard API quotas. Do not make broader cost claims or create additional billable Google Cloud resources without checking their pricing and obtaining approval.
 - If Google Cloud/API permissions or GA4 property access are missing, the workflow must not fabricate article views or rankings. Resolve the setup variables and property Viewer permission before enabling the weekly reporting.
