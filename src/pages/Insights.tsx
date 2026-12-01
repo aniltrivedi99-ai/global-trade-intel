@@ -1,6 +1,7 @@
 import { Clock, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { articles } from "@/data/articles";
+import { articleRankings } from "@/data/article-rankings";
 import SEO from "@/components/SEO";
 import Picture from "@/components/Picture";
 
@@ -12,13 +13,29 @@ const categoryColors: Record<string, string> = {
   Compliance: "bg-accent/10 text-accent",
 };
 
-const sortedArticles = [...articles].sort((a, b) => {
+const sortByPublicationDate = (a: (typeof articles)[number], b: (typeof articles)[number]) => {
   const dateA = Date.parse(a.dateISO || a.date);
   const dateB = Date.parse(b.dateISO || b.date);
   const timestampA = Number.isFinite(dateA) ? dateA : 0;
   const timestampB = Number.isFinite(dateB) ? dateB : 0;
   return timestampB - timestampA;
-});
+};
+
+const dateSortedArticles = [...articles].sort(sortByPublicationDate);
+const rankedArticleSlugs = articleRankings.articles
+  .slice(0, 4)
+  .map((item) => item.slug)
+  .filter((slug) => articles.some((article) => article.slug === slug));
+const rankedArticleSet = new Set(rankedArticleSlugs);
+const hasCurrentRanking =
+  articleRankings.status === "ready" && rankedArticleSlugs.length === 4;
+
+const sortedArticles = hasCurrentRanking
+  ? [
+      ...rankedArticleSlugs.map((slug) => articles.find((article) => article.slug === slug)!),
+      ...dateSortedArticles.filter((article) => !rankedArticleSet.has(article.slug)),
+    ]
+  : dateSortedArticles;
 
 const Insights = () => (
   <div>
@@ -38,7 +55,7 @@ const Insights = () => (
     </section>
 
     <section className="container py-16">
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
         {sortedArticles.map((a) => (
           <Link
             to={`/insights/${a.slug}`}
