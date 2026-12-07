@@ -1286,4 +1286,108 @@ export const articles: Article[] = [
       }
     ],
   }
+  {
+    slug: "icegate-api-ad-code-incentive-account-verification-2026",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    imageAlt: "Export documentation and compliance checklist on a desk",
+    title: "CBIC Introduces API-Based AD Code and Incentive Account Verification on ICEGATE",
+    excerpt: "CBIC Circular 51/2026 introduces bank-API verification for AD Code and incentive bank account registration or modification on ICEGATE. Exporters should check whether their bank is integrated and retain the existing document route where it is not.",
+    category: "Compliance",
+    date: "Dec 7, 2026",
+    dateISO: "2026-12-07",
+    dateModifiedISO: "2026-12-07",
+    autoPublished: true,
+    readTime: "5 min",
+    seoTitle: "ICEGATE AD Code Verification: CBIC Circular 51/2026 | GTI",
+    seoDescription: "Understand CBIC Circular 51/2026 on API-based ICEGATE verification of AD Code and incentive bank accounts, the 30-bank integration and the document fallback.",
+    searchKeywords: [
+      "ICEGATE AD Code registration verification",
+      "CBIC Circular 51/2026 Customs",
+      "ICEGATE incentive bank account verification",
+      "AD Code bank account modification exporters",
+      "ICEGATE bank API integration",
+      "Instruction 25/2023 Customs AD Code documents"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        id: "cbic-icegate-api-verification-change",
+        heading: "What CBIC changed on 1 December 2026",
+        paragraphs: [
+          "On 1 December 2026, the Central Board of Indirect Taxes and Customs (CBIC) issued Circular No. 51/2026-Customs introducing API-based verification for registration or modification of Authorised Dealer (AD) Code and incentive bank account details on ICEGATE. The change is intended to reduce manual handling where the exporter’s bank is connected to the customs system. It is an administrative process change, not a new export authorisation or a direction to re-register every existing account.",
+          "CBIC states that the Directorate General of Systems has established direct API integration with 30 major banks and is working to connect additional banks. The circular does not publish the names of those 30 banks. Exporters should therefore confirm bank participation through current ICEGATE or DG Systems advisories rather than assume that their bank is already covered."
+        ]
+      },
+      {
+        id: "icegate-bank-api-validation",
+        heading: "How the bank API verification works",
+        paragraphs: [
+          "When an integrated bank is selected, the exporter enters the bank account number and selects the Customs location. The system can electronically validate the account number, account-holder name, IFSC, AD Code where applicable, and the linkage of the account with the exporter’s IEC and PAN, to the extent supported by the bank API. Applications that pass the prescribed checks are approved automatically without manual approval by a Customs officer.",
+          "This does not mean every application will be approved instantly. The automatic route depends on the bank being integrated and the submitted particulars passing the system’s validation. CBIC has not named the participating banks or specified a service-level approval time in this circular. A mismatch between the bank’s records and the exporter’s IEC/PAN details may still prevent successful validation and require correction."
+        ]
+      },
+      {
+        id: "non-integrated-banks-document-route",
+        heading: "What happens if the bank is not integrated?",
+        paragraphs: [
+          "For banks not yet integrated with ICEGATE, CBIC expressly retains the document-based procedure under Instruction No. 25/2023-Customs dated 28 July 2023. That instruction specifies a bank authorisation letter containing the exporter, IEC, PAN, account-holder, account, AD Code/IFSC and bank-branch details, together with a cancelled cheque or a bank-endorsed latest bank statement, uploaded through e-Sanchit using a digital signature. Exporters should retain this route until ICEGATE confirms that their bank can use API verification."
+        ]
+      },
+      {
+        id: "exporter-action-checklist",
+        heading: "Practical checks for exporters",
+        paragraphs: [
+          "Before submitting a fresh or modification request, reconcile the account-holder name, account number, IFSC, AD Code and IEC/PAN linkage with the bank. Confirm the correct Customs location in ICEGATE and check the application status after submission. If the bank is not integrated, prepare the documents prescribed by Instruction 25/2023 instead of repeatedly attempting the automated route. Do not treat the circular as a requirement to make a fresh application where existing registrations remain correct and no modification is needed.",
+          "Exporters should also keep AD Code registration and incentive bank account registration distinct in their internal records: they serve related but different export-processing purposes and the circular covers registration/modification of both. For a wider shipment-readiness review, see GTI’s export compliance checklist and its trade-compliance and documentation advisory. Where an exporter is unsure which registration or bank record is incomplete, confirm the current ICEGATE status and obtain bank confirmation before changing the filing."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "What does CBIC Circular 51/2026 introduce?",
+        answer: "It introduces API-based verification for registration or modification of AD Code and incentive bank account details on ICEGATE. Applications that pass the prescribed checks through an integrated bank API are approved automatically."
+      },
+      {
+        question: "How many banks are integrated with ICEGATE?",
+        answer: "The circular states that direct API integration has been established with 30 major banks. It does not name them; exporters should check current ICEGATE or DG Systems advisories."
+      },
+      {
+        question: "What if my bank is not integrated with ICEGATE?",
+        answer: "The existing document-based procedure under CBIC Instruction No. 25/2023-Customs dated 28 July 2023 continues to apply."
+      },
+      {
+        question: "Do exporters need to re-register an existing AD Code or bank account?",
+        answer: "The circular covers registration and modification. It does not direct exporters to submit fresh applications for existing registrations that remain correct and do not require modification."
+      }
+    ],
+    sources: [
+      {
+        label: "CBIC Circular No. 51/2026-Customs dated 1 December 2026 — copy hosted by EEPC India",
+        url: "https://info.eepcindia.org/files/1796206137.pdf"
+      },
+      {
+        label: "CBIC Tax Information Portal — Circular No. 51/2026-Customs",
+        url: "https://taxinformation.cbic.gov.in/view-pdf/1003363/ENG/Circulars"
+      },
+      {
+        label: "CBIC Instruction No. 25/2023-Customs dated 28 July 2023 — Chennai Customs copy",
+        url: "https://chennaicustoms.gov.in/wp-content/uploads/2024/12/cs-ins-25-2023-1.pdf"
+      },
+      {
+        label: "ICEGATE — Indian Customs Electronic Gateway",
+        url: "https://www.icegate.gov.in/"
+      },
+      {
+        label: "GTI related guide — Export Compliance Checklist for New Exporters",
+        url: "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+      },
+      {
+        label: "GTI services — Trade compliance and export-import documentation advisory",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ],
+  },
 ];
