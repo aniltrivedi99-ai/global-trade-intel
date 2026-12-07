@@ -80,6 +80,22 @@ try {
         .split(mapping.renderedUrl).join(productionUrl);
     }
 
+    const canonicalTag = resolvedHead.match(/<link\\b[^>]*\\brel=["']canonical["'][^>]*>/i)?.[0];
+    const canonicalHref = canonicalTag?.match(/\\bhref=["']([^"']+)["']/i)?.[1];
+    const expectedCanonical = site + (route === "/" ? "/" : route);
+    if (canonicalHref !== expectedCanonical) {
+      throw new Error(
+        "Expected self-referencing canonical " + expectedCanonical +
+        " for " + route + ", found " + (canonicalHref || "none"),
+      );
+    }
+    if (!/<title>[^<]+<\\/title>/i.test(resolvedHead)) {
+      throw new Error("Missing route-specific title metadata for " + route);
+    }
+    if (!/<meta\\b[^>]*name=["']description["'][^>]*content=["'][^"']+["'][^>]*>/i.test(resolvedHead)) {
+      throw new Error("Missing route-specific meta description for " + route);
+    }
+
     if (
       resolvedBody.includes("/src/assets/") ||
       resolvedBody.includes("/@imagetools/") ||
