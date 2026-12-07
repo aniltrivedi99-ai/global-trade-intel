@@ -98,12 +98,37 @@ Use the matching existing imported image aliases already present in src/data/art
 - Supply Chain: supplyChainImg / supplyChainAvif / supplyChainWebp
 Write imageAlt to describe the actual selected image accurately. Do not add new imports or image assets unless the process has an available, validated asset.
 
-## SEO requirements
-- seoTitle should be unique, readable and focused on the article's main search intent; include the brand suffix where it fits naturally.
-- seoDescription should accurately summarise the article and its value in a natural sentence.
-- searchKeywords should be specific topic phrases, not repetitive variants or a keyword dump.
-- Use an appropriate headline H1 (title), a distinct summary excerpt, descriptive H2 section headings, useful internal context where relevant, visible FAQs, and source links.
-- Do not make unsupported claims about ranking, guaranteed traffic, rich results or Google indexing.
+## SEO requirements — mandatory for every article
+SEO optimisation is a release requirement for every new and materially updated article, not an optional metadata task.
+
+### Search intent and keyword research
+- Before drafting, identify the intended reader, target geography, product/sector where relevant, and the single primary search intent the page should satisfy.
+- Review current Google Search Console query/page data for GTI, the existing Insights archive, and current search results for the topic. Identify the actual questions and terminology used by exporters, importers, manufacturers and trade professionals. Distinguish informational, compliance/action, market-research and commercial-service intent.
+- Select one primary query/topic and a concise set of genuinely relevant supporting phrases. Check existing GTI URLs for overlap and cannibalisation before assigning the topic. Give each article a distinct search purpose; do not create multiple pages targeting substantially the same query and intent.
+- Do not invent monthly search volumes, keyword difficulty, traffic estimates or ranking positions. Label any third-party estimate with its source and date. SearchKeywords is a site content/schema field, not evidence that Google uses the meta-keywords tag as a ranking signal.
+
+### On-page content optimisation
+- Write a unique, concise, descriptive seoTitle aligned with the search intent. Put the subject/product/regulatory measure early and add “| GTI” only where it reads naturally. Aim for a compact title, but do not treat 60 characters as a hard Google limit; review actual wording and likely search-result display width.
+- Write a unique, accurate seoDescription that explains what the reader will learn and why it matters. Avoid keyword lists, repetition, generic claims and promises that the article does not fulfil.
+- Ensure the visible H1 clearly describes the article. Use an informative excerpt and descriptive H2/H3 headings that reflect the reader's questions. Use the primary phrase naturally in the title, H1, opening and at least one relevant subheading where appropriate; never force exact-match repetition.
+- Provide substantial original analysis and practical information proportional to the topic's complexity: exact legal status, scope, dates, exclusions, affected parties, operational steps, documents, risks and source-backed examples as relevant. Do not pad to a word target. Every material assertion must be supported. A short article is acceptable only when the issue genuinely requires little explanation; thin generic filler is not.
+- Include 3–5 useful FAQs that answer real follow-up questions, links to at least three checked primary or authoritative sources, accurate publication/modified dates, a descriptive image alt text, and the relevant Article/Breadcrumb structured data.
+- Add 1–3 contextual internal links to relevant existing GTI Insights or service pages where the page renderer supports them. Links must be crawlable, relevant and useful; never invent a URL or force unrelated links.
+- Maintain a helpful, people-first editorial standard. Do not mass-produce near-duplicate pages or publish generic text for the purpose of targeting keywords. Original GTI analysis, reliable sourcing and useful trade-specific actions take priority over keyword density.
+
+### Technical SEO and pre-release checks
+- Every article must be statically pre-rendered at its final public URL with a unique title, meta description, self-referencing canonical, visible article H1/body, correct Article and BreadcrumbList JSON-LD, working internal/source links and a valid image.
+- Build validation must fail if the article route is not pre-rendered, its canonical is missing or points to another URL, or title/description metadata is missing. Validate the production page after deployment, not just the React source.
+- Confirm the production page returns HTTP 200, canonical equals its public URL, its sitemap entry and lastmod are present, robots.txt points to the stable sitemap, and its image and source links load. Inspect Google's recorded URL status when the integration is available. Distinguish “unknown to Google”, “crawled”, “indexed” and “ranking”; they are not interchangeable.
+- The site’s core routes (home, About, Services, Insights and Contact) must also be statically pre-rendered with route-specific title, description and canonical metadata.
+
+### Performance review and continuous improvement
+- Each weekly cycle, use the latest available final Google Search Console data for GTI. Review page and query performance over the latest 28 days and compare with the preceding 28 days when data is available. Report clicks, impressions, CTR and average position, with dates and data limitations.
+- Identify (a) indexed pages with impressions but weak CTR, (b) pages ranking around positions 8–30 that may benefit from a factual update, (c) queries with impressions but no clicks, (d) pages with little/no visibility, (e) duplicate/cannibalising intent, and (f) pages whose Google-selected canonical differs from the intended canonical.
+- Prioritise changes by business relevance, search intent, evidence, and opportunity—not simply by raw impressions. Recommend or make a metadata refinement only where the title/description is genuinely weak; update page content when the evidence or practical guidance has materially changed. Preserve existing URLs unless a redirect strategy is explicitly justified.
+- Inspect new and materially updated URLs through the available Google URL Inspection integration, in batches of up to 20. Report the actual returned status and last-crawl date. Check the stable sitemap's last download, errors and warnings. Do not repeatedly submit an unchanged sitemap as a substitute for useful internal linking or content quality.
+- Keep a weekly SEO action log in the publishing completion report: pages reviewed, issues found, fixes made, URLs held for substantive rewrite, and the next highest-priority actions. Never claim an article is indexed, ranking, or improved unless Search Console/URL Inspection data supports the claim.
+- Explain that Google controls crawling, indexing, canonical selection and rankings; sitemap submission and technically correct metadata do not guarantee indexing or a particular ranking.
 
 ## Release and deployment gates
 1. Fetch the latest main branch file and use its current blob SHA. If main moved since retrieval, re-fetch and reconcile instead of overwriting newer changes.
@@ -117,6 +142,9 @@ Write imageAlt to describe the actual selected image accurately. Do not add new 
 9. Do not make any unrelated homepage, service, contact, navigation, theme, layout, visual design, domain, Vercel-project or existing-article changes. Do not modify already-published article facts unless separately authorised.
 10. Do not ask Anil to resubmit the sitemap or request individual indexing manually each week. Each production build regenerates the sitemap from the article records, including every new/updated article URL and its lastmod date. The stable sitemap URL is already submitted in Google Search Console, and robots.txt references that URL. After every PASS article release, verify that the live sitemap returns HTTP 200, includes the new article URL and correct lastmod date, and that robots.txt still references it. Use the connected IndexGlow Google URL Inspection and sitemap-status integrations, when available, to report the actual Google coverage/indexing state, Google-selected canonical, last crawl time, sitemap last download and any reported errors. These are monitoring checks; do not claim a crawl or indexing result that has not been returned by the integration. Do not repeatedly resubmit the same stable sitemap in an attempt to accelerate crawling. No Google Cloud billing account, free trial, service account, Workload Identity Federation, GitHub Actions secrets/variables or paid cloud resource is required for this existing sitemap-discovery workflow. Never use Google's Indexing API for ordinary editorial articles, and never claim an article is indexed without verifying it.
 
+
+## Weekly SEO operating rule
+Run the SEO review every week as part of the scheduled GTI Weekly Insights Publisher cycle. Do not wait for Anil to remind you, request a report or approve routine PASS changes. The weekly run must reconcile the complete article batch, apply the mandatory SEO and integrity gates to every candidate, publish every distinct PASS article, monitor the latest available Search Console data and provide a combined article-publication plus SEO-performance report. A HOLD or REJECT item must never be published. A low-performing existing article should be refreshed only after verifying its facts, reader purpose and search intent; do not rewrite merely to change dates or chase a keyword.
 
 ## Insights trending-article ranking (GA4)
 The Insights page must display the four most-read article pages in the first row, ordered from rank 1 to rank 4, followed by every other article in publication-date-descending order. The ranking metric is GA4 total article page views across all traffic sources, using the trailing 28 complete India-local calendar days, refreshed once per weekly publishing cycle.
