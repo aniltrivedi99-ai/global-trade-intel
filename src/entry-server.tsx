@@ -3,6 +3,9 @@ import { StaticRouter } from "react-router-dom/server";
 import { HelmetProvider } from "react-helmet-async";
 import { AppShell } from "./App";
 import { articles } from "@/data/articles";
+import heroImage from "@/assets/hero-globe.jpg";
+import heroAvif from "@/assets/hero-globe.jpg?format=avif&w=1600&quality=52";
+import heroWebp from "@/assets/hero-globe.jpg?format=webp&w=1600&quality=65";
 import docComplianceImg from "@/assets/service-documentation-compliance.jpg";
 import docComplianceAvif from "@/assets/service-documentation-compliance.jpg?format=avif&w=720&quality=55";
 import docComplianceWebp from "@/assets/service-documentation-compliance.jpg?format=webp&w=720&quality=68";
@@ -89,7 +92,9 @@ export const getPrerenderAssetMappings = () => {
   ]);
 
   mappings.push(
-    imageMapping("/src/assets/hero-globe.jpg", "/src/assets/hero-globe.jpg", "jpg"),
+    imageMapping(heroImage, heroImage, "jpg"),
+    imageMapping(heroAvif, heroImage, "avif"),
+    imageMapping(heroWebp, heroImage, "webp"),
     imageMapping(docComplianceImg, docComplianceImg, "jpg"),
     imageMapping(docComplianceAvif, docComplianceImg, "avif"),
     imageMapping(docComplianceWebp, docComplianceImg, "webp"),
