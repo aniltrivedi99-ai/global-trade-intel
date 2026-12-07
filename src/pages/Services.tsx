@@ -102,7 +102,7 @@ const additionalServices = [
 const Services = () => (
   <div>
     <SEO
-      title="Services | Export Consulting, Buyer Search, KYC, Due Diligence & Trade Compliance"
+      title="Export-Import Consulting Services | GTI"
       description="Export consulting, market intelligence, trade data analytics, buyer search & due diligence, KYC verification, risk analysis, export strategy and customs & trade compliance services."
       path="/services"
       keywords="export consulting services, import services, buyer search, due diligence, KYC, trade compliance, customs compliance, market research, trade data analytics, risk analysis, export strategy"
