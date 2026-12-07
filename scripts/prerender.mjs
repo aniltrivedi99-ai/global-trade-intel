@@ -89,7 +89,7 @@ try {
         " for " + route + ", found " + (canonicalHref || "none"),
       );
     }
-    if (!resolvedHead.includes("<title>") || !resolvedHead.includes("</title>")) {
+    if (!/<title\b[^>]*>[\s\S]*?<\/title>/i.test(resolvedHead)) {
       throw new Error("Missing route-specific title metadata for " + route);
     }
     if (!/<meta\b[^>]*name=["']description["'][^>]*content=["'][^"']+["'][^>]*>/i.test(resolvedHead)) {
