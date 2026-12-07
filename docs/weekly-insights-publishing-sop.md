@@ -60,7 +60,7 @@ Classify the integrity gate as one of the following:
 When uncertain between PASS and HOLD, choose HOLD. Absence of evidence of a conflict is not proof of a conflict; do not invent one. Explain what is known and what remains unknown. The no-routine-approval authorisation applies only to drafts that receive PASS.
 
 ## Article record
-Before editing, fetch the latest complete src/data/articles.ts from main. Check that the proposed slug and subject are not already present. Add exactly one new article object to the articles array; do not alter or reorder existing articles.
+Before editing, fetch the latest complete src/data/articles.ts from main. Reconcile the complete reporting-period batch of distinct Insights article drafts prepared since the previous weekly publishing run, using the relevant current conversation materials and available Library files. Cross-check every candidate title, slug, subject and search intent against the existing archive. Append every complete, eligible, non-duplicate PASS article object from the batch to the articles array in one valid TypeScript edit; do not limit a weekly run to exactly one article. Each article must independently pass the full pre-publication integrity gate. Do not republish records already present, and do not treat a regulatory-report topic suggestion as a previously written article. Do not alter or reorder existing article records.
 
 Every new record must include:
 - slug: unique lowercase kebab-case URL segment
