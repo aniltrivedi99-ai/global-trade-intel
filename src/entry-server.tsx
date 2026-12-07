@@ -5,7 +5,11 @@ import { AppShell } from "./App";
 import { articles } from "@/data/articles";
 
 export const getPrerenderPaths = () => [
+  "/",
+  "/about",
+  "/services",
   "/insights",
+  "/contact",
   ...articles.map((article) => "/insights/" + article.slug),
 ];
 
