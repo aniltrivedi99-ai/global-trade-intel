@@ -1390,4 +1390,303 @@ export const articles: Article[] = [
       }
     ],
   },
+  {
+    slug: "india-cpvc-resin-provisional-assessment-three-exporters-2026",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    imageAlt: "Industrial compliance paperwork and checklist for chemical import documentation",
+    title: "India Orders Provisional Assessment of CPVC Resin from Three Named Exporters: What Importers Must Check",
+    excerpt: "CBIC Notification 32/2026-Customs (ADD) requires provisional assessment and a customs-determined guarantee for covered CPVC resin imports exported by three named companies in Malaysia, Japan and Thailand. It does not cover every exporter in those countries.",
+    category: "Compliance",
+    date: "Dec 7, 2026",
+    dateISO: "2026-12-07",
+    dateModifiedISO: "2026-12-07",
+    autoPublished: true,
+    readTime: "6 min",
+    seoTitle: "CPVC Imports: CBIC Provisional Assessment for 3 Exporters | GTI",
+    seoDescription: "Understand CBIC Notification 32/2026 on CPVC resin exported by three named companies in Malaysia, Japan and Thailand, including guarantees and importer checks.",
+    searchKeywords: [
+      "Notification 32/2026-Customs ADD CPVC",
+      "CPVC resin provisional assessment India",
+      "CPVC anti-circumvention investigation 2026",
+      "Sasia Chlorine Polymers EBC Corporation Sekisui",
+      "CPVC imports Malaysia Japan Thailand",
+      "DGTR CPVC anti-circumvention case AD/AC/006/2026"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        id: "cpvc-notification-32-2026-what-changed",
+        heading: "What CBIC Notification 32/2026 changes",
+        paragraphs: [
+          "On 5 December 2026, the Central Board of Indirect Taxes and Customs issued Notification No. 32/2026-Customs (ADD). It orders provisional assessment of specified imports of Chlorinated Polyvinyl Chloride (CPVC) Resin, whether or not further processed into compound, while an anti-circumvention investigation is pending. The measure follows DGTR's investigation into alleged circumvention of the anti-dumping duty applicable to CPVC resin originating in or exported from China PR and Korea RP through Malaysia, Japan and Thailand.",
+          "The notification is an interim customs measure. It is not a final finding that circumvention has occurred, and it does not itself state a new anti-dumping duty rate for the covered shipments. The existing duty under Notification No. 15/2024-Customs (ADD), wherever applicable, continues according to that notification."
+        ]
+      },
+      {
+        id: "cpvc-three-exporters-covered",
+        heading: "The notification is limited to three named exporters",
+        paragraphs: [
+          "The provisional-assessment direction is expressly limited to CPVC resin exported by M/s. Sasia Chlorine Polymers Sdn. Bhd. (Malaysia), M/s. EBC Corporation (Japan) and M/s. Sekisui Specialty Chemicals (Thailand) Co. Ltd. (Thailand). The notification states that its provisional-assessment measure does not apply to imports exported from those three countries by any other producer or exporter.",
+          "Importers should therefore verify the actual exporter named in the commercial and shipping documents. Country of dispatch alone is not enough to determine whether this particular provisional-assessment direction applies. The product description must also match the product under investigation."
+        ]
+      },
+      {
+        id: "cpvc-guarantee-and-provisional-assessment",
+        heading: "What provisional assessment and the guarantee mean",
+        paragraphs: [
+          "For imports covered by the notification, Customs is to carry out provisional assessment pending the outcome of the anti-circumvention investigation and the subsequent decision of the Central Government. The importer must furnish such guarantee as the proper officer considers appropriate to secure any anti-dumping duty that may become payable after the investigation and government decision.",
+          "The notification does not prescribe one universal guarantee amount or a fixed new duty rate. The guarantee is determined by the proper officer for the relevant import. Importers should not describe the measure as an immediate final duty imposition, but should account for the provisional-assessment process and possible security requirement when planning clearance and cash flow."
+        ]
+      },
+      {
+        id: "cpvc-importer-documentation-checklist",
+        heading: "Practical checks for CPVC importers and manufacturers",
+        paragraphs: [
+          "Before placing or clearing an order, match the supplier and exporter legal names against the three companies identified in the notification. Obtain the manufacturer's identity, manufacturing location, product description, processing details and origin evidence. Retain purchase orders, contracts, invoices, packing lists, bills of lading, production records and supplier declarations that explain the supply chain and any processing performed in the exporting country.",
+          "Ask the customs broker to assess whether the consignment is within the notification's product and exporter scope, confirm the provisional-assessment and guarantee requirements with the assessing Customs formation, and check the continuing effect of the existing CPVC anti-dumping notification. Do not assume that routing through a country, or a certificate showing only the country of dispatch, resolves origin or anti-circumvention questions. GTI can help review supplier documentation and import-compliance controls for chemical supply chains."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "Does Notification 32/2026 apply to every CPVC shipment from Malaysia, Japan or Thailand?",
+        answer: "No. The provisional-assessment direction is limited to imports exported by Sasia Chlorine Polymers Sdn. Bhd. in Malaysia, EBC Corporation in Japan and Sekisui Specialty Chemicals (Thailand) Co. Ltd. in Thailand. Other producers or exporters in those countries are expressly outside this notification's provisional-assessment direction."
+      },
+      {
+        question: "Does Notification 32/2026 impose a final anti-dumping duty?",
+        answer: "No. It orders provisional assessment pending the outcome of the anti-circumvention investigation and the Central Government's subsequent decision. It does not itself prescribe a new final duty rate."
+      },
+      {
+        question: "What guarantee must an importer furnish?",
+        answer: "The importer must furnish such guarantee as the proper Customs officer considers appropriate for any anti-dumping duty that may become payable following the investigation and the Central Government's decision. The notification does not set one fixed amount for all imports."
+      },
+      {
+        question: "Does the existing CPVC anti-dumping duty stop applying?",
+        answer: "No. Notification 32/2026 expressly clarifies that the anti-dumping duty imposed under Notification 15/2024-Customs (ADD), wherever applicable, continues to be levied and collected in accordance with that notification."
+      }
+    ],
+    sources: [
+      {
+        label: "CBIC — Notification No. 32/2026-Customs (ADD), 5 December 2026",
+        url: "https://taxinformation.cbic.gov.in/api/cbic-notification-msts/download/1010851/ENG"
+      },
+      {
+        label: "DGTR — SETU notifications and case records, including CPVC anti-circumvention case AD/AC/006/2026",
+        url: "https://setu.dgtr.gov.in/Notifications"
+      },
+      {
+        label: "DGTR — Further extension of questionnaire-response deadline in CPVC anti-circumvention investigation, 5 November 2026",
+        url: "https://dgtr.gov.in/sites/default/files/2026-11/Nofication%20QR%20Extension_CPVC.pdf"
+      },
+      {
+        label: "GTI services — Import compliance and documentation advisory",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ]
+  },
+  {
+    slug: "cbic-project-import-scheme-instruction-25-2026-compliance-finalisation",
+    image: supplyChainImg,
+    imageAvif: supplyChainAvif,
+    imageWebp: supplyChainWebp,
+    imageAlt: "Industrial equipment and freight logistics supporting a large capital-goods project",
+    title: "CBIC Tightens Project Import Compliance: Key Timelines under Instruction 25/2026-Customs",
+    excerpt: "CBIC Instruction 25/2026 strengthens registration checks, project-contract monitoring, amendment controls and finalisation under Heading 9801. Importers should pay particular attention to the 15-day registration decision, six-month document deadline and 60-day finalisation timeline.",
+    category: "Compliance",
+    date: "Dec 7, 2026",
+    dateISO: "2026-12-07",
+    dateModifiedISO: "2026-12-07",
+    autoPublished: true,
+    readTime: "7 min",
+    seoTitle: "Project Imports: CBIC Instruction 25/2026 Compliance Guide | GTI",
+    seoDescription: "CBIC Instruction 25/2026 explains Project Import Scheme registration, amendments, monitoring and finalisation timelines for importers using Customs Heading 9801.",
+    searchKeywords: [
+      "CBIC Instruction 25/2026-Customs",
+      "Project Import Scheme Heading 9801",
+      "Project Import Regulations 1986 compliance",
+      "Project import contract finalisation 60 days",
+      "Project import registration 15 days",
+      "Project import documents six months last consignment"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        id: "project-import-instruction-25-2026-scope",
+        heading: "Why CBIC issued Instruction 25/2026-Customs",
+        paragraphs: [
+          "On 2 December 2026, CBIC issued Instruction No. 25/2026-Customs on the Project Import Scheme under Heading 9801 of the Customs Tariff Act, 1975. The instruction directs Customs formations to strengthen registration scrutiny, monitoring of registered contracts and timely finalisation. It reinforces the need to administer project imports in accordance with the Project Imports Regulations, 1986 and the Board's earlier instructions and circulars.",
+          "Heading 9801 is not a blanket concessional route for every capital-goods purchase. It covers eligible machinery, equipment, components and specified materials required for the initial setting up or substantial expansion of a qualifying project, subject to the statutory heading and prescribed registration and assessment conditions. Importers must establish project eligibility and the goods' relationship to the registered contract."
+        ]
+      },
+      {
+        id: "project-import-registration-timelines",
+        heading: "Registration applications: completeness, deficiencies and the 15-day decision",
+        paragraphs: [
+          "The instruction requires the application and supporting documents to be scrutinised for completeness. Deficiencies are to be communicated through a single Deficiency Memo within 10 days of receipt. Letters to verify the Sponsoring Authority's recommendation and the genuineness of the Bank Guarantee are to be issued within three days where the required documents are available and the guarantee is in order; if verification is not completed within that period, it is treated as verified unless contradictory information is received.",
+          "The decision on registration is to be conveyed within 15 days of receipt of the complete application. If the application is not decided within 15 days, the instruction provides that the project-import contract is deemed to have been registered, with the matter brought to the notice of the Principal Commissioner or Commissioner. Importers should retain proof of the complete submission date and all responses to a Deficiency Memo."
+        ]
+      },
+      {
+        id: "project-import-contract-monitoring-amendments",
+        heading: "After registration: amendments, module mapping and Customs monitoring",
+        paragraphs: [
+          "A change in supplier, quantity, description or value of goods covered by a registered contract must be registered as an amendment before clearance of the goods affected by that change. Importers should not assume that an amended purchase order or invoice can be reconciled only at the contract-finalisation stage.",
+          "Existing live contracts may be mapped in the Project Import Module, preferably within 60 days of the instruction, with registers reconciled against ICES data. Customs formations are directed to review registered contracts quarterly, identify contracts with no import activity for more than six months or approaching expiry, and monitor Bills of Entry monthly. Bills of Entry pending for more than three months are to be reviewed, with particular attention to cases pending for more than one year. Related-party flags are also to be checked, with qualifying cases referred to the Special Valuation Branch."
+        ]
+      },
+      {
+        id: "project-import-finalisation-documents-and-risk",
+        heading: "Finalisation: six months for importer documents and 60 days for Customs",
+        paragraphs: [
+          "The importer must submit a statement detailing the goods imported, supported by documents evidencing their value and quantity and any other documents required by the proper officer, within six months from the date of Customs clearance for home consumption of the last consignment under the registered contract. An extension may be allowed on a written application; the decision and reasons must be recorded. If no further consignment is imported within six months after the last clearance, the project is treated as completed for the purpose of contract finalisation, with intimation to the importer and Sponsoring Authority.",
+          "The contract is not to be finalised until the Installation Certificate and, where required, the Plant Site Verification Report have been received, verified and placed on record. CBIC directs that finalisation be completed within 60 days after receipt of complete documents, subject to the applicable statutory timelines for provisional assessment. Failure to provide the required documents within the prescribed or extended period can lead to enforcement of the Bond or Bank Guarantee and demand of duty, applicable interest and penalty. Importers should reconcile equipment received, installed and used against the registered contract before the deadline."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "Who should review CBIC Instruction 25/2026-Customs?",
+        answer: "Importers with contracts registered or proposed to be registered under the Project Import Scheme, including manufacturers, infrastructure and power-project developers, EPC contractors and their customs brokers, should review the instruction with their project and compliance teams."
+      },
+      {
+        question: "What is the registration decision timeline?",
+        answer: "The decision is to be conveyed within 15 days after receipt of a complete application. The instruction provides for deemed registration if the application is not decided within that period, subject to the prescribed record and escalation process."
+      },
+      {
+        question: "When must the importer submit documents for finalisation?",
+        answer: "The importer must submit the prescribed statement and supporting documents within six months from Customs clearance for home consumption of the last consignment under the registered contract. An extension may be allowed on written application."
+      },
+      {
+        question: "Is the 60-day period the importer's deadline to submit finalisation documents?",
+        answer: "No. The importer's normal document-submission period is six months from the last consignment's home-consumption clearance. The 60-day period in the instruction is the timeline for Customs to complete contract finalisation after complete documents are received, subject to applicable statutory timelines."
+      },
+      {
+        question: "What happens if a supplier or quantity changes after contract registration?",
+        answer: "A change in supplier, quantity, description or value must be registered as an amendment under the Project Import Regulations before clearance of the goods covered by that change."
+      }
+    ],
+    sources: [
+      {
+        label: "CBIC — Instruction No. 25/2026-Customs, 2 December 2026",
+        url: "https://taxinformation.cbic.gov.in/api/cbic-instruction-msts/download/1000599/ENG"
+      },
+      {
+        label: "India Code — Customs Tariff Act, 1975, First Schedule, Chapter 98 and Heading 9801",
+        url: "https://www.indiacode.nic.in/bitstream/123456789/8774/1/a197551.pdf"
+      },
+      {
+        label: "India Code — First Schedule, Chapter 98: Project Imports",
+        url: "https://indiacode.ecourtsindia.com/customs-tariff/9801/"
+      },
+      {
+        label: "GTI services — Import compliance and customs documentation advisory",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ]
+  },
+  {
+    slug: "india-antidumping-duty-chinese-flat-rolled-aluminium-2026",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    imageAlt: "Customs compliance checklist for imported industrial metal products",
+    title: "India Continues Anti-Dumping Duty on Chinese Flat-Rolled Aluminium: Rates, Exclusions and Invoice Checks",
+    excerpt: "Notification 31/2026-Customs (ADD) continues anti-dumping duty for five years on specified flat-rolled aluminium products under headings 7606 and 7607. The residual rate is USD 449 per metric tonne, while two named Chinese producers have conditional nil rates.",
+    category: "Trade Policy",
+    date: "Dec 7, 2026",
+    dateISO: "2026-12-07",
+    dateModifiedISO: "2026-12-07",
+    autoPublished: true,
+    readTime: "7 min",
+    seoTitle: "India Aluminium Anti-Dumping Duty 2026: China, USD 449/MT | GTI",
+    seoDescription: "Check India's five-year anti-dumping duty on Chinese flat-rolled aluminium under Notification 31/2026, including producer-specific nil rates, USD 449/MT residual duty and exclusions.",
+    searchKeywords: [
+      "Notification 31/2026-Customs ADD aluminium",
+      "India anti-dumping duty Chinese aluminium 2026",
+      "flat rolled aluminium 7606 7607 anti-dumping",
+      "USD 449 per metric tonne aluminium duty",
+      "Arconic Kunshan Granges Aluminium Shanghai nil duty",
+      "Chinese aluminium imports manufacturer declaration India"
+    ],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+        id: "aluminium-add-notification-31-2026",
+        heading: "A five-year continuation under Notification 31/2026-Customs (ADD)",
+        paragraphs: [
+          "On 1 December 2026, the Ministry of Finance issued Notification No. 31/2026-Customs (ADD), continuing anti-dumping duty on specified Certain Flat Rolled Products of Aluminium falling under tariff headings 7606 and 7607 and originating in or exported from the People's Republic of China. The notification follows DGTR's sunset-review final findings dated 3 September 2026, which concluded that ending the existing measure was likely to lead to continuation or recurrence of dumping and injury.",
+          "The 2026 notification supersedes Notification No. 68/2021-Customs (ADD), subject to the usual saving for things already done or omitted before supersession. The new duty applies for five years from publication in the Official Gazette unless revoked, superseded or amended earlier. Importers should use the new notification's table and product exclusions rather than rely on an old rate sheet."
+        ]
+      },
+      {
+        id: "aluminium-add-producer-specific-rates",
+        heading: "The rate depends on origin, export country and producer",
+        paragraphs: [
+          "For Chinese-origin goods produced by Arconic (Kunshan) Aluminum Products Co., Ltd. or Granges Aluminium (Shanghai) Co., Ltd., the table specifies a nil rate where the goods are exported from any country, including China. For Chinese-origin goods from any other producer, the rate is USD 449 per metric tonne. A separate table row applies USD 449 per metric tonne to goods originating in a country other than China but exported from China, irrespective of producer.",
+          "The nil rates for the two named producers are conditional. The importer must present a valid commercial invoice carrying a dated and signed declaration from an official of the issuing entity, identified by name and function, certifying that the quantity covered by the invoice was manufactured by the named producer in China. If that invoice declaration is not presented, the rate applicable to other producers applies. Customs retains its independent verification powers."
+        ]
+      },
+      {
+        id: "aluminium-add-product-exclusions",
+        heading: "Check the product exclusions before calculating duty",
+        paragraphs: [
+          "The notification excludes specified products, including can-body stock and can-end stock used to make aluminium cans, aluminium foil up to 80 microns, specified clad products with compatible non-clad foil from 5 to 80 microns, lithograde aluminium coils wider than 1,150 mm, and colour-coated coils with thickness above 80 microns but below 120 microns.",
+          "It also provides narrowly described exclusions for certain clad aluminium tube materials and aluminium fin strip imported by an actual user for specified radiator-tube, air-cooled-condenser or industrial dry-cooling uses. Those exclusions are conditional: at import, the importer must provide consistent commercial invoice and purchase-order descriptions, an end-use certificate supported by the customer or OEM specification or drawing, an undertaking to pay duty and applicable interest if the specified use is not met, and compliance with the Customs (Import of Goods at Concessional Rate of Duty or for Specified End Use) Rules, 2022."
+        ]
+      },
+      {
+        id: "aluminium-add-importer-action-checklist",
+        heading: "What aluminium importers should verify before shipment and clearance",
+        paragraphs: [
+          "First, confirm that the goods match the notification's product description and are not within an exclusion. Then establish the country of origin separately from the country of export and identify the actual producer. Do not apply the nil rate merely because a supplier or trading company is located in a particular country. Obtain the prescribed manufacturer declaration on the commercial invoice before claiming the rate for Arconic (Kunshan) or Granges Aluminium (Shanghai).",
+          "For the residual rate, calculate the exposure using the notified USD-per-metric-tonne amount and the exchange-rate rule in the notification; the duty is payable in Indian currency. Where a specialised actual-user exclusion is claimed, prepare the purchase order, invoice, OEM/customer specification, end-use certificate and undertaking before import. The tariff headings alone are not sufficient to decide coverage. GTI can help importers review classification, origin evidence and trade-remedy documentation."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "Which products are covered by Notification 31/2026-Customs (ADD)?",
+        answer: "The measure covers specified Certain Flat Rolled Products of Aluminium falling under headings 7606 or 7607, subject to the product description and the exclusions stated in the notification."
+      },
+      {
+        question: "What is the residual anti-dumping duty rate?",
+        answer: "The notification specifies USD 449 per metric tonne for Chinese-origin goods from producers other than Arconic (Kunshan) Aluminum Products Co., Ltd. and Granges Aluminium (Shanghai) Co., Ltd., and for goods of non-Chinese origin exported from China."
+      },
+      {
+        question: "Which producers have a nil rate?",
+        answer: "Arconic (Kunshan) Aluminum Products Co., Ltd. and Granges Aluminium (Shanghai) Co., Ltd. have nil rates for Chinese-origin goods, regardless of export country, subject to presentation of the prescribed dated and signed commercial-invoice declaration."
+      },
+      {
+        question: "Does the notification cover every aluminium foil product?",
+        answer: "No. The notification expressly excludes aluminium foil up to 80 microns and other specifically described categories. Importers must compare the exact product specifications with the notification's coverage and exclusions."
+      },
+      {
+        question: "How long does the continued duty remain in force?",
+        answer: "The duty applies for five years from the date of publication in the Official Gazette unless it is revoked, superseded or amended earlier."
+      }
+    ],
+    sources: [
+      {
+        label: "Government of India Gazette — Notification No. 31/2026-Customs (ADD), 1 December 2026",
+        url: "https://egazette.gov.in/WriteReadData/2026/278349.pdf"
+      },
+      {
+        label: "CBIC — Notification No. 31/2026-Customs (ADD), 1 December 2026",
+        url: "https://taxinformation.cbic.gov.in/api/cbic-notification-msts/download/1010848/ENG"
+      },
+      {
+        label: "DGTR — Final findings in sunset review of certain flat-rolled aluminium products from China, 3 September 2026",
+        url: "https://dgtr.gov.in/sites/default/files/2026-09/Final_Hindi_FF_FRP_03.09.2026.pdf"
+      },
+      {
+        label: "GTI services — Import compliance and customs due-diligence advisory",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ]
+  },
 ];
