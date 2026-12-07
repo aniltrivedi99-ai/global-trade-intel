@@ -110,7 +110,7 @@ const credentials = [
 const About = () => (
   <div>
     <SEO
-      title="About Global Trade Intell | International Trade Advisory & EXIM Expertise"
+      title="About Global Trade Intell | EXIM Advisory"
       description="Learn about Global Trade Intell and its founder, Anil G. Trivedi, with 23+ years of practical EXIM experience in export operations, market research, buyer intelligence, due diligence and trade advisory."
       path="/about"
       keywords="international trade consultant, export-import consultant, EXIM consultant, export market research, buyer identification, buyer due diligence, trade intelligence, export compliance, international trade advisory, export strategy, trade risk assessment"
