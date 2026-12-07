@@ -40,14 +40,14 @@ const sortedArticles = hasCurrentRanking
 const Insights = () => (
   <div>
     <SEO
-      title="Trade Insights | Export Markets & Compliance"
-      description="Expert insights on global trade, export markets, customs and trade compliance, buyer due diligence, KYC and supply chain strategy."
+      title="Export & Import Insights | Market Access & Compliance"
+      description="Evidence-led export and import insights for Indian and international trade professionals. Explore market opportunities, customs and regulatory changes, trade agreements, buyer risk and supply-chain developments."
       path="/insights"
       keywords="trade insights, export market research, trade compliance, customs, buyer due diligence, KYC, supply chain, international trade analysis"
     />
     <section className="bg-primary text-primary-foreground py-20">
       <div className="container text-center max-w-2xl">
-        <h1 className="text-4xl font-bold mb-4">Insights & Analysis</h1>
+        <h1 className="text-4xl font-bold mb-4">Export & Import Insights for Global Trade Professionals</h1>
         <p className="text-primary-foreground/70 text-lg">
           Expert perspectives on global trade, market trends, and export strategy.
         </p>
