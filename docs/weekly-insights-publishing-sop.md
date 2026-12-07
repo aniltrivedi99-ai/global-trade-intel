@@ -136,15 +136,17 @@ The Insights page must display the four most-read article pages in the first row
 - Preserve the website's existing overall design and navigation. Only change article ordering and the grid column count required to display four ranked cards across on larger desktop screens.
 
 ## Weekly completion report
-After each successful deployment, report:
+After each release, provide a batch reconciliation table listing every candidate Anil supplied/requested or identified in the reporting period, with its classification (NEW ARTICLE / DUPLICATE / NO MATERIAL CHANGE / UPDATE EXISTING / HOLD / REJECT), decision and reason. For every published or updated article, report:
 - article title and public URL
-- publication date
+- publication date or last-modified date
 - short summary of audience relevance
 - SEO title, description and focus keywords
 - primary sources
 - Git commit
 - Vercel production deployment state
-- confirmation that sitemap includes the URL and lastmod
+- confirmation that the live Insights page displays the new distinct article link
+- confirmation that the sitemap includes the URL and correct lastmod
 - any caveat or indexing status that has actually been verified
+State the exact number of new articles published and existing articles materially updated. Do not report only the first article when the release contains multiple.
 
 If a connected Vercel or GitHub action is unavailable in a scheduled run, do not pretend a commit or deployment occurred. Provide the prepared article content and clearly flag the required action.
