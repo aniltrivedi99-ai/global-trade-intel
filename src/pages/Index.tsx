@@ -37,7 +37,7 @@ const Index = () => (
   <div>
     <SEO
       title="Export-Import Consultant India | Global Trade Intell"
-      description="Data-driven export-import consulting: global trade analytics, buyer search & KYC, due diligence, customs and trade compliance, market research and export strategy."
+      description="India-based export-import consulting for manufacturers, exporters and importers: market-entry strategy, overseas buyer search and due diligence, export compliance, trade documentation and risk advisory."
       path="/"
       keywords="export consulting, import consulting, trade intelligence, trade data analytics, buyer search, KYC, due diligence, customs compliance, trade compliance, market research, export strategy, risk analysis"
     />
@@ -61,7 +61,7 @@ const Index = () => (
             Global Trade Advisory
           </span>
           <h1 className="text-4xl md:text-6xl font-extrabold leading-tight text-primary-foreground text-balance">
-            Smarter Global Trade Decisions
+            Export-Import Consulting & Trade Advisory for Global Markets
           </h1>
           <p className="text-lg text-primary-foreground/80 leading-relaxed max-w-xl">
             Unlock new markets, reduce risk, and maximize export potential with data-driven intelligence and expert consulting.
