@@ -166,6 +166,9 @@ export const articles: Article[] = [
     title: "EU Trade Defence: What Indian Steel and PVDF Exporters Need to Know",
     excerpt:
       "The EU has imposed a definitive 9.5% anti-dumping duty on specified Indian cold-rolled steel and introduced customs registration for specified Indian-origin PVDF. The legal status, product scope and exporter response are different in each case.",
+    seoTitle: "EU Anti-Dumping: Indian Steel & PVDF Export Rules | GTI",
+    seoDescription: "Review the EU’s 9.5% anti-dumping duty on specified Indian cold-rolled steel and customs registration of Indian-origin PVDF, including scope and exporter actions.",
+    searchKeywords: ["EU anti-dumping duty Indian steel 2026","EU cold-rolled steel anti-dumping 9.5%","EU PVDF anti-dumping investigation India","EU customs registration PVDF 2026","Indian steel exporters EU compliance","Indian PVDF exporters European Union"],
     category: "Trade Policy",
     date: "Nov 24, 2026",
     dateISO: "2026-11-24",
@@ -214,6 +217,9 @@ export const articles: Article[] = [
     title: "Top 10 Emerging Export Markets in 2026",
     excerpt:
       "Discover which markets are poised for significant growth and how to position your business to take advantage.",
+    seoTitle: "Emerging Export Markets 2026: Market Selection Guide | GTI",
+    seoDescription: "A starting framework for assessing export destinations through economic growth, import demand, trade-agreement access and market-entry conditions. Validate product-level demand before prioritising a market.",
+    searchKeywords: ["emerging export markets 2026","export market selection for Indian exporters","international market research","global import demand analysis","market entry assessment","export destination screening"],
     category: "Market Trends",
     date: "Apr 10, 2026",
     dateISO: "2026-04-10",
@@ -234,6 +240,9 @@ export const articles: Article[] = [
     title: "Understanding New EU Trade Regulations",
     excerpt:
       "A comprehensive breakdown of the latest EU trade policy changes and their impact on exporters worldwide.",
+    seoTitle: "EU Trade Rules for Exporters: 2026 Compliance Guide | GTI",
+    seoDescription: "An introductory overview of EU trade-policy changes affecting exporters, including carbon measures, product requirements and preferential rules of origin. Confirm current scope before shipment.",
+    searchKeywords: ["EU trade regulations 2026","EU export compliance for Indian exporters","CBAM requirements exporters","EU digital product passport","EU rules of origin","European Union market access compliance"],
     category: "Trade Policy",
     date: "Apr 5, 2026",
     dateISO: "2026-04-05",
@@ -253,6 +262,9 @@ export const articles: Article[] = [
     title: "How AI Is Transforming Trade Data Analysis",
     excerpt:
       "Machine learning and AI are revolutionizing how businesses analyze trade flows and predict market movements.",
+    seoTitle: "AI in Trade Data Analysis: Export Intelligence | GTI",
+    seoDescription: "Explore how AI can support trade-flow analysis, buyer discovery, price benchmarking and risk monitoring, alongside the data-quality and human-validation checks businesses need.",
+    searchKeywords: ["AI in trade data analysis","AI export market intelligence","trade data analytics","AI buyer discovery","import export data analysis","trade risk monitoring"],
     category: "Technology",
     date: "Mar 28, 2026",
     dateISO: "2026-03-28",
@@ -272,6 +284,9 @@ export const articles: Article[] = [
     title: "Supply Chain Resilience: Lessons from 2025",
     excerpt:
       "Key takeaways from last year's supply chain disruptions and strategies for building more resilient networks.",
+    seoTitle: "Supply Chain Resilience for Exporters: Risk Guide | GTI",
+    seoDescription: "An introductory guide to supply-chain resilience for exporters, covering route diversification, supplier visibility and contractual flexibility when disruptions affect shipments.",
+    searchKeywords: ["supply chain resilience for exporters","export supply chain risk management","supplier diversification","freight route risk","international logistics resilience","export contract flexibility"],
     category: "Supply Chain",
     date: "Mar 20, 2026",
     dateISO: "2026-03-20",
@@ -291,6 +306,9 @@ export const articles: Article[] = [
     title: "ASEAN Free Trade Agreements: Opportunities for Exporters",
     excerpt:
       "How to leverage ASEAN's expanding trade agreements for competitive advantage in Southeast Asian markets.",
+    seoTitle: "ASEAN Free Trade Agreements: Tariffs & Origin | GTI",
+    seoDescription: "Understand how ASEAN-related trade agreements can affect tariffs, rules of origin and certificates of origin, and why exporters should compare product-specific preference rules.",
+    searchKeywords: ["ASEAN free trade agreements","ASEAN rules of origin","ASEAN certificate of origin","RCEP tariff preferences","ASEAN exporter market access","preferential tariff eligibility"],
     category: "Market Trends",
     date: "Mar 12, 2026",
     dateISO: "2026-03-12",
@@ -310,6 +328,9 @@ export const articles: Article[] = [
     title: "Export Compliance Checklist for New Exporters",
     excerpt:
       "Essential steps every new exporter should follow to ensure compliance with international trade regulations.",
+    seoTitle: "Export Compliance Checklist: Pre-Shipment Guide | GTI",
+    seoDescription: "Review core pre-shipment checks for new exporters, including HS classification, restricted-party screening, licensing, labelling, Incoterms and export documentation.",
+    searchKeywords: ["export compliance checklist","pre-shipment compliance India","HS code classification exporter","export licensing India","restricted party screening","export documentation checklist"],
     category: "Compliance",
     date: "Mar 5, 2026",
     dateISO: "2026-03-05",
