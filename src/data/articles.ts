@@ -1285,7 +1285,7 @@ export const articles: Article[] = [
         "url": "https://www.globaltradeintell.com/services"
       }
     ],
-  }
+  },
   {
     slug: "icegate-api-ad-code-incentive-account-verification-2026",
     image: complianceChecklistImg,
