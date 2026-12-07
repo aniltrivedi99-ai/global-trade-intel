@@ -3,6 +3,21 @@ import { StaticRouter } from "react-router-dom/server";
 import { HelmetProvider } from "react-helmet-async";
 import { AppShell } from "./App";
 import { articles } from "@/data/articles";
+import docComplianceImg from "@/assets/service-documentation-compliance.jpg";
+import docComplianceAvif from "@/assets/service-documentation-compliance.jpg?format=avif&w=720&quality=55";
+import docComplianceWebp from "@/assets/service-documentation-compliance.jpg?format=webp&w=720&quality=68";
+import exportConsultingImg from "@/assets/service-export-consulting.jpg";
+import exportConsultingAvif from "@/assets/service-export-consulting.jpg?format=avif&w=720&quality=55";
+import exportConsultingWebp from "@/assets/service-export-consulting.jpg?format=webp&w=720&quality=68";
+import marketIntelligenceImg from "@/assets/service-market-intelligence.jpg";
+import marketIntelligenceAvif from "@/assets/service-market-intelligence.jpg?format=avif&w=720&quality=55";
+import marketIntelligenceWebp from "@/assets/service-market-intelligence.jpg?format=webp&w=720&quality=68";
+import tradeAnalyticsImg from "@/assets/service-trade-analytics.jpg";
+import tradeAnalyticsAvif from "@/assets/service-trade-analytics.jpg?format=avif&w=720&quality=55";
+import tradeAnalyticsWebp from "@/assets/service-trade-analytics.jpg?format=webp&w=720&quality=68";
+import buyerDueDiligenceImg from "@/assets/service-buyer-due-diligence.jpg";
+import buyerDueDiligenceAvif from "@/assets/service-buyer-due-diligence.jpg?format=avif&w=720&quality=55";
+import buyerDueDiligenceWebp from "@/assets/service-buyer-due-diligence.jpg?format=webp&w=720&quality=68";
 
 export const getPrerenderPaths = () => [
   "/",
@@ -75,6 +90,21 @@ export const getPrerenderAssetMappings = () => {
 
   mappings.push(
     imageMapping("/src/assets/hero-globe.jpg", "/src/assets/hero-globe.jpg", "jpg"),
+    imageMapping(docComplianceImg, docComplianceImg, "jpg"),
+    imageMapping(docComplianceAvif, docComplianceImg, "avif"),
+    imageMapping(docComplianceWebp, docComplianceImg, "webp"),
+    imageMapping(exportConsultingImg, exportConsultingImg, "jpg"),
+    imageMapping(exportConsultingAvif, exportConsultingImg, "avif"),
+    imageMapping(exportConsultingWebp, exportConsultingImg, "webp"),
+    imageMapping(marketIntelligenceImg, marketIntelligenceImg, "jpg"),
+    imageMapping(marketIntelligenceAvif, marketIntelligenceImg, "avif"),
+    imageMapping(marketIntelligenceWebp, marketIntelligenceImg, "webp"),
+    imageMapping(tradeAnalyticsImg, tradeAnalyticsImg, "jpg"),
+    imageMapping(tradeAnalyticsAvif, tradeAnalyticsImg, "avif"),
+    imageMapping(tradeAnalyticsWebp, tradeAnalyticsImg, "webp"),
+    imageMapping(buyerDueDiligenceImg, buyerDueDiligenceImg, "jpg"),
+    imageMapping(buyerDueDiligenceAvif, buyerDueDiligenceImg, "avif"),
+    imageMapping(buyerDueDiligenceWebp, buyerDueDiligenceImg, "webp"),
   );
 
   return mappings;
