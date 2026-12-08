@@ -246,7 +246,7 @@ export const articles: Article[] = [
     autoPublished: true,
     readTime: "8 min",
     seoTitle: "EU CBAM and EUDR 2026–28: Exporter Compliance Guide | GTI",
-    seoDescription: "A dated exporter guide to the EU's CBAM downstream-products political agreement and EUDR certification repository, product scope, application dates and practical supplier-data preparation.",
+    seoDescription: "The EU's proposed CBAM expansion and new EUDR certification repository create practical preparation priorities for exporters. Check legal status, scope and dates.",
     searchKeywords: [
       "EU CBAM downstream products 2028",
       "CBAM 417 products European Union",
@@ -1816,7 +1816,7 @@ export const articles: Article[] = [
     autoPublished: true,
     readTime: "5 min",
     seoTitle: "UK Coated-Steel Anti-Dumping: India Exporter Guide | GTI",
-    seoDescription: "Understand UK Trade Remedies Notice 2026/34 on coated steel from India: covered products, import registration from 4 December, the 17 December participation date and potential retrospective duty exposure.",
+    seoDescription: "UK Notice 2026/34 registers specified coated-steel imports from India from 4 December. Check product scope, exclusions and potential retrospective duty exposure.",
     searchKeywords: [
       "UK coated steel anti-dumping investigation India",
       "Trade Remedies Notice 2026/34",
@@ -1917,7 +1917,7 @@ export const articles: Article[] = [
     autoPublished: true,
     readTime: "6 min",
     seoTitle: "India Offshore Fish Harvest Customs Rules 2027 | GTI",
-    seoDescription: "Understand India's 2026 customs rules for offshore fish harvested by Indian-flagged vessels: duty-free entry conditions, foreign-port exports, transshipment, electronic reports and records from 1 January 2027.",
+    seoDescription: "India's offshore fish-harvest customs rules start 1 January 2027. Review duty-free conditions, foreign-port landing, transshipment and catch records.",
     searchKeywords: [
       "India offshore fish harvest customs rules 2027",
       "Notification 38/2026-Customs fish harvested",
