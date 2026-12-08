@@ -262,40 +262,40 @@ export const articles: Article[] = [
         "id": "eu-cbam-december-2026-political-agreement",
         "heading": "CBAM: political agreement proposes 417 downstream products from 2028",
         "paragraphs": [
-          "On 1 December 2026, the European Commission welcomed a political agreement between the European Parliament and the Council to strengthen the Carbon Border Adjustment Mechanism (CBAM). The central change is a proposed extension to 417 selected downstream products that are intensive in steel and aluminium and considered at high risk of carbon leakage. The Commission identifies 1 January 2028 as the proposed start date for the downstream extension.",
-          "The selection criteria described by the Commission include carbon-related production cost of at least 5% of a product's total cost, imports representing at least 10% of the relevant EU market volume, and associated production emissions of at least 150 kilotonnes of CO₂. The selected products contain, on average, almost 80% steel and aluminium content. The Commission estimates that the annual value of imports under the expanded scope could rise from €111 billion to €265 billion. These are Commission estimates, not a guarantee of the final trade value."
+          "On 1 December 2026, the European Commission announced a political agreement to strengthen CBAM by adding 417 selected downstream products intensive in steel and aluminium and considered at risk of carbon leakage. The proposed application date is 1 January 2028.",
+          "Selection criteria include carbon-related production cost of at least 5% of total cost, EU import volume of at least 10% of the market and production emissions of at least 150 kilotonnes. Selected products contain nearly 80% steel and aluminium on average. The Commission estimates annual affected imports could rise from €111 billion to €265 billion; these are estimates, not final trade data."
         ]
       },
       {
         "id": "eu-cbam-current-legal-status-and-exporter-preparation",
         "heading": "What exporters should do before the CBAM extension is enacted",
         "paragraphs": [
-          "The 1 December announcement is a political agreement, not yet the final adopted legal text. The European Parliament and Council must formally adopt the package, which will enter into force 20 days after publication in the Official Journal. Exporters should therefore avoid treating the 417-product list or the 1 January 2028 date as an already operative new obligation until the final legislation and annexes are published.",
-          "Manufacturers supplying the EU should nevertheless identify the relevant EU Combined Nomenclature (CN) codes for their products, map steel and aluminium inputs, and ask suppliers what embedded-emissions data can be substantiated. They should discuss the data format and verification expectations with EU buyers and monitor the final CN list and implementing provisions. Product descriptions alone cannot establish whether an item falls within the expanded scope."
+          "The agreement is not yet operative law. The European Parliament and Council must formally adopt the package; it enters into force 20 days after publication in the Official Journal. Treat the date and 417-product scope as proposed until the final text and annexes are published.",
+          "Manufacturers should map EU Combined Nomenclature (CN) codes, steel and aluminium inputs, and suppliers able to evidence embedded emissions. Ask EU buyers for data formats and verification expectations; product descriptions alone cannot establish inclusion."
         ]
       },
       {
         "id": "eu-eudr-certification-repository-and-waste-guidance",
         "heading": "EUDR: a new certification-schemes repository and waste clarification",
         "paragraphs": [
-          "On 4 December 2026, the European Commission announced the launch of its EUDR Certification Schemes Repository. It provides information on public and private certification schemes and other independent verification systems relevant to commodities covered by the EU Deforestation Regulation. The Commission said a separate repository of producing-country legislation would follow. These repositories are reference tools to support implementation; the existence of a certificate does not by itself discharge an operator's EUDR due-diligence obligations.",
-          "The Commission also published clarification on the EUDR waste exemption and its interaction with the Waste Framework Directive, including explanations relating to wood residues, palm oil mill effluent, used cooking oil and palm fatty acid distillate. Whether a particular material qualifies as waste depends on the applicable legal definitions and the facts. Exporters should not assume that a by-product, residue or recovered material is automatically outside EUDR scope."
+          "On 4 December, the Commission launched an EUDR Certification Schemes Repository listing public and private certification and independent verification schemes. A separate producing-country legislation repository is planned. The repository is a reference tool; holding a certificate does not discharge statutory due-diligence duties.",
+          "The Commission also clarified the EUDR waste exemption for materials including wood residues, palm oil mill effluent, used cooking oil and palm fatty acid distillate (PFAD). Whether a material qualifies as waste depends on legal definitions and facts; a by-product is not automatically exempt."
         ]
       },
       {
         "id": "eu-eudr-covered-products-and-application-dates",
         "heading": "EUDR product scope, due diligence and application dates",
         "paragraphs": [
-          "The EUDR covers cattle, cocoa, coffee, oil palm, rubber, soya and wood, together with certain products listed in Annex I. Relevant operators must be able to demonstrate that covered products are deforestation-free, legally produced under the relevant laws of the country of production, and supported by the prescribed due-diligence statement or simplified declaration. The required information can include geolocation of the plot of production. The exact product scope must be checked against the current Annex I, including amendments.",
-          "The European Commission currently lists 30 December 2026 as the application date for large and medium-sized companies and micro and small companies already covered by the EU Timber Regulation. The application date for other micro and small enterprises is 30 June 2027. Products newly added to Annex I through the relevant Delegated Act come into scope on 30 December 2027. Businesses should confirm their operator or trader role and the product-specific rules with their EU importer or competent adviser."
+          "EUDR covers cattle, cocoa, coffee, oil palm, rubber, soya, wood and specified Annex I products. Operators must demonstrate deforestation-free status and legal production using due-diligence information that can include plot geolocation and the prescribed statement or declaration. Verify the current Annex I for each product.",
+          "Commission application dates are 30 December 2026 for large and medium-sized operators and traders, and micro and small businesses already covered by the EU Timber Regulation; and 30 June 2027 for other micro and small enterprises. Products newly added to Annex I by the relevant delegated act apply from 30 December 2027. Confirm your legal role and product scope."
         ]
       },
       {
         "id": "eu-cbam-eudr-exporter-action-checklist",
         "heading": "A practical preparation checklist for exporters and suppliers",
         "paragraphs": [
-          "For CBAM, identify EU CN classifications, metal input content and suppliers capable of providing reliable production and emissions information. For EUDR, map each product to Annex I, identify the production plot and upstream actors, obtain traceability and legality information, and determine who in the EU supply chain is responsible for the due-diligence statement. Ask buyers what information they require and by when. Do not rely on a broad product name, a general sustainability certificate or an old compliance checklist as proof that a shipment meets the applicable rule.",
-          "CBAM and EUDR address different risks and use different evidence. CBAM concerns the carbon content and financial treatment of covered imports; EUDR addresses deforestation-free status, legality and traceability for specified commodities and derived products. GTI can help exporters review EU market-access requirements, product classification and supplier-documentation readiness as the final legal instruments and deadlines approach."
+          "For CBAM, classify EU CN codes, map metal inputs and obtain verifiable emissions data. For EUDR, map Annex I products, plot geolocation, suppliers, traceability and legality evidence. Confirm the EU importer's due-diligence responsibilities and documentation timetable.",
+          "CBAM addresses carbon-related costs; EUDR addresses deforestation, legality and traceability. A sustainability certificate does not replace EUDR due diligence. GTI can help review EU product classification, market-access scope and supplier-document readiness."
         ]
       }
     ],
@@ -1832,32 +1832,32 @@ export const articles: Article[] = [
         "id": "uk-coated-steel-registration-what-changed",
         "heading": "What changed: investigation and import registration",
         "paragraphs": [
-          "The UK Trade Remedies Authority (TRA) initiated dumping investigation AD0098 on 2 December 2026 into specified coated-steel products originating in India, Taiwan, Türkiye and Vietnam. Trade Remedies Notice 2026/34, published on 3 December, directs HM Revenue and Customs (HMRC) to register imports of the goods covered by the investigation from 4 December 2026. The notice is a procedural step while the investigation continues; it is not a final finding of dumping or injury and does not itself impose a definitive anti-dumping duty.",
-          "There are two different registration processes to understand. HMRC is registering import entries for the specified goods. Separately, the TRA has invited affected businesses that wish to participate in the investigation to register their interest through the Trade Remedies Service by 17 December 2026. Exporters should not confuse an import-registration requirement with the opportunity to participate in the case."
+          "The UK Trade Remedies Authority (TRA) opened dumping investigation AD0098 on 2 December 2026 into specified coated-steel products originating in India, Taiwan, Türkiye and Vietnam. Notice 2026/34, published on 3 December, directs HM Revenue and Customs (HMRC) to register covered imports from 4 December. Registration is a procedural step in an ongoing investigation, not a final finding of dumping or injury and not a definitive anti-dumping duty.",
+          "Two separate processes apply: HMRC registers import entries for covered goods; separately, businesses wishing to participate should register interest through the TRA's Trade Remedies Service by 17 December 2026. Exporters should not confuse the import-entry measure with the opportunity to participate in AD0098."
         ]
       },
       {
         "id": "uk-coated-steel-products-and-tariff-codes",
         "heading": "Which coated-steel products are covered?",
         "paragraphs": [
-          "The investigation concerns certain flat-rolled products of non-alloy and alloy steel, other than stainless steel, plated or coated with zinc and/or aluminium, whether pre-painted or not. The description includes specified products painted, varnished or coated with plastics on at least one side. The notice lists UK Global Tariff commodity codes principally within headings 7210, 7212, 7225 and 7226, including a detailed list of ten- and eight-digit tariff lines.",
-          "The product description also contains exclusions. These include specified sandwich panels used in building applications, products with a final zinc-dust coating meeting the stated zinc-content condition, and products whose substrate has a metallic chromium or tin coating. A tariff heading alone is not enough to decide whether a shipment is covered: exporters and UK importers must compare the product's composition, dimensions, coating, processing and exact UK commodity code against the notice."
+          "The case concerns certain flat-rolled non-alloy and alloy steel, excluding stainless steel, plated or coated with zinc and/or aluminium, whether pre-painted or not, and specified products painted, varnished or plastic-coated on at least one side. The notice lists UK Global Tariff codes mainly in headings 7210, 7212, 7225 and 7226. The detailed commodity-code list and product description control.",
+          "Exclusions include specified sandwich panels used in building applications, qualifying zinc-dust-coated products, and products whose substrate has a metallic chromium or tin coating. A heading alone cannot decide coverage: compare grade, dimensions, coating, processing, exact UK code and the exclusion conditions."
         ]
       },
       {
         "id": "uk-coated-steel-retrospective-duty-exposure",
         "heading": "Registration is not a duty—but it can create future exposure",
         "paragraphs": [
-          "No final anti-dumping duty rate has been set by Trade Remedies Notice 2026/34. The investigation must proceed before the TRA reaches its findings and any remedy can be considered. The notice explains that, if a definitive remedy is implemented for registered goods, duties may be payable for a period extending to a date up to 90 days before implementation of a provisional remedy, subject to the UK legal conditions. This is a potential consequence, not an automatic charge on every shipment registered from 4 December.",
-          "The commercial risk therefore depends on whether the goods fall within the investigated scope, the investigation's eventual findings and the measure, if any, that is implemented. UK importers may need to assess potential duty exposure in landed-cost calculations and contracts, while Indian exporters should be prepared to substantiate product specifications, origin and sales information if requested during the investigation."
+          "Notice 2026/34 does not set a final anti-dumping rate. The investigation must conclude before a remedy can be recommended and implemented. The notice explains that, if a definitive remedy is applied to registered goods, duty may be chargeable for a period up to 90 days before provisional measures, subject to the UK legal conditions. This is a potential consequence, not an automatic charge on every shipment registered from 4 December.",
+          "Exposure depends on whether goods fall within scope, the findings and any remedy imposed. UK importers should assess possible landed-cost exposure; Indian exporters should preserve product specifications, origin, cost and sales records and support official information requests."
         ]
       },
       {
         "id": "uk-coated-steel-exporter-action-checklist",
         "heading": "What Indian exporters and UK importers should do now",
         "paragraphs": [
-          "Start by mapping each exported product to the full goods description and commodity-code list in the notice. Record the grade, width, thickness, coating type, whether the product is pre-painted, further processing and any claimed exclusion. Confirm country of origin separately from the country of dispatch, and reconcile the classification used by the Indian exporter with the UK importer's declaration.",
-          "Businesses wishing to participate should review the TRA's AD0098 case information and the 17 December 2026 registration-of-interest date. Exporters should preserve production and cost records, invoices, sales volumes, customer and product data, and origin evidence; they should respond to any official questionnaire only against the TRA's instructions. Discuss how potential retrospective trade-remedy exposure is handled in existing and new supply contracts, and keep UK buyers informed as the investigation progresses. GTI's trade-compliance advisory service can assist with product-scope, tariff-code and export-document reviews."
+          "Map each product to the complete description and code list. Record grade, width, thickness, coating type, pre-painting and further processing, and assess exclusions. Verify origin separately from dispatch country, and reconcile the Indian exporter's classification with the UK importer's declaration.",
+          "Businesses wishing to participate should review the AD0098 case page and the 17 December 2026 registration-of-interest date. Preserve production, cost, invoice, volume, customer, product and origin records, and answer any TRA questionnaire only under official instructions. Discuss potential retrospective exposure in supply contracts and keep UK buyers updated. GTI can help review product scope, UK codes and export documentation."
         ]
       }
     ],
@@ -1933,32 +1933,32 @@ export const articles: Article[] = [
         "id": "india-offshore-fish-harvest-rules-effective-date",
         "heading": "A new customs framework starts on 1 January 2027",
         "paragraphs": [
-          "The Ministry of Finance has notified a specific customs framework for fish harvested by Indian-flagged fishing vessels beyond India's territorial waters. The framework comprises Notification No. 38/2026-Customs dated 1 December 2026, which makes the Rules; Notification No. 100/2026-Customs (N.T.) dated 2 December 2026, which makes the Regulations; and CBIC Circular No. 52/2026-Customs dated 2 December 2026, which explains implementation. The Rules and Regulations take effect on 1 January 2027.",
-          "The Rules define fish harvested to include finfish, molluscs, crustaceans and seaweeds, including parts, while excluding marine mammals, reptiles and seabirds. The framework deals with catch brought into India, catch landed at a foreign port, and catch transferred at sea to an Indian-flagged mother vessel. It is not a general customs exemption for all seafood imports or for catch obtained from foreign-flagged vessels."
+          "The Ministry of Finance notified a customs framework for fish harvested beyond India's territorial waters by Indian-flagged vessels: Notification 38/2026-Customs (Rules), dated 1 December; Notification 100/2026-Customs (N.T.) (Regulations), dated 2 December; and CBIC Circular 52/2026-Customs (implementation), dated 2 December. The Rules and Regulations start on 1 January 2027.",
+          "“Fish harvested” covers finfish, molluscs, crustaceans and seaweeds, including parts, but excludes marine mammals, reptiles and seabirds. The framework covers catch brought to India, catch landed at a foreign port and catch transferred at sea to an Indian-flagged mother vessel; it is not a general exemption for imported seafood or catch from foreign-flagged vessels."
         ]
       },
       {
         "id": "india-offshore-fish-harvest-duty-free-entry",
         "heading": "Conditions for bringing qualifying catch into India duty-free",
         "paragraphs": [
-          "Fish harvested by an Indian-flagged fishing vessel beyond territorial waters may be brought into India free of duty if the prescribed conditions are met. These include a valid Access Pass or Letter of Authorisation where the Department of Fisheries requires one, with its details furnished electronically in the Customs Automated System; the applicable Voyage Report or Catch Report; and a declaration that the fish was not landed at a foreign port before arrival in India and was not purchased, transshipped or otherwise acquired from a foreign vessel. The fishing vessel must also carry the indigenous transponder or vessel-monitoring system required under the Department of Fisheries' operating procedure.",
-          "Where catch is transshipped at sea to an Indian-flagged mother vessel and brought into India, additional records apply. Depending on where the fish was harvested, the mother vessel's owner, operator or authorised agent must electronically provide Form III for harvest in India's Exclusive Economic Zone or Schedule III for harvest on the High Seas. The fishing vessel and mother vessel must meet the applicable monitoring requirements. Customs may carry out risk-based verification."
+          "Duty-free entry into India is conditional. The prescribed Access Pass or Letter of Authorisation must be valid and furnished electronically where required; the Voyage Report or Catch Report must be filed; and the operator must declare that catch was not landed at a foreign port before arrival and was not purchased, transshipped or otherwise obtained from a foreign vessel. The fishing vessel must carry the required indigenous transponder or vessel-monitoring system.",
+          "For catch transshipped at sea to an Indian-flagged mother vessel, an additional declaration applies: Form III for relevant EEZ catch or Schedule III for High Seas catch. Both vessels must meet the applicable monitoring requirements. Customs may conduct risk-based checks."
         ]
       },
       {
         "id": "india-offshore-fish-harvest-foreign-port-export",
         "heading": "When landing at a foreign port is treated as an export",
         "paragraphs": [
-          "Fish harvested beyond India's territorial waters by an Indian-flagged vessel and landed at a foreign port is treated as an export of goods from India, subject to the prescribed conditions. The vessel owner, operator or authorised agent must submit the applicable access or authorisation details, Voyage Report or Catch Report, monitoring information, an electronic export declaration or Shipping Bill, and documentary evidence of landing in the Customs Automated System. Evidence may include a port landing certificate or receipt from the competent foreign authority, a certificate from an international cargo surveyor, or another document accepted by Customs.",
-          "The date of landing at the foreign port, supported by the prescribed evidence, is deemed to be the date of export. A similar process applies where catch is first transferred to an Indian-flagged mother vessel at sea and is later landed abroad; the mother vessel's Shipping Bill, landing evidence and the relevant voyage, catch and Form III or Schedule III records must be linked."
+          "Where an Indian-flagged vessel lands qualifying offshore catch at a foreign port, it is treated as an export from India, subject to access or authorisation details, voyage or catch reporting, vessel-monitoring data, a Shipping Bill or export declaration, and evidence of landing. Acceptable evidence can include a competent foreign authority's landing certificate or receipt, an international cargo surveyor's certificate, or other evidence accepted by Customs. The documented landing date is treated as the export date.",
+          "The same documentary chain applies where catch is transferred to an Indian-flagged mother vessel at sea and later landed abroad; the mother vessel's Shipping Bill and landing evidence must link to the applicable catch and transshipment records."
         ]
       },
       {
         "id": "india-offshore-fish-harvest-records-and-exclusions",
         "heading": "Electronic filing, exclusions and practical preparation",
         "paragraphs": [
-          "The Regulations require electronic filing in the Customs Automated System. CBIC Circular 52/2026 explains that information filed through the Department of Fisheries' ReALCRaft portal or another fisheries platform may satisfy the Customs filing requirement where the relevant data is integrated with the Customs system. The Circular describes the intended data-sharing arrangement as a way to avoid repeated physical submission of information already available to authorities. Voyage or Catch Reports are generally to be furnished immediately after completion of each voyage, unless Customs permits a further period for recorded reasons.",
-          "The Section 56A benefit is not available for fish transshipped to a foreign vessel or purchased, transshipped or otherwise acquired from a foreign vessel by an Indian-flagged fishing vessel. Supporting documents relied on but not filed electronically must be retained for five years from presentation of the entry declaration or Shipping Bill. Vessel owners and operators should map the applicable pass or authorisation, report format, vessel-monitoring requirement, transshipment route and electronic filing responsibility before the rules commence. GTI can assist with reviewing customs-documentation workflows and export compliance records."
+          "The Regulations require electronic filing in the Customs Automated System. CBIC Circular 52 says data submitted through the Department of Fisheries' ReALCRaft portal or another fisheries platform can satisfy Customs filing where integrated with that system, reducing duplicate submissions. Voyage or Catch Reports are generally due immediately after each voyage unless Customs permits an extension.",
+          "The Section 56A benefit is unavailable for catch transshipped to a foreign vessel or acquired from one. Retain supporting documents not filed electronically for five years from the entry declaration or Shipping Bill. Before 1 January, operators should assign responsibility for authorisations, voyage/catch reports, vessel monitoring, mother-vessel declarations and electronic submission. GTI can review customs-documentation workflows and export records."
         ]
       }
     ],
