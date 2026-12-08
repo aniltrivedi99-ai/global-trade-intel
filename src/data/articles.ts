@@ -1801,7 +1801,6 @@ export const articles: Article[] = [
       }
     ]
   },
-,
   {
     slug: "uk-coated-steel-anti-dumping-investigation-indian-exporters",
     image: complianceChecklistImg,
