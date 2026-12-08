@@ -22,20 +22,97 @@ const sortByPublicationDate = (a: (typeof articles)[number], b: (typeof articles
 };
 
 const dateSortedArticles = [...articles].sort(sortByPublicationDate);
-const rankedArticleSlugs = articleRankings.articles
-  .slice(0, 4)
-  .map((item) => item.slug)
-  .filter((slug) => articles.some((article) => article.slug === slug));
-const rankedArticleSet = new Set(rankedArticleSlugs);
+const uniqueDateSortedArticles = dateSortedArticles.filter(
+  (article, index, list) =>
+    list.findIndex((candidate) => candidate.slug === article.slug) === index,
+);
+
+const articleCounts = new Map<string, number>();
+for (const article of articles) {
+  articleCounts.set(article.slug, (articleCounts.get(article.slug) || 0) + 1);
+}
+const articleBySlug = new Map(articles.map((article) => [article.slug, article]));
+
+const indiaDateParts = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Asia/Kolkata",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+}).formatToParts(new Date());
+const indiaDatePart = (type: string) =>
+  indiaDateParts.find((part) => part.type === type)?.value || "";
+const indiaToday =
+  `${indiaDatePart("year")}-${indiaDatePart("month")}-${indiaDatePart("day")}`;
+
+const shiftIsoDate = (value: string, days: number) => {
+  const match = /^(\\d{4})-(\\d{2})-(\\d{2})$/.exec(value);
+  if (!match) return "";
+  const [, year, month, day] = match;
+  return new Date(Date.UTC(Number(year), Number(month) - 1, Number(day) + days))
+    .toISOString()
+    .slice(0, 10);
+};
+
+const expectedWindowEnd = shiftIsoDate(indiaToday, -1);
+const expectedWindowStart = shiftIsoDate(expectedWindowEnd, -27);
+const reportingWindow = articleRankings.reportingWindow;
+const refreshedAtMs = articleRankings.refreshedAt
+  ? Date.parse(articleRankings.refreshedAt)
+  : Number.NaN;
+const rankingAgeMs = Date.now() - refreshedAtMs;
+const isRecentRefresh =
+  Number.isFinite(refreshedAtMs) &&
+  rankingAgeMs >= -5 * 60 * 1000 &&
+  rankingAgeMs <= 8 * 24 * 60 * 60 * 1000;
+
+const rankingSlugs = articleRankings.articles.map((item) => item.slug);
+const hasUniqueRankingSlugs = new Set(rankingSlugs).size === rankingSlugs.length;
+const rankingEntriesAreValid = articleRankings.articles.every((item) => {
+  const article = articleBySlug.get(item.slug);
+  return (
+    !!article &&
+    articleCounts.get(item.slug) === 1 &&
+    Number.isInteger(item.pageViews) &&
+    item.pageViews >= 0 &&
+    item.publicationDate === (article.dateISO || article.date)
+  );
+});
+
+const rankedEntries = [...articleRankings.articles]
+  .map((item) => ({
+    item,
+    article: articleBySlug.get(item.slug)!,
+  }))
+  .sort(
+    (a, b) =>
+      b.item.pageViews - a.item.pageViews ||
+      sortByPublicationDate(a.article, b.article) ||
+      a.article.slug.localeCompare(b.article.slug),
+  );
+
 const hasCurrentRanking =
-  articleRankings.status === "ready" && rankedArticleSlugs.length === 4;
+  articleRankings.status === "ready" &&
+  articleRankings.metric === "screenPageViews" &&
+  articleRankings.channelScope === "all" &&
+  reportingWindow?.periodDays === 28 &&
+  reportingWindow.startDate === expectedWindowStart &&
+  reportingWindow.endDate === expectedWindowEnd &&
+  isRecentRefresh &&
+  articleRankings.articles.length >= 4 &&
+  hasUniqueRankingSlugs &&
+  rankingEntriesAreValid;
+
+const rankedArticleSlugs = hasCurrentRanking
+  ? rankedEntries.slice(0, 4).map(({ article }) => article.slug)
+  : [];
+const rankedArticleSet = new Set(rankedArticleSlugs);
 
 const sortedArticles = hasCurrentRanking
   ? [
-      ...rankedArticleSlugs.map((slug) => articles.find((article) => article.slug === slug)!),
-      ...dateSortedArticles.filter((article) => !rankedArticleSet.has(article.slug)),
+      ...rankedArticleSlugs.map((slug) => articleBySlug.get(slug)!),
+      ...uniqueDateSortedArticles.filter((article) => !rankedArticleSet.has(article.slug)),
     ]
-  : dateSortedArticles;
+  : uniqueDateSortedArticles;
 
 const Insights = () => (
   <div>
