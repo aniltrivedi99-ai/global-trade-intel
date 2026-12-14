@@ -2165,7 +2165,7 @@ export const articles: Article[] = [
         "id": "commercial-scope",
         "heading": "Where commercial opportunities may emerge",
         "paragraphs": [
-          "The joint statement identifies value-added manufacturing, textiles, leather and footwear, gems and jewellery, agriculture, fish and seafood, energy, critical minerals and industrial goods among the sectors covered by the negotiated framework. Canada's status page says that, once fully implemented, 96.6% of current Canadian exports to India are expected to receive preferential tariff treatment. This is a government-level summary, not a product-by-product tariff schedule. It does not establish that every product in a named sector will receive a zero rate or that non-tariff requirements will disappear.",
+          "The official Indian government summary identifies value-added manufacturing, labour-intensive sectors, agriculture, fish and seafood, energy, critical minerals and industrial goods. It reports that Canada will eliminate tariffs on 97.77% of tariff lines covering 99.64% of trade value for Indian exports; 97.16% of tariff lines are to become duty-free upon entry into force. India will provide preferential access to Canada on 84% of tariff lines covering 96.6% of trade value. These are headline coverage figures, not a product-by-product tariff schedule; the actual rate and timing depend on the final product schedule and staging.",
           "The agreement may also matter to service providers, investors and firms building cross-border supply chains. However, the actual commercial effect will depend on tariff staging, product-specific rules of origin, exclusions, safeguards, regulatory chapters and implementation procedures that are not yet available in the published text."
         ]
       },
@@ -2202,8 +2202,8 @@ export const articles: Article[] = [
         "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/index.aspx?lang=eng"
       },
       {
-        "label": "Prime Minister's Office, India — India–Canada Joint Statement",
-        "url": "https://www.pmindia.gov.in/en/news_updates/india-canada-joint-statement/"
+        "label": "Press Information Bureau, Ministry of Commerce & Industry — India and Canada Successfully Conclude Negotiations for CEPA, 13 December 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984&lang=1&reg=3"
       },
       {
         "label": "GTI Insights — Canada–Indonesia CEPA: entry into force",
