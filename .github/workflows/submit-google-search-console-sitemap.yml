@@ -1,0 +1,97 @@
+name: Submit GTI sitemap to Google Search Console
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gti-google-sitemap-\${{ github.event.deployment.sha || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  submit-sitemap:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'deployment_status' &&
+       github.event.deployment_status.state == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the deployed commit
+        uses: actions/checkout@v4
+        with:
+          ref: \${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 0
+
+      - name: Confirm this is a production article deployment
+        id: gate
+        shell: bash
+        env:
+          EVENT_NAME: \${{ github.event_name }}
+          DEPLOYMENT_STATE: \${{ github.event.deployment_status.state }}
+          DEPLOYMENT_ENVIRONMENT: \${{ github.event.deployment.environment }}
+          DEPLOYMENT_REF: \${{ github.event.deployment.ref }}
+          DEPLOYMENT_SHA: \${{ github.event.deployment.sha }}
+        run: |
+          echo "run=false" >> "$GITHUB_OUTPUT"
+
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            echo "Manual run requested from main; validating and submitting the current sitemap."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [[ "$DEPLOYMENT_STATE" != "success" ]]; then
+            echo "Skipping: Vercel deployment status is not successful."
+            exit 0
+          fi
+
+          if [[ "$DEPLOYMENT_REF" != "main" && "$DEPLOYMENT_REF" != "refs/heads/main" ]]; then
+            echo "Skipping: deployment ref is not main ($DEPLOYMENT_REF)."
+            exit 0
+          fi
+
+          environment_lc="$(printf '%s' "$DEPLOYMENT_ENVIRONMENT" | tr '[:upper:]' '[:lower:]')"
+          if [[ "$environment_lc" != "production" ]]; then
+            echo "Skipping: deployment environment is not Production ($DEPLOYMENT_ENVIRONMENT)."
+            exit 0
+          fi
+
+          if [[ -z "$DEPLOYMENT_SHA" ]]; then
+            echo "::error::Vercel deployment event did not include a commit SHA."
+            exit 1
+          fi
+
+          changed_paths="$(git diff-tree --no-commit-id --name-only -r -m "$DEPLOYMENT_SHA")"
+          if ! grep -Fxq "src/data/articles.ts" <<< "$changed_paths"; then
+            echo "Skipping: this production deployment did not change the article archive."
+            exit 0
+          fi
+
+          echo "Confirmed successful Vercel Production deployment for an article archive change."
+          echo "run=true" >> "$GITHUB_OUTPUT"
+
+      - name: Check OAuth secrets
+        if: steps.gate.outputs.run == 'true'
+        shell: bash
+        env:
+          GSC_OAUTH_CLIENT_ID: \${{ secrets.GSC_OAUTH_CLIENT_ID }}
+          GSC_OAUTH_REFRESH_TOKEN: \${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+        run: |
+          missing=()
+          [[ -n "$GSC_OAUTH_CLIENT_ID" ]] || missing+=("GSC_OAUTH_CLIENT_ID")
+          [[ -n "$GSC_OAUTH_REFRESH_TOKEN" ]] || missing+=("GSC_OAUTH_REFRESH_TOKEN")
+          if (( \${#missing[@]} > 0 )); then
+            echo "::error::Missing GitHub Actions secrets: \${missing[*]}. Add them under Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+
+      - name: Validate and submit the GTI sitemap
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GSC_OAUTH_CLIENT_ID: \${{ secrets.GSC_OAUTH_CLIENT_ID }}
+          GSC_OAUTH_CLIENT_SECRET: \${{ secrets.GSC_OAUTH_CLIENT_SECRET }}
+          GSC_OAUTH_REFRESH_TOKEN: \${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+        run: python3 scripts/submit-google-search-console-sitemap.py
