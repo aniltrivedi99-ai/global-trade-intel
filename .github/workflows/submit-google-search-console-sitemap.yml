@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: gti-google-sitemap-\${{ github.event.deployment.sha || github.sha }}
+  group: gti-google-sitemap-${{ github.event.deployment.sha || github.sha }}
   cancel-in-progress: false
 
 jobs:
@@ -22,18 +22,18 @@ jobs:
       - name: Check out the deployed commit
         uses: actions/checkout@v4
         with:
-          ref: \${{ github.event.deployment.sha || github.sha }}
+          ref: ${{ github.event.deployment.sha || github.sha }}
           fetch-depth: 0
 
       - name: Confirm this is a production article deployment
         id: gate
         shell: bash
         env:
-          EVENT_NAME: \${{ github.event_name }}
-          DEPLOYMENT_STATE: \${{ github.event.deployment_status.state }}
-          DEPLOYMENT_ENVIRONMENT: \${{ github.event.deployment.environment }}
-          DEPLOYMENT_REF: \${{ github.event.deployment.ref }}
-          DEPLOYMENT_SHA: \${{ github.event.deployment.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          DEPLOYMENT_STATE: ${{ github.event.deployment_status.state }}
+          DEPLOYMENT_ENVIRONMENT: ${{ github.event.deployment.environment }}
+          DEPLOYMENT_REF: ${{ github.event.deployment.ref }}
+          DEPLOYMENT_SHA: ${{ github.event.deployment.sha }}
         run: |
           echo "run=false" >> "$GITHUB_OUTPUT"
 
@@ -77,21 +77,21 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         shell: bash
         env:
-          GSC_OAUTH_CLIENT_ID: \${{ secrets.GSC_OAUTH_CLIENT_ID }}
-          GSC_OAUTH_REFRESH_TOKEN: \${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
+          GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
         run: |
           missing=()
           [[ -n "$GSC_OAUTH_CLIENT_ID" ]] || missing+=("GSC_OAUTH_CLIENT_ID")
           [[ -n "$GSC_OAUTH_REFRESH_TOKEN" ]] || missing+=("GSC_OAUTH_REFRESH_TOKEN")
-          if (( \${#missing[@]} > 0 )); then
-            echo "::error::Missing GitHub Actions secrets: \${missing[*]}. Add them under Settings → Secrets and variables → Actions."
+          if (( ${#missing[@]} > 0 )); then
+            echo "::error::Missing GitHub Actions secrets: ${missing[*]}. Add them under Settings → Secrets and variables → Actions."
             exit 1
           fi
 
       - name: Validate and submit the GTI sitemap
         if: steps.gate.outputs.run == 'true'
         env:
-          GSC_OAUTH_CLIENT_ID: \${{ secrets.GSC_OAUTH_CLIENT_ID }}
-          GSC_OAUTH_CLIENT_SECRET: \${{ secrets.GSC_OAUTH_CLIENT_SECRET }}
-          GSC_OAUTH_REFRESH_TOKEN: \${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
+          GSC_OAUTH_CLIENT_SECRET: ${{ secrets.GSC_OAUTH_CLIENT_SECRET }}
+          GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
         run: python3 scripts/submit-google-search-console-sitemap.py
