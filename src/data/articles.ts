@@ -411,27 +411,148 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: "export-compliance-checklist",
+    "slug": "export-compliance-checklist",
+    "title": "India Export Compliance Checklist: Registrations, Customs and the First Shipment",
     image: complianceChecklistImg,
     imageAvif: complianceChecklistAvif,
     imageWebp: complianceChecklistWebp,
-    imageAlt: "Export compliance checklist with pen and coffee under warm lamp light",
-    title: "Export Compliance Checklist for New Exporters",
-    excerpt:
-      "Essential steps every new exporter should follow to ensure compliance with international trade regulations.",
-    seoTitle: "Export Compliance Checklist: Pre-Shipment Guide | GTI",
-    seoDescription: "Review core pre-shipment checks for new exporters, including HS classification, restricted-party screening, licensing, labelling, Incoterms and export documentation.",
-    searchKeywords: ["export compliance checklist","pre-shipment compliance India","HS code classification exporter","export licensing India","restricted party screening","export documentation checklist"],
-    category: "Compliance",
-    date: "Mar 5, 2026",
-    dateISO: "2026-03-05",
-    readTime: "4 min",
-    content: [
-      "Compliance failures are the most expensive — and most preventable — mistakes a new exporter can make. A held shipment can wipe out the margin on an entire order.",
-      "Our 12-point checklist walks through HS classification, restricted-party screening, licensing, packing and labelling, INCOTERMS selection, and the documentation pack your freight forwarder will expect.",
-      "Use it as a pre-shipment sign-off before every first order to a new destination.",
+    "imageAlt": "Export compliance checklist with pen and coffee under warm lamp light",
+    "excerpt": "A practical, step-by-step guide to the registrations, customs, tax, banking, product controls and shipment records an Indian business should review before starting goods exports.",
+    "category": "Compliance",
+    "date": "Mar 5, 2026",
+    "dateISO": "2026-03-05",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "readTime": "7 min",
+    "seoTitle": "India Export Compliance Checklist for New Exporters | GTI",
+    "seoDescription": "A practical India export checklist covering IEC, GST and LUT, ICEGATE, AD Code, RCMC, product permissions, shipping documents, RBI rules and post-shipment records.",
+    "searchKeywords": [
+      "India export compliance checklist",
+      "new exporter registrations India",
+      "DGFT IEC registration",
+      "ICEGATE AD Code bank account",
+      "GST LUT export India",
+      "export documents India",
+      "RCMC export benefits"
     ],
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "sections": [
+      {
+        "id": "business-and-iec",
+        "heading": "1. Set up the exporting entity and obtain the IEC",
+        "paragraphs": [
+          "Confirm the legal name, constitution, PAN, registered address, authorised signatory and current account details of the business. The name and PAN data used across DGFT, GST, Customs, banking and commercial documents should be consistent. For export or import of goods, an Importer-Exporter Code (IEC) is generally required under the Foreign Trade Policy, subject to the specified exempt categories. The IEC is linked to the entity's PAN and is issued electronically by DGFT.",
+          "After allotment, check the IEC profile and complete the prescribed annual electronic confirmation or update during the April–June period, even where details have not changed. A deactivated IEC can disrupt customs filings and foreign-trade processes. Exporters of services should assess the separate FTP rule: an IEC is required when seeking benefits under the Foreign Trade Policy, and other service-specific rules may apply."
+        ]
+      },
+      {
+        "id": "gst-and-msme",
+        "heading": "2. Review GST, LUT and MSME status",
+        "paragraphs": [
+          "GST registration and export tax treatment depend on the entity's facts, the nature of supply and the applicable registration provisions. Exports are treated as zero-rated supplies under the IGST framework. A registered exporter choosing to export without payment of IGST must furnish a valid Letter of Undertaking in Form GST RFD-11 before making the relevant zero-rated supply, subject to the applicable eligibility conditions. The LUT is generally furnished for the financial year; do not assume that an earlier year's LUT remains valid.",
+          "Udyam registration is not a universal customs precondition for exporting goods. It is a voluntary MSME formalisation route for eligible enterprises and may be useful for access to applicable MSME schemes and support. RCMC or another registration certificate is also conditional: it is required where the Foreign Trade Policy or a specific authorisation, benefit or concession requires it, subject to exemptions. Do not obtain registrations merely because they appear on a generic checklist."
+        ]
+      },
+      {
+        "id": "customs-and-bank-setup",
+        "heading": "3. Prepare ICEGATE, bank and customs records",
+        "paragraphs": [
+          "Complete the customs-system registration needed for electronic export declarations and establish the appropriate roles for the exporter, customs broker and authorised signatories. Review AD Code and bank-account registration or mapping at the relevant port and for the relevant customs purpose, including any refund or incentive claim. Requirements can differ by location, export channel and scheme, so verify the current ICEGATE procedure rather than assuming that one registration automatically covers every port or purpose.",
+          "Check the exporter name, IEC, PAN, bank account number, IFSC and AD Code against bank-issued evidence. Ensure that the account is capable of receiving export proceeds and that the bank has the correct entity details. The recent ICEGATE API-verification procedure does not remove the need to provide accurate bank and exporter information."
+        ]
+      },
+      {
+        "id": "product-and-market-permissions",
+        "heading": "4. Check product policy and destination-market rules",
+        "paragraphs": [
+          "Before accepting an order, determine the correct HS classification and check India's current export policy for the product: free, restricted, prohibited or subject to conditions. Screen SCOMET controls, licensing, quotas, minimum export price, quality-control orders, mandatory testing, sanctions and other product-specific measures where relevant. An HS code alone does not establish whether a product is freely exportable or whether a particular certificate is required.",
+          "Check the destination market's import requirements for the exact product, origin and end use. Depending on the goods, this may involve food safety, plant or animal health, chemical controls, labelling, packaging, technical standards, conformity assessment, registration, importer licensing or pre-shipment inspection. Confirm the buyer's ability to import and the required evidence before production or dispatch."
+        ]
+      },
+      {
+        "id": "documents-shipment",
+        "heading": "5. Build the shipment-document and logistics file",
+        "paragraphs": [
+          "Prepare a written export order or contract covering product specification, quantity, price, currency, Incoterms® 2020 rule and named place, shipment window, inspection, insurance, payment method, claims and governing terms. Align the commercial invoice and packing list with the purchase order and actual cargo. Arrange the shipping bill, transport document, insurance, certificate of origin, inspection or health certificates and any licence or permit required for the product or destination.",
+          "Choose the customs broker, carrier and port or airport route with sufficient time for any regulatory inspection. Confirm container, packaging, marking, dangerous-goods or temperature-control requirements where relevant. A certificate of origin should be selected only after the applicable agreement, origin rule and proof-of-origin procedure have been checked; shipping through a partner country does not change origin by itself."
+        ]
+      },
+      {
+        "id": "banking-incentives-records",
+        "heading": "6. Manage payment, incentives and post-shipment compliance",
+        "paragraphs": [
+          "Agree the payment structure and assess counterparty and bank risk before shipment. Documentary credit, advance payment, documentary collection and open-account terms carry different risks. Have the authorised dealer bank confirm the current foreign-exchange reporting and realisation requirements. RBI's Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 and the related directions became effective on 1 October 2026, superseding earlier directions. Exporters should use the current regulations and bank instructions rather than rely on an old generic realisation-period summary.",
+          "Check eligibility and current rates before claiming RoDTEP, drawback, RoSCTL or any other incentive. These are not automatic benefits for every product or shipment; classification, scheme conditions, declaration fields, time limits and current notifications matter. Reconcile shipping bills, export proceeds, bank realisation evidence, GST returns, LUT, refund claims and incentive credits. Retain the prescribed supporting records and resolve mismatches promptly."
+        ]
+      },
+      {
+        "id": "before-first-shipment",
+        "heading": "Before the first shipment: a practical release check",
+        "paragraphs": [
+          "Do not treat this checklist as a universal list of mandatory registrations. The legal form of the exporter, product, destination, export route, scheme and payment arrangement determine which steps apply. Before cargo is handed to the carrier, confirm that the IEC and customs data are active; the correct export policy and HS classification have been checked; GST and LUT treatment is in place where required; the bank and AD Code details are verified for the relevant customs purpose; licences and certificates are valid; the buyer and payment terms have been reviewed; and the shipping documents match the actual goods.",
+          "GTI can help businesses map the product and destination requirements, review buyer and supplier due diligence, check customs-document workflows and prepare a shipment-readiness plan. For a product- or country-specific review, use the existing GTI services page or contact route rather than relying on a generic checklist alone."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is IEC mandatory for every Indian exporter?",
+        "answer": "IEC is generally required for export or import of goods, subject to the exempt categories in the Foreign Trade Policy. For service exports, IEC is required when seeking Foreign Trade Policy benefits; the facts and applicable service rules should be checked."
+      },
+      {
+        "question": "Is Udyam registration compulsory before exporting?",
+        "answer": "No. Udyam is an MSME registration route, not a universal customs prerequisite for exporting goods. It may be useful for eligible enterprises seeking applicable MSME support."
+      },
+      {
+        "question": "Must every exporter obtain an RCMC?",
+        "answer": "No. RCMC or another registration certificate is required where the Foreign Trade Policy, an authorisation or a particular benefit/concession makes it applicable, subject to exemptions."
+      },
+      {
+        "question": "Is LUT compulsory for every export?",
+        "answer": "No. A registered person choosing to export zero-rated supplies without payment of IGST must furnish the applicable LUT before the supply, subject to the GST rules and eligibility conditions. Other tax treatment may apply."
+      },
+      {
+        "question": "Does ICEGATE registration alone complete all export formalities?",
+        "answer": "No. Exporters must also check product policy, destination-market rules, bank and AD Code requirements, shipping documents, payment compliance and any scheme-specific declarations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DGFT — Foreign Trade Policy 2023, updated Chapter 2: IEC and RCMC provisions",
+        "url": "https://content.dgft.gov.in/Website/dgftprod/9158887c-cdfb-4312-92f1-15eeb8e8aa70/%5BUPDATED%5D%20CHAPTER%202%20OF%20FTP.pdf"
+      },
+      {
+        "label": "GST Portal — Filing Letter of Undertaking in Form GST RFD-11",
+        "url": "https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking_for_Export_of_Goods_or_Services.htm"
+      },
+      {
+        "label": "RBI — A.P. (DIR Series) Circular No. 20, 16 January 2026: Export and Import of Goods and Services",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13278&Mode=0"
+      },
+      {
+        "label": "Udyam Registration — official MSME registration information",
+        "url": "https://udyamregistration.gov.in/Important.aspx"
+      },
+      {
+        "label": "ICEGATE — Bank Account Management User Manual",
+        "url": "https://www.icegate.gov.in/sites/default/files/2024-11/User%20Manual-Bank%20Account%20Management%20v1.0.pdf"
+      },
+      {
+        "label": "GTI Insights — ICEGATE AD Code and bank-account verification",
+        "url": "https://www.globaltradeintell.com/insights/icegate-api-ad-code-incentive-account-verification-2026"
+      },
+      {
+        "label": "GTI Insights — Overseas buyer verification before exporting",
+        "url": "https://www.globaltradeintell.com/insights/verify-overseas-buyer-before-exporting"
+      },
+      {
+        "label": "GTI Services — export-import compliance and documentation advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ]
   },
+
   {
     slug: "us-section-301-proposed-tariffs-india-14-economies-2026",
     image: euRegulationsImg,
@@ -2006,5 +2127,797 @@ export const articles: Article[] = [
         "url": "https://www.globaltradeintell.com/insights/icegate-api-ad-code-incentive-account-verification-2026"
       }
     ]
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "canada-india-cepa-negotiations-concluded-business-preparation-2026",
+    "title": "Canada–India CEPA Negotiations Concluded: What Businesses Should Prepare",
+    "excerpt": "Canada and India concluded CEPA negotiations on 12 December 2026. The agreement is not yet signed or in force; businesses should prepare product, origin and market-entry data before tariff benefits become available.",
+    "category": "Market Trends",
+    image: emergingMarketsImg,
+    imageAvif: emergingMarketsAvif,
+    imageWebp: emergingMarketsWebp,
+    "imageAlt": "World map and trade-planning desk representing Canada–India commercial opportunities",
+    "seoTitle": "Canada–India CEPA: What Businesses Should Prepare | GTI",
+    "seoDescription": "Canada and India concluded CEPA negotiations on 12 December 2026. Understand the next steps, sectors covered and practical preparation before the agreement enters into force.",
+    "searchKeywords": [
+      "Canada India CEPA concluded",
+      "India Canada trade agreement 2026",
+      "Canada India tariff preferences",
+      "Canada India export opportunities",
+      "Canada India rules of origin"
+    ],
+    "sections": [
+      {
+        "id": "what-has-been-concluded",
+        "heading": "What has been concluded—and what has not",
+        "paragraphs": [
+          "Canada and India announced the conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA) on 12 December 2026, following seven negotiating rounds that formally began on 2 March 2026. The joint statement covers trade in goods, technical barriers to trade, sanitary and phytosanitary measures, services, temporary movement of natural persons, digital trade, investment promotion and economic cooperation. It also records sensitive areas, including India's agriculture and dairy interests and Canada's supply-management system.",
+          "Negotiations being concluded does not mean that the agreement is already operational. The two governments said they would work towards signature in 2027. The Canadian government's status page currently states that the agreement is not in force and that its text and summary of negotiated outcomes will be published upon signature. Businesses should therefore continue using the customs tariffs, origin rules and regulatory requirements currently in force."
+        ]
+      },
+      {
+        "id": "commercial-scope",
+        "heading": "Where commercial opportunities may emerge",
+        "paragraphs": [
+          "The joint statement identifies value-added manufacturing, textiles, leather and footwear, gems and jewellery, agriculture, fish and seafood, energy, critical minerals and industrial goods among the sectors covered by the negotiated framework. Canada's status page says that, once fully implemented, 96.6% of current Canadian exports to India are expected to receive preferential tariff treatment. This is a government-level summary, not a product-by-product tariff schedule. It does not establish that every product in a named sector will receive a zero rate or that non-tariff requirements will disappear.",
+          "The agreement may also matter to service providers, investors and firms building cross-border supply chains. However, the actual commercial effect will depend on tariff staging, product-specific rules of origin, exclusions, safeguards, regulatory chapters and implementation procedures that are not yet available in the published text."
+        ]
+      },
+      {
+        "id": "preparation-steps",
+        "heading": "Practical preparation for exporters and importers",
+        "paragraphs": [
+          "Businesses should map their traded products to the correct HS classification in both markets, record current applied duty rates, and identify the products for which a preference could materially change landed cost. Manufacturers should document bill of materials, production steps, supplier declarations and input origins so they can test future product-specific rules of origin when the text is released. Importers should also review Canadian or Indian product standards, labelling, food safety, technical regulations and any licensing or quota conditions that may continue to apply.",
+          "Do not quote a future preferential rate to customers or revise a contract on the assumption that CEPA benefits are available now. Build a scenario model using current tariffs and a separate provisional scenario that is clearly marked as unconfirmed. GTI can assist with product-level market screening, tariff comparison and origin-readiness reviews; the existing services page provides the relevant advisory scope."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Canada–India CEPA in force?",
+        "answer": "No. Negotiations concluded on 12 December 2026, but the governments are working towards signature in 2027. The Canadian government's status page states that the agreement is not in force."
+      },
+      {
+        "question": "Can an Indian exporter claim CEPA duty preferences now?",
+        "answer": "No. Existing tariff treatment continues until the agreement is signed, implemented and brought into force, with the applicable product-specific rules and procedures."
+      },
+      {
+        "question": "Does the 96.6% figure mean all Canadian exports to India will become duty-free?",
+        "answer": "No. It is the Canadian government's summary of expected preferential tariff treatment once the agreement is fully implemented. Product-level tariff schedules and staging details are not yet published."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Global Affairs Canada — Joint Statement on conclusion of Canada–India CEPA negotiations, 12 December 2026",
+        "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
+      },
+      {
+        "label": "Global Affairs Canada — Canada–India CEPA status and implementation information",
+        "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/index.aspx?lang=eng"
+      },
+      {
+        "label": "Prime Minister's Office, India — India–Canada Joint Statement",
+        "url": "https://www.pmindia.gov.in/en/news_updates/india-canada-joint-statement/"
+      },
+      {
+        "label": "GTI Insights — Canada–Indonesia CEPA: entry into force",
+        "url": "https://www.globaltradeintell.com/insights/canada-indonesia-cepa-entry-into-force-2026"
+      },
+      {
+        "label": "GTI Services — market research and trade advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "eu-diversifyeu-proposal-supply-chain-risk-trade-defence-2026",
+    "title": "EU DiversifyEU Proposal: What Global Suppliers and Importers Should Watch",
+    "excerpt": "The European Commission adopted the DiversifyEU package on 9 December 2026. It is a proposal to diversify strategic supply chains, accelerate trade-defence action and create a rapid-response tool—not a new tariff regime already in force.",
+    "category": "Trade Policy",
+    image: euRegulationsImg,
+    imageAvif: euRegulationsAvif,
+    imageWebp: euRegulationsWebp,
+    "imageAlt": "EU trade policy documents and European Union flag on a desk",
+    "seoTitle": "EU DiversifyEU Proposal: Supply-Chain Impact | GTI",
+    "seoDescription": "Understand the EU's 9 December 2026 DiversifyEU proposals, including the diversification instrument, faster trade defence and ReadyEU response tool.",
+    "searchKeywords": [
+      "EU DiversifyEU proposal 2026",
+      "EU supply chain diversification",
+      "EU economic security trade policy",
+      "EU trade defence reforms",
+      "EU strategic dependencies suppliers"
+    ],
+    "sections": [
+      {
+        "id": "proposal-not-law",
+        "heading": "A policy package, not an operative customs measure",
+        "paragraphs": [
+          "On 9 December 2026, the European Commission adopted the DiversifyEU package, presenting proposals intended to strengthen EU economic security and reduce high-risk dependencies in strategic supply chains. The package has three complementary strands: a Diversification Instrument, faster and more effective trade-defence action, and ReadyEU, a rapid-response framework that includes a proposed solidarity mechanism to mitigate Member States' exposure to escalatory economic measures.",
+          "The Commission describes the package as a way to preserve open trade while reducing vulnerabilities. Its adoption by the Commission is not the same as final legislative approval or implementation. Businesses should not treat the announcement as an immediate new tariff, import ban, country-specific restriction or mandatory supplier-diversification obligation. The legislative proposals and any subsequent implementing measures must be followed separately."
+        ]
+      },
+      {
+        "id": "what-the-tools-could-do",
+        "heading": "What the proposed instruments could mean",
+        "paragraphs": [
+          "The proposed Diversification Instrument would allow the Commission to identify high-risk dependencies, assess whether existing measures can address them and consider additional trade or policy tools where gaps remain. The Commission's factsheet lists possible responses such as tariff-rate quotas, export restrictions, financial support or funding restrictions, incentives for alternative sources of supply, demand aggregation, procurement preferences and partnerships with trusted international partners. The package also proposes changes to elements of the EU Single Market toolbox.",
+          "The trade-defence strand is intended to make investigations and action faster and more effective. ReadyEU is designed to support a coordinated response to economic coercion or escalatory measures. The Commission says the approach is not aimed at one country or one sector; its stated focus is vulnerabilities and dependencies. The eventual scope will depend on the final legislative text, assessments and decisions taken under the proposed framework."
+        ]
+      },
+      {
+        "id": "supplier-and-buyer-actions",
+        "heading": "What overseas suppliers and EU buyers should do now",
+        "paragraphs": [
+          "EU importers should map critical inputs by product, supplier, country of origin, alternative source, concentration risk and substitution lead time. Exporters selling into the EU should understand whether their products form part of a strategic supply chain, keep evidence of actual origin and production, and avoid assuming that a new sourcing relationship automatically qualifies for any future incentive or preference.",
+          "Procurement teams should distinguish commercial diversification from rules-of-origin compliance. Routing goods through a third country does not by itself change origin. Businesses should monitor the Commission's legislative timetable, Council and European Parliament discussions, and any later product- or sector-specific measures. GTI can support supplier-country screening, trade-flow analysis and market-entry risk reviews; the existing services page explains the relevant advisory work."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Did DiversifyEU create new import duties on 9 December 2026?",
+        "answer": "No. The Commission adopted a package of proposals. It is not an immediately operative tariff schedule or country-specific import restriction."
+      },
+      {
+        "question": "Which sectors are covered?",
+        "answer": "The Commission's approach focuses on high-risk strategic dependencies rather than naming one exclusive sector list in the announcement. Any future measure will need to be checked against its own legal scope."
+      },
+      {
+        "question": "Can EU importers be required to diversify suppliers?",
+        "answer": "The package proposes tools to promote diversification and address dependencies. Businesses should not assume that a general mandatory supplier-switching obligation already applies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Commission — DiversifyEU package press release, 9 December 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2720/IP_26_2720_EN.pdf"
+      },
+      {
+        "label": "European Commission — Questions and Answers on the DiversifyEU package",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_26_2721/QANDA_26_2721_EN.pdf"
+      },
+      {
+        "label": "European Commission — DiversifyEU factsheet, December 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/883275/Factsheet%20DiversifyEU.pdf"
+      },
+      {
+        "label": "GTI Insights — EU CBAM and EUDR compliance update",
+        "url": "https://www.globaltradeintell.com/insights/understanding-new-eu-trade-regulations"
+      },
+      {
+        "label": "GTI Insights — EU trade-defence measures affecting Indian steel and PVDF",
+        "url": "https://www.globaltradeintell.com/insights/eu-trade-defence-indian-steel-pvdf-exports-2026"
+      },
+      {
+        "label": "GTI Services — market research and trade compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "singapore-atiga-eformd-hardcopy-printing-ends-2027",
+    "title": "Singapore to Stop Routine Hardcopy ATIGA Form D Printing from 1 January 2027",
+    "excerpt": "Singapore Customs will stop routine hardcopy printing of ATIGA Form D at two designated centres from 1 January 2027. Traders should use the electronic Form D through the ASEAN Single Window for ATIGA preference claims.",
+    "category": "Compliance",
+    image: aseanFtaImg,
+    imageAvif: aseanFtaAvif,
+    imageWebp: aseanFtaWebp,
+    "imageAlt": "Southeast Asian trade port and goods prepared for regional customs documentation",
+    "seoTitle": "Singapore ATIGA Form D: Hardcopy Printing Ends 2027 | GTI",
+    "seoDescription": "Singapore Customs will cease routine hardcopy ATIGA Form D printing from 1 January 2027. Learn the e-Form D process and the limited 48-hour downtime exception.",
+    "searchKeywords": [
+      "Singapore ATIGA Form D 2027",
+      "Singapore e-Form D hardcopy printing",
+      "ASEAN Single Window Form D",
+      "ATIGA preferential tariff claim",
+      "Singapore Customs Circular 16/2026"
+    ],
+    "sections": [
+      {
+        "id": "what-changes",
+        "heading": "What changes from 1 January 2027",
+        "paragraphs": [
+          "Singapore Customs Circular No. 16/2026, dated 11 December 2026, confirms that the two designated printing centres—CrimsonLogic and the Singapore Aircargo Agents Association—will stop routine hardcopy printing of the ASEAN Trade in Goods Agreement (ATIGA) Form D from 1 January 2027. Traders should use the ATIGA electronic Form D exchanged through the ASEAN Single Window (ASW) for preferential tariff claims under ATIGA.",
+          "This is an operational transition, not a new rule of origin or a change to product-specific tariff preferences. Singapore Customs says all ASEAN Member States have fully implemented electronic exchange of ATIGA Form D through the ASW since 1 January 2024. Circular No. 22/2023, updated on 29 January 2024, describes Singapore's electronic exchange procedures. The 2026 circular removes the routine hardcopy printing service after more than two years of full electronic implementation."
+        ]
+      },
+      {
+        "id": "limited-paper-fallback",
+        "heading": "When a hardcopy may still be available",
+        "paragraphs": [
+          "The circular preserves a narrow contingency. If the ASW experiences sudden system downtime lasting 48 hours or more, Singapore Customs will arrange hardcopy printing at the two designated centres for the affected downtime period. Customs will publish a notice identifying the affected period and collection arrangements. Traders do not need to make a separate printing request under that arrangement.",
+          "The temporary hardcopy process ends once the ASW is restored and fully operational. Only Form D declarations approved before the stated resumption time are eligible for collection under the downtime arrangement. Declarations approved at or after resumption must use the electronic channel. This is not a general alternative for traders who prefer paper documents."
+        ]
+      },
+      {
+        "id": "practical-trader-checklist",
+        "heading": "What Singapore traders and ASEAN suppliers should check",
+        "paragraphs": [
+          "Exporters and declaring agents in Singapore should confirm that the relevant staff have access to the Customs eServices ATIGA e-Form D function, that the exporter has authorised its declaring agent where one is used, and that the approved Form D is correctly retrieved and transmitted to the importing ASEAN Member State. Importers should ensure that the electronic reference is available to the customs broker and is linked to the correct shipment and origin claim.",
+          "Do not confuse ATIGA with the ASEAN–India Free Trade Agreement. ATIGA Form D is the proof-of-origin document for qualifying trade between ATIGA parties; Indian-origin goods do not become ATIGA-originating simply because they are shipped through Singapore. Indian traders should use the relevant agreement and certificate of origin for the actual origin and destination. GTI can review origin-document workflows and preference selection; the services page sets out the relevant support."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Singapore traders still obtain a routine printed ATIGA Form D after 1 January 2027?",
+        "answer": "No. Routine printing at the two designated centres ceases from 1 January 2027. The circular retains hardcopy printing only for the specified ASW downtime contingency."
+      },
+      {
+        "question": "What happens if the ASEAN Single Window is down?",
+        "answer": "If sudden downtime lasts 48 hours or more, Singapore Customs will publish a notice and arrange hardcopy printing for the affected period. The arrangement ends when normal ASW operations resume."
+      },
+      {
+        "question": "Does ATIGA Form D apply to Indian-origin goods exported to Singapore?",
+        "answer": "No. ATIGA is the ASEAN Trade in Goods Agreement. Indian-origin goods must use the applicable India–Singapore or ASEAN–India preferential origin documentation, if eligible."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Singapore Customs — Circular No. 16/2026, cessation of hardcopy Form D printing",
+        "url": "https://isomer-user-content.by.gov.sg/174/883a2252-4807-40e7-b8f8-c4f3a0b68129/Circular%2016_2026_Cessation%20of%20Form%20D%20printing.pdf"
+      },
+      {
+        "label": "Singapore Customs — Circular No. 22/2023, amended 29 January 2024",
+        "url": "https://www.customs.gov.sg/files/news-and-media/Circular_22_2023_amended__29_Jan_2024_.pdf"
+      },
+      {
+        "label": "ASEAN Secretariat — ASEAN Single Window and ATIGA e-Form D",
+        "url": "https://asean.org/asean-single-window/"
+      },
+      {
+        "label": "GTI Insights — ASEAN Free Trade Agreements and rules of origin",
+        "url": "https://www.globaltradeintell.com/insights/asean-free-trade-agreements"
+      },
+      {
+        "label": "GTI Services — trade compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "singapore-import-permit-validity-19-working-days-december-2026",
+    "title": "Singapore Extends Most Import Permit Validity to 19 Working Days from 23 December",
+    "excerpt": "Singapore Customs Circular 17/2026 extends the validity of most In-Payment and In-Non-Payment import permits from 9 to 19 working days for eligible permits approved on or after 23 December 2026.",
+    "category": "Compliance",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    "imageAlt": "Import compliance checklist and customs documents on an office desk",
+    "seoTitle": "Singapore Import Permit Validity: 19 Working Days | GTI",
+    "seoDescription": "Singapore Customs Circular 17/2026 extends most In-Payment and In-Non-Payment import permits to 19 working days from 23 December 2026, subject to exclusions.",
+    "searchKeywords": [
+      "Singapore import permit validity 2026",
+      "Singapore Customs Circular 17/2026",
+      "TradeNet import permit validity",
+      "Singapore In-Payment permit",
+      "Singapore In-Non-Payment permit"
+    ],
+    "sections": [
+      {
+        "id": "new-validity-period",
+        "heading": "What Singapore Customs has changed",
+        "paragraphs": [
+          "Singapore Customs Circular No. 17/2026, dated 14 December 2026, increases the validity period for most In-Payment and In-Non-Payment import permits from 9 working days to 19 working days, with effect from 23 December 2026. The revised period is calculated from the permit approval date. A working day means Monday to Friday, excluding public holidays.",
+          "Eligible permits approved on or after 23 December 2026 will automatically receive the longer validity period. Singapore Customs states that traders and declaring agents do not need to submit a separate request to obtain the revised period. The change is intended to give businesses more time to complete importation activities after permit approval."
+        ]
+      },
+      {
+        "id": "important-exclusions",
+        "heading": "Permits that are excluded",
+        "paragraphs": [
+          "The extension is not universal. Circular 17/2026 excludes short-payment permits; permits where the place of release is a licensed premise; In-Payment and In-Non-Payment permits under the Blanket (BKT) declaration type; and applications to extend an existing permit's validity. These categories continue to be governed by their applicable validity rules and procedures.",
+          "Permit validity also depends on the goods, import purpose and place of release or receipt. Singapore Customs' general permit-validity webpage may continue to display the earlier 9-working-day baseline until it is updated. For permits approved on or after the effective date, traders should apply the new circular and verify the message type and exclusions rather than rely on an older summary table."
+        ]
+      },
+      {
+        "id": "operational-actions",
+        "heading": "Actions for importers and declaring agents",
+        "paragraphs": [
+          "Importers should update internal permit-expiry calendars and broker instructions from 23 December, but should not assume that every permit receives 19 working days. Before planning delivery, warehouse release or duty payment, confirm the permit message type, approval date, release location and whether the declaration is a BKT or short-payment permit. Keep the permit and supporting commercial documents aligned with the actual cargo and customs declaration.",
+          "Declaring agents should update checklists and automated reminders while preserving alerts for excluded permit types. The extension does not remove other import controls, competent-authority approvals, duty or GST obligations, or the need to comply with the conditions printed on the permit. Businesses should still apply for any necessary extension before the applicable permit expires. GTI can review import-documentation and clearance workflows for cross-border traders; the services page describes the relevant advisory support."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "When does the 19-working-day validity period begin?",
+        "answer": "It applies to eligible In-Payment and In-Non-Payment import permits approved on or after 23 December 2026."
+      },
+      {
+        "question": "Do traders need to apply for the longer validity?",
+        "answer": "No. Eligible permits approved on or after 23 December 2026 receive the revised validity automatically."
+      },
+      {
+        "question": "Are all Singapore import permits covered?",
+        "answer": "No. Short-payment permits, permits with release at licensed premises, BKT declaration types and applications to extend permit validity are excluded."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Singapore Customs — Circular No. 17/2026, 14 December 2026",
+        "url": "https://isomer-user-content.by.gov.sg/174/bdd2bf34-4b94-44bb-bd35-24f8b9d96de8/Circular_17_2026%20(Ver1).pdf"
+      },
+      {
+        "label": "Singapore Customs — Permit Validity and Error Messages",
+        "url": "https://www.customs.gov.sg/doing-business/import-operations/import-procedures/permit-validity-and-error-messages/"
+      },
+      {
+        "label": "Singapore Customs — Obtain a Customs Import Permit",
+        "url": "https://www.customs.gov.sg/doing-business/import-operations/import-procedures/obtain-a-customs-import-permit/"
+      },
+      {
+        "label": "GTI Insights — Singapore ATIGA e-Form D transition",
+        "url": "https://www.globaltradeintell.com/insights/singapore-atiga-eformd-hardcopy-printing-ends-2027"
+      },
+      {
+        "label": "GTI Services — import compliance and documentation advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "australia-medium-risk-tissue-culture-inspection-remediation-2026",
+    "title": "Australia Revises Inspection and Remediation Options for Medium-Risk Tissue Cultures",
+    "excerpt": "Australia's DAFF IAN 208-2026 changes how officers may manage contamination or disease symptoms found in medium-risk tissue-culture consignments during on-arrival inspection.",
+    "category": "Compliance",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    "imageAlt": "Plant import compliance checklist and inspection paperwork on a desk",
+    "seoTitle": "Australia Tissue Culture Import Rules: IAN 208-2026 | GTI",
+    "seoDescription": "Review Australia's 9 December 2026 changes to on-arrival inspection and remediation options for medium-risk tissue-culture consignments.",
+    "searchKeywords": [
+      "Australia tissue culture import rules 2026",
+      "DAFF IAN 208-2026",
+      "Australia nursery stock import inspection",
+      "tissue culture media contamination Australia",
+      "BICON tissue culture import conditions"
+    ],
+    "sections": [
+      {
+        "id": "scope-and-date",
+        "heading": "Who is affected and when the change applies",
+        "paragraphs": [
+          "Australia's Department of Agriculture, Fisheries and Forestry (DAFF) issued Import Industry Advice Notice 208-2026 on 9 December 2026. It affects importers of live plants or nursery stock, customs brokers and departmental staff dealing with medium-risk tissue-culture consignments. The notice updates the options that a biosecurity officer may offer when media contamination or disease symptoms are detected during on-arrival inspection.",
+          "From 9 December 2026, newly granted import permits include the revised import conditions. DAFF says active permits will not be varied to reflect the change. The department has also identified an annex containing guidance on management of biosecurity risk material that will be removed from BICON cases and permit conditions. Importers should therefore check the actual permit and current BICON case applicable to the species, plant form and country of export."
+        ]
+      },
+      {
+        "id": "remediation-options",
+        "heading": "Options when contamination or disease symptoms are detected",
+        "paragraphs": [
+          "If growing-media contamination is identified and the inspecting biosecurity officer considers it appropriate, the officer may offer referral to a departmental plant pathologist, voluntary disposal of the affected containers, or re-export of the affected containers. The options are not an automatic right to choose any outcome; the officer decides whether remediation options are appropriate at the time of inspection.",
+          "If disease symptoms are identified on plantlets, the officer may offer referral to a plant pathologist, voluntary disposal of the entire affected line, lot or variety, or re-export of that entire line, lot or variety. The affected unit is therefore broader where plant disease symptoms are involved than where media contamination is limited to containers. If expert advice is required, the consignment will be held pending further assessment."
+        ]
+      },
+      {
+        "id": "importer-preparation",
+        "heading": "How importers should prepare",
+        "paragraphs": [
+          "Before shipment, importers should identify the correct scientific name and plant form, check the relevant BICON case, confirm that the species and pathway are permitted, and ensure that the supplier has met all pre-export inspection, phytosanitary, media and packaging conditions. Keep the import permit, invoice, packing list, phytosanitary certificate and supplier traceability records linked to each line and lot.",
+          "Importers should also agree with overseas suppliers how affected containers or lines can be isolated and how disposal or re-export could be arranged if required. Do not interpret the revised remediation options as a relaxation of Australia's biosecurity conditions or a guarantee that a contaminated consignment will be released. GTI can assist with reviewing destination-country import requirements and supplier documentation; the services page outlines the relevant compliance advisory."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does IAN 208-2026 guarantee that contaminated tissue cultures can be re-exported?",
+        "answer": "No. A biosecurity officer may offer specified options where considered appropriate. The officer retains discretion, and the consignment may be held for specialist advice."
+      },
+      {
+        "question": "Are existing import permits automatically amended?",
+        "answer": "No. DAFF states that active permits will not be varied. Permits granted from 9 December 2026 include the revised conditions."
+      },
+      {
+        "question": "Does the notice remove the need to check BICON?",
+        "answer": "No. Importers must continue checking the BICON case for the exact species, plant form, origin and pathway, together with the conditions on the permit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DAFF — IAN 208-2026: Changes to inspection procedures and remedial actions for medium-risk tissue culture consignments",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/import/industry-advice/2026/208-2026"
+      },
+      {
+        "label": "DAFF — Importing live plants (nursery stock)",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/how-to-import-plants"
+      },
+      {
+        "label": "DAFF — BICON Biosecurity Import Conditions",
+        "url": "https://bicon.agriculture.gov.au/BiconWeb4.0/"
+      },
+      {
+        "label": "GTI Insights — India export compliance checklist",
+        "url": "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+      },
+      {
+        "label": "GTI Services — destination-market compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "australia-group-appointments-import-cargo-inspections-2026",
+    "title": "Australia Opens Group Appointments for Selected Imported Cargo Inspections",
+    "excerpt": "DAFF Imported Food Notice 18-26, published 8 December 2026, allows eligible importers and brokers to request one appointment covering multiple rural-tailgate or personal-effects inspections through the Biosecurity Portal.",
+    "category": "Supply Chain",
+    image: supplyChainImg,
+    imageAvif: supplyChainAvif,
+    imageWebp: supplyChainWebp,
+    "imageAlt": "Container port and cargo inspection logistics at an international terminal",
+    "seoTitle": "Australia Group Cargo Inspection Appointments: DAFF 18-26",
+    "seoDescription": "Learn which Australian cargo inspections qualify for group appointments, the myID and Biosecurity Portal requirements, and current booking limits.",
+    "searchKeywords": [
+      "Australia group cargo inspection appointments",
+      "DAFF notice 18-26",
+      "Australian Biosecurity Portal group appointments",
+      "rural tailgate inspection Australia",
+      "personal effects cargo inspection booking"
+    ],
+    "sections": [
+      {
+        "id": "new-appointment-option",
+        "heading": "What the new group appointment option covers",
+        "paragraphs": [
+          "Australia's Department of Agriculture, Fisheries and Forestry published Imported Food Notice 18-26 on 8 December 2026, updating the implementation of group appointments under its Cargo Scheduling Policy. A group appointment lets an eligible organisation request multiple inspections in one booking. It is intended to help entities with medium or irregular volumes, including businesses needing additional inspections during temporary increases in import activity.",
+          "The notice currently limits eligibility to rural tailgate inspections and personal-effects inspections for full-container-load and less-than-container-load consignments. It is not a general group-booking option for every commodity or inspection direction. Availability can vary by region and depends on departmental staff capacity."
+        ]
+      },
+      {
+        "id": "eligibility-and-booking",
+        "heading": "Eligibility and how to submit a request",
+        "paragraphs": [
+          "Requests must be made through the Biosecurity Portal by a user signed in with Australia's myID digital identity. The organisation must have a valid inspection direction, the inspection type must be eligible, and the request must cover multiple consignments. DAFF's updated scheduling page states that the portal currently requires selection of at least two and no more than four eligible entry IDs, all at the same inspection location.",
+          "The requester must provide a contact person at the inspection location and details of when all goods will be available. The department schedules the group for the next available slot within the location's operating hours; it may split a request into multiple bookings to enable timely attendance. Group requests cannot be made by email and are not available as To Meet or Overtime appointments."
+        ]
+      },
+      {
+        "id": "operational-controls",
+        "heading": "Practical steps for importers, brokers and site operators",
+        "paragraphs": [
+          "Before using the group option, confirm that each consignment has a valid inspection direction, that the directions are eligible and at the same location, and that all goods can be presented together with the required documents and site support. Ensure a representative is available to assist the inspecting officer. Poor readiness can lead to cancellations, additional charges or clearance delays.",
+          "At the time of the notice, users cannot yet view or manage group requests in the Biosecurity Portal home screen. Requests to modify the goods-available date or cancel must be made by email, and changes to location require cancellation and a fresh request. DAFF may expand eligible inspection types later, but future additions should not be assumed until formally announced. GTI can help importers review document readiness and border-clearance workflows; the services page explains the relevant support."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which inspection types can use group appointments?",
+        "answer": "The current eligible types are rural tailgate inspections and personal-effects inspections for full-container-load and less-than-container-load consignments."
+      },
+      {
+        "question": "How many consignments can be included in one request?",
+        "answer": "DAFF's updated scheduling page currently requires at least two and no more than four eligible entry IDs at the same inspection location."
+      },
+      {
+        "question": "Can a broker request a group appointment by email?",
+        "answer": "No. Group appointments must be requested through the Biosecurity Portal by a user with myID. Email is currently used for modification or cancellation requests."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DAFF — Imported Food Notice 18-26: Cargo Scheduling Policy group appointments",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/notices/ifn18-26"
+      },
+      {
+        "label": "DAFF — Scheduling arrangements for imported cargo inspections",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/import/arrival/clearance-inspection/cargo-scheduling-arrangements"
+      },
+      {
+        "label": "Australian Government — Biosecurity Act 2015",
+        "url": "https://www.legislation.gov.au/C2015A00061"
+      },
+      {
+        "label": "GTI Insights — India export compliance checklist",
+        "url": "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+      },
+      {
+        "label": "GTI Services — import documentation and compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "india-cbic-circular-56-2026-iupac-cas-47-dual-use-chemicals",
+    "title": "India Makes IUPAC Name and CAS Number Mandatory for 47 Dual-Use Chemicals from 10 January 2027",
+    "excerpt": "CBIC Circular 56/2026-Customs requires the IUPAC name and CAS number in Bills of Entry and Shipping Bills for 47 listed dual-use chemicals filed from 10 January 2027; self-undertakings will not be accepted.",
+    "category": "Compliance",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    "imageAlt": "Chemical trade compliance checklist and shipment documentation on a desk",
+    "seoTitle": "CBIC 56/2026: IUPAC & CAS for 47 Chemicals | GTI",
+    "seoDescription": "From 10 January 2027, importers and exporters must declare IUPAC names and CAS numbers for 47 listed dual-use chemicals in Indian customs declarations.",
+    "searchKeywords": [
+      "CBIC Circular 56/2026 Customs",
+      "IUPAC name CAS number customs India",
+      "47 dual-use chemicals India",
+      "Chemical Weapons Convention Act customs",
+      "Bill of Entry Shipping Bill CAS number"
+    ],
+    "sections": [
+      {
+        "id": "new-declaration-requirement",
+        "heading": "What Circular 56/2026 requires",
+        "paragraphs": [
+          "CBIC Circular No. 56/2026-Customs, dated 10 December 2026, introduces mandatory declaration of the IUPAC name and Chemical Abstracts Service (CAS) number for goods corresponding to 47 chemicals listed in its annexure under the Chemical Weapons Convention framework. For imports, both identifiers must be declared in the Bill of Entry. For exports, they must be declared in the Shipping Bill. They are additional to the existing goods description and other particulars.",
+          "The requirement applies to all Bills of Entry and Shipping Bills filed on or after 10 January 2027. The annexure identifies each chemical by its CAS number, chemical name, CWC schedule and HS code. The circular directs the Directorate General of Systems and Data Management to make the necessary Customs Automated System changes by the same date."
+        ]
+      },
+      {
+        "id": "no-self-undertaking",
+        "heading": "No non-availability undertaking for the 47 listed chemicals",
+        "paragraphs": [
+          "The important change is that the self-undertaking provision in paragraph 4.2 of Circular No. 23/2023-Customs, which addressed cases where CAS or IUPAC details were unavailable for certain goods, will not apply to the 47 chemicals in the new annexure. Importers and exporters cannot replace the required identifiers with a self-undertaking for those chemicals.",
+          "Circulars 15/2023-Customs and 23/2023-Customs continue to apply to other goods within their respective scope. For the 47 listed chemicals, Circular 56/2026 prevails to the extent of any inconsistency. The new requirement concerns customs declaration particulars; it does not by itself replace any separate licensing, CWC, SCOMET, end-use, safety or other regulatory requirement that may apply to a product or transaction."
+        ]
+      },
+      {
+        "id": "pre-shipment-readiness",
+        "heading": "What chemical traders should do before the effective date",
+        "paragraphs": [
+          "Importers and exporters should screen product master data against the complete 47-item annexure using both the chemical identity and CAS number. Do not rely only on a commercial trade name, supplier catalogue description or HS code. Ask suppliers and manufacturers to confirm the exact chemical identity, CAS number and IUPAC name, and reconcile those details with specifications, safety data sheets and technical records before the customs filing is prepared.",
+          "Customs brokers should update product masters and declaration templates, test the relevant additional-qualifier fields and establish an escalation process for mismatches. Procurement teams should request complete chemical identifiers before confirming shipment dates for filings on or after 10 January. GTI can review customs-documentation and product-description controls for importers and exporters; the services page describes the relevant compliance advisory."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "When does Circular 56/2026 become mandatory?",
+        "answer": "It applies to Bills of Entry and Shipping Bills filed on or after 10 January 2027 for goods corresponding to the 47 chemicals in the annexure."
+      },
+      {
+        "question": "Can a trader submit a self-undertaking if the supplier cannot provide the CAS number?",
+        "answer": "No. The self-undertaking provision in paragraph 4.2 of Circular 23/2023-Customs does not apply to the 47 chemicals covered by Circular 56/2026."
+      },
+      {
+        "question": "Does the circular apply to every chemical import or export?",
+        "answer": "No. The new mandatory IUPAC and CAS declaration applies to goods corresponding to the 47 chemicals listed in the annexure. Earlier circulars continue to apply to other goods within their scope."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBIC — Circular No. 56/2026-Customs, 10 December 2026",
+        "url": "https://taxinformation.cbic.gov.in/view-pdf/1003367/ENG/Circulars"
+      },
+      {
+        "label": "India Code — Chemical Weapons Convention Act, 2000",
+        "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_35_55_00002_200034_1517807323290&filename=a2000-34.pdf&type=actfile"
+      },
+      {
+        "label": "OPCW — Online Scheduled Chemicals Database",
+        "url": "https://www.opcw.org/resources/declarations/online-scheduled-chemicals-database"
+      },
+      {
+        "label": "GTI Insights — India export compliance checklist",
+        "url": "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+      },
+      {
+        "label": "GTI Services — customs and trade compliance advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "6 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "india-raw-sugar-trq-import-deadline-extended-march-2027",
+    "title": "India Extends Raw Sugar TRQ Import Window to 31 March 2027 and Adds Domestic Sale Condition",
+    "excerpt": "Customs Notification 39/2026 extends the import timeline under the existing raw sugar tariff-rate quota to 31 March 2027 and requires quota-imported raw sugar to be refined and sold domestically by 30 September 2027.",
+    "category": "Trade Policy",
+    image: emergingMarketsImg,
+    imageAvif: emergingMarketsAvif,
+    imageWebp: emergingMarketsWebp,
+    "imageAlt": "Global commodity trade planning desk with a world map and shipment documents",
+    "seoTitle": "India Raw Sugar TRQ: Deadline Extended to March 2027",
+    "seoDescription": "India's Customs Notification 39/2026 extends the raw sugar TRQ import deadline to 31 March 2027 and adds a 30 September 2027 domestic conversion and sale condition.",
+    "searchKeywords": [
+      "India raw sugar TRQ 2026",
+      "Customs Notification 39/2026",
+      "raw sugar import deadline March 2027",
+      "raw sugar tariff rate quota India",
+      "raw sugar refining sale deadline"
+    ],
+    "sections": [
+      {
+        "id": "what-notification-changes",
+        "heading": "Two changes to the existing raw sugar TRQ",
+        "paragraphs": [
+          "Ministry of Finance Notification No. 39/2026-Customs, dated 10 December 2026, amends the existing exemption framework in Notification No. 30/2026-Customs dated 21 August 2026 for raw sugar imported under the tariff-rate quota (TRQ). It makes two changes: the import timeline previously ending on 31 December 2026 is extended to 31 March 2027, and a new condition is inserted requiring raw sugar imported against the TRQ to be converted into white or refined sugar and sold in the domestic market by 30 September 2027.",
+          "The notification is an amendment to an existing scheme, not a new general duty-free entitlement for all raw sugar imports. Importers must continue to satisfy the original notification's eligibility, quota, documentation and other conditions, together with the new conversion and domestic-sale requirement."
+        ]
+      },
+      {
+        "id": "business-implications",
+        "heading": "What the additional condition means for import planning",
+        "paragraphs": [
+          "The extended import window gives eligible participants more time to bring raw sugar under the TRQ framework, but it also creates a downstream compliance milestone. A trader relying on the exemption should be able to demonstrate that the imported raw sugar was processed into white or refined sugar and sold in the domestic market by the specified deadline. A purchase order, import bill or refinery contract alone does not prove completion of the required domestic sale.",
+          "Importers should check the original notification and the current quota allocation or authorisation documents before shipment. They should also review refining capacity, tolling arrangements, inventory controls, domestic sales contracts and evidence that will be retained to substantiate compliance. The new clause does not state that every raw sugar consignment can use the TRQ; product description, quota eligibility and scheme conditions remain decisive."
+        ]
+      },
+      {
+        "id": "actions-for-importers",
+        "heading": "Practical checks before using the TRQ",
+        "paragraphs": [
+          "Before concluding a purchase, verify the importer or quota holder's eligibility, the balance of the applicable quota, the precise customs classification and the original exemption conditions. Confirm the revised import cut-off with the customs broker and ensure that shipping, arrival and Bill of Entry timing leave sufficient time for clearance before 31 March 2027. Build a separate control for the 30 September 2027 conversion-and-sale deadline.",
+          "Maintain a consignment-level audit trail linking the Bill of Entry, quantity received, refinery intake, processing output, stock reconciliation and domestic sale invoices. The notification does not prescribe a new form of evidence in the amendment text; businesses should confirm documentary expectations with their customs authority and professional advisers. GTI can assist with import compliance and landed-cost process reviews; the services page outlines the relevant support."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the revised deadline to import raw sugar under the TRQ?",
+        "answer": "Notification 39/2026 changes the deadline in the existing notification from 31 December 2026 to 31 March 2027."
+      },
+      {
+        "question": "What must happen to raw sugar imported under the TRQ?",
+        "answer": "It must be converted into white or refined sugar and sold in the domestic market by 30 September 2027."
+      },
+      {
+        "question": "Does the extension make all raw sugar imports duty-free?",
+        "answer": "No. The amendment operates within the existing TRQ exemption framework and does not remove its eligibility, quota or other conditions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBIC — Notification No. 39/2026-Customs, 10 December 2026",
+        "url": "https://taxinformation.cbic.gov.in/view-pdf/1010857/ENG/Notifications"
+      },
+      {
+        "label": "Government of India Gazette — Notification No. 39/2026-Customs, G.S.R. 1049(E)",
+        "url": "https://egazette.gov.in/WriteReadData/2026/278584.pdf"
+      },
+      {
+        "label": "CAclubindia — full text and summary of Customs Notification 39/2026",
+        "url": "https://www.caclubindia.com/notice_circulars/customs-notification-no-39-2026-customs-raw-sugar-trq-import-timeline-extended-to-31-03-2027-11792.asp"
+      },
+      {
+        "label": "GTI Services — import compliance and customs advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
+  },
+  {
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "dateModifiedISO": "2026-12-14",
+    "autoPublished": true,
+    "byline": "Global Trade Intell Research Desk",
+    "content": [],
+    "slug": "india-calcined-gypsum-antidumping-duty-extended-june-2027",
+    "title": "India Extends Anti-Dumping Duty on Calcined Gypsum Powder to 16 June 2027",
+    "excerpt": "Notification 33/2026-Customs (ADD) moves the existing anti-dumping duty expiry date for calcined gypsum powder from 16 March to 16 June 2027 for imports originating in or exported from four named countries.",
+    "category": "Trade Policy",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    "imageAlt": "Customs compliance documents and product classification checklist",
+    "seoTitle": "India Calcined Gypsum ADD Extended to June 2027",
+    "seoDescription": "CBIC Notification 33/2026-Customs (ADD) extends the existing calcined gypsum powder anti-dumping duty to 16 June 2027 for Iran, Oman, Saudi Arabia and the UAE.",
+    "searchKeywords": [
+      "India calcined gypsum anti-dumping duty 2027",
+      "Notification 33/2026 Customs ADD",
+      "calcined gypsum powder Iran Oman Saudi Arabia UAE",
+      "India gypsum plaster import duty",
+      "DGTR calcined gypsum sunset review"
+    ],
+    "sections": [
+      {
+        "id": "extension-and-scope",
+        "heading": "What Notification 33/2026 changes",
+        "paragraphs": [
+          "The Ministry of Finance issued Notification No. 33/2026-Customs (ADD) on 10 December 2026, amending the existing anti-dumping duty measure in Notification No. 73/2021-Customs (ADD) dated 17 December 2021. The amendment replaces the date 16 March 2027 with 16 June 2027 in paragraph 3 of the principal notification. The existing measure therefore continues for the additional period stated in the amending notification.",
+          "The measure concerns calcined gypsum powder, also described in the underlying trade-remedy record as gypsum plaster, originating in or exported from Iran, Oman, Saudi Arabia and the United Arab Emirates. The December amendment changes the end date; it does not set out a new duty rate or amend the product and country description in the principal notification."
+        ]
+      },
+      {
+        "id": "why-importers-should-check",
+        "heading": "Why origin, export country and product scope matter",
+        "paragraphs": [
+          "Anti-dumping duty is not determined solely by the port of shipment or the supplier's trading address. Importers should check the origin and export-country conditions in the operative notification, the identity of the producer/exporter where the measure differentiates rates, and whether the imported product falls within the defined product scope. The eight-digit tariff classification can assist screening but should not replace the product description and legal scope in the notification.",
+          "The Directorate General of Trade Remedies lists a sunset-review investigation for the same product and four countries under case AD/SSR/003/2026. The investigation record and the customs notification perform different functions: the DGTR process reviews the measure, while the Customs notification gives effect to the duty period currently applicable. Importers should not assume that an ongoing review automatically suspends the existing duty."
+        ]
+      },
+      {
+        "id": "importer-actions",
+        "heading": "Practical steps for importers and procurement teams",
+        "paragraphs": [
+          "Update landed-cost models and purchase approvals for covered consignments that may be entered before or during the extended period. Ask suppliers for clear product specifications, producer details, country-of-origin evidence and export documentation. Have the customs broker verify the current notification and any later amendments immediately before filing the Bill of Entry, especially where goods are described commercially as plaster, stucco or gypsum powder.",
+          "Importers should also monitor the sunset-review record for any recommendation or subsequent government action after the current notification. Do not treat the 16 June 2027 date as a guarantee that the measure will end on that date; a further legal instrument may change the position. GTI can assist with customs classification, trade-remedy screening and landed-cost review; the services page describes the relevant advisory."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the new end date for the existing anti-dumping duty?",
+        "answer": "Notification 33/2026-Customs (ADD) changes the date in the principal notification from 16 March 2027 to 16 June 2027."
+      },
+      {
+        "question": "Which countries are covered?",
+        "answer": "The underlying measure covers calcined gypsum powder originating in or exported from Iran, Oman, Saudi Arabia and the United Arab Emirates, subject to the exact scope of the principal notification."
+      },
+      {
+        "question": "Did the December notification change the duty rate?",
+        "answer": "The amendment text changes the date in paragraph 3. It does not set out a new rate or a revised product description."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBIC — Notification No. 33/2026-Customs (ADD), 10 December 2026",
+        "url": "https://taxinformation.cbic.gov.in/view-pdf/1010858/ENG/Notifications"
+      },
+      {
+        "label": "DGTR — Calcined Gypsum Powder sunset-review case AD/SSR/003/2026",
+        "url": "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-calcined-gypsum-powder-originating"
+      },
+      {
+        "label": "DGTR — Final Findings on calcined gypsum powder, 27 September 2021",
+        "url": "https://dgtr.gov.in/sites/default/files/2024-08/Final%20Finding%20NCV_6.pdf"
+      },
+      {
+        "label": "India Code — Customs Tariff Act, 1975, including section 9A",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/8774/1/a197551.pdf"
+      },
+      {
+        "label": "GTI Services — import compliance and trade-remedy advisory",
+        "url": "https://www.globaltradeintell.com/services"
+      }
+    ],
+    "readTime": "5 min"
   }
 ];
