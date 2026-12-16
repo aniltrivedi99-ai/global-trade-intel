@@ -79,12 +79,12 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         shell: bash
         env:
-          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
-          GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+          GSC_MONITOR_OAUTH_CLIENT_ID: ${{ secrets.GSC_MONITOR_OAUTH_CLIENT_ID }}
+          GSC_MONITOR_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_MONITOR_OAUTH_REFRESH_TOKEN }}
         run: |
           missing=()
-          [[ -n "$GSC_OAUTH_CLIENT_ID" ]] || missing+=("GSC_OAUTH_CLIENT_ID")
-          [[ -n "$GSC_OAUTH_REFRESH_TOKEN" ]] || missing+=("GSC_OAUTH_REFRESH_TOKEN")
+          [[ -n "$GSC_MONITOR_OAUTH_CLIENT_ID" ]] || missing+=("GSC_MONITOR_OAUTH_CLIENT_ID")
+          [[ -n "$GSC_MONITOR_OAUTH_REFRESH_TOKEN" ]] || missing+=("GSC_MONITOR_OAUTH_REFRESH_TOKEN")
 
           if (( ${#missing[@]} > 0 )); then
             echo "ready=false" >> "$GITHUB_OUTPUT"
@@ -102,9 +102,9 @@ jobs:
       - name: Run read-only Search Console monitoring
         if: steps.gate.outputs.run == 'true' && steps.oauth.outputs.ready == 'true'
         env:
-          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
-          GSC_OAUTH_CLIENT_SECRET: ${{ secrets.GSC_OAUTH_CLIENT_SECRET }}
-          GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+          GSC_MONITOR_OAUTH_CLIENT_ID: ${{ secrets.GSC_MONITOR_OAUTH_CLIENT_ID }}
+          GSC_MONITOR_OAUTH_CLIENT_SECRET: ${{ secrets.GSC_MONITOR_OAUTH_CLIENT_SECRET }}
+          GSC_MONITOR_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_MONITOR_OAUTH_REFRESH_TOKEN }}
           GSC_OUTPUT_DIR: ${{ runner.temp }}/gti-search-console-output
         run: python scripts/monitor-google-search-console.py
 
