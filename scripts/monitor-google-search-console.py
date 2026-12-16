@@ -37,7 +37,7 @@ API_V3_BASE = "https://www.googleapis.com/webmasters/v3"
 URL_INSPECTION_URL = (
     "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect"
 )
-SEARCH_CONSOLE_SCOPE = "https://www.googleapis.com/auth/webmasters"
+SEARCH_CONSOLE_SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
 
 REPORT_TIMEZONE = "America/Los_Angeles"
 REPORTING_BUFFER_DAYS = 3
@@ -144,17 +144,17 @@ def http_json(
 def refresh_access_token() -> str:
     """Exchange the repository's protected OAuth refresh token for access."""
 
-    client_id = os.environ.get("GSC_OAUTH_CLIENT_ID", "").strip()
-    refresh_token = os.environ.get("GSC_OAUTH_REFRESH_TOKEN", "").strip()
-    client_secret = os.environ.get("GSC_OAUTH_CLIENT_SECRET", "").strip()
+    client_id = os.environ.get("GSC_MONITOR_OAUTH_CLIENT_ID", "").strip()
+    refresh_token = os.environ.get("GSC_MONITOR_OAUTH_REFRESH_TOKEN", "").strip()
+    client_secret = os.environ.get("GSC_MONITOR_OAUTH_CLIENT_SECRET", "").strip()
 
     if not client_id:
         raise MonitoringError(
-            "GitHub secret GSC_OAUTH_CLIENT_ID is not configured."
+            "GitHub secret GSC_MONITOR_OAUTH_CLIENT_ID is not configured."
         )
     if not refresh_token:
         raise MonitoringError(
-            "GitHub secret GSC_OAUTH_REFRESH_TOKEN is not configured."
+            "GitHub secret GSC_MONITOR_OAUTH_REFRESH_TOKEN is not configured."
         )
 
     form = {
