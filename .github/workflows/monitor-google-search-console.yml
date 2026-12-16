@@ -3,7 +3,7 @@ name: GTI Google Search Console monitoring
 on:
   schedule:
     # 00:30 Asia/Kolkata daily. Search Console dates are calculated in Pacific Time.
-    - cron: "30 19 * * *"
+    - cron: "0 19 * * *"
   workflow_dispatch:
   pull_request:
     paths:
