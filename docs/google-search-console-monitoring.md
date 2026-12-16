@@ -25,14 +25,21 @@ The full URL Inspection batch runs once daily rather than on every deployment, t
 
 ## Authentication and GitHub secrets
 
-The monitoring workflow reuses the existing repository Actions secrets:
+The monitoring workflow uses a dedicated read-only OAuth token:
+- `GSC_MONITOR_OAUTH_CLIENT_ID`
+- `GSC_MONITOR_OAUTH_REFRESH_TOKEN`
+- `GSC_MONITOR_OAUTH_CLIENT_SECRET` (optional only if Google issued one)
+
+The required scope is `https://www.googleapis.com/auth/webmasters.readonly`. This token is used only for sitemap-status retrieval, URL Inspection and Search Analytics. It cannot submit or modify sitemaps.
+
+The existing sitemap-submission workflow uses its separate write-capable secret names:
 - `GSC_OAUTH_CLIENT_ID`
 - `GSC_OAUTH_REFRESH_TOKEN`
-- `GSC_OAUTH_CLIENT_SECRET` (optional for a Desktop OAuth client; use only if Google issued one)
+- `GSC_OAUTH_CLIENT_SECRET` (optional only if Google issued one)
 
-The existing sitemap-submission helper requires the full Search Console `webmasters` OAuth scope. That scope also permits the read-only monitoring requests. A refresh token with only `webmasters.readonly` is not sufficient for the existing sitemap submission workflow. Use the repository's `scripts/authorize-google-search-console.py` helper locally if a new full-scope token is required. Never paste tokens into ChatGPT or commit them.
+That workflow requires the broader `https://www.googleapis.com/auth/webmasters` scope. Do not reuse a read-only refresh token for sitemap submission.
 
-Add or rotate the secrets directly in GitHub Settings → Secrets and variables → Actions. The workflow checks whether the required names are populated but never prints their values.
+In GitHub, open Settings → Secrets and variables → Actions. Add the three `GSC_MONITOR_*` values using the read-only OAuth client/token already generated locally. Keep the write-capable `GSC_OAUTH_*` values separately for the existing sitemap submission job. Never paste either token into chat, source files, commits, issue comments or workflow logs. The workflow checks only whether the required secret names are populated; it never prints their values.
 
 ## Reporting and data interpretation
 
