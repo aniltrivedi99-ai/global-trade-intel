@@ -19,10 +19,9 @@ Script: `scripts/monitor-google-search-console.py`
 Execution:
 - Daily at 00:30 India time (19:00 UTC on the previous calendar day).
 - Manually through GitHub Actions → GTI Google Search Console monitoring → Run workflow on `main`.
-- After a successful Vercel Production deployment whose commit is part of the current `main` history and changes `src/data/articles.ts`.
 - Pull requests run syntax and self-tests only. They do not receive OAuth secrets or call Google.
 
-The deployment gate deliberately does not compare the Vercel deployment ref to the literal word `main`: Vercel's GitHub deployment-status event supplies the deployment commit SHA in that field. The workflow instead verifies that the SHA is an ancestor of `origin/main`, and checks the actual deployment environment label begins with `Production`.
+The full URL Inspection batch runs once daily rather than on every deployment, to avoid unnecessary use of Google's per-site daily URL Inspection quota. The existing sitemap-submission workflow remains event-driven for qualifying Vercel Production article deployments.
 
 ## Authentication and GitHub secrets
 
@@ -33,7 +32,7 @@ The monitoring workflow reuses the existing repository Actions secrets:
 
 The existing sitemap-submission helper requires the full Search Console `webmasters` OAuth scope. That scope also permits the read-only monitoring requests. A refresh token with only `webmasters.readonly` is not sufficient for the existing sitemap submission workflow. Use the repository's `scripts/authorize-google-search-console.py` helper locally if a new full-scope token is required. Never paste tokens into ChatGPT or commit them.
 
-The GitHub connector cannot read or create repository secret values. Secret values remain under the repository owner's control in GitHub Settings → Secrets and variables → Actions. The workflow checks whether the required names are populated without printing their values.
+Add or rotate the secrets directly in GitHub Settings → Secrets and variables → Actions. The workflow checks whether the required names are populated but never prints their values.
 
 ## Reporting and data interpretation
 
