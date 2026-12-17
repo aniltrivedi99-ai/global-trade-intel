@@ -6,7 +6,7 @@ homepage and every published article slug in src/data/articles.ts.
 
 This script does not submit sitemaps, request individual indexing, or call
 Google's separate Indexing API. OAuth credentials are read only from the
-GSC_OAUTH_* environment variables.
+GSC_MONITOR_OAUTH_* environment variables.
 """
 
 from __future__ import annotations
