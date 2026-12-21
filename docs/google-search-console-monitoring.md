@@ -18,10 +18,11 @@ Script: `scripts/monitor-google-search-console.py`
 
 Execution:
 - Daily at 00:30 India time (19:00 UTC on the previous calendar day).
+- Immediately after a successful Vercel Production deployment on `main` when the deployed commit changes `src/data/articles.ts`. Preview deployments, failed deployments and unrelated builds are skipped.
 - Manually through GitHub Actions → GTI Google Search Console monitoring → Run workflow on `main`.
 - Pull requests run syntax and self-tests only. They do not receive OAuth secrets or call Google.
 
-The full URL Inspection batch runs once daily rather than on every deployment, to avoid unnecessary use of Google's per-site daily URL Inspection quota. The existing sitemap-submission workflow remains event-driven for qualifying Vercel Production article deployments.
+The full URL Inspection batch runs once daily and additionally immediately after each qualifying Production article deployment. The monitor checks the homepage and every article slug in the deployed archive, within its 1,500-URL safety cap. This is an indexed-state inspection only: it does not request indexing or guarantee that Google will crawl the new pages. The separate sitemap-submission workflow remains event-driven for the same qualifying Vercel Production article deployments.
 
 ## Authentication and GitHub secrets
 
