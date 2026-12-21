@@ -238,23 +238,25 @@ export const articles: Article[] = [
     imageWebp: euRegulationsWebp,
     imageAlt: "EU trade regulation documents and an EU flag",
     title: "EU CBAM and EUDR: 2026–28 Compliance Update for Exporters",
-    excerpt: "The EU's 1 December 2026 political agreement would extend CBAM to 417 selected steel- and aluminium-intensive downstream products from 2028, while EUDR preparation now includes a new certification repository and upcoming application dates. Exporters should distinguish proposals, legal obligations and supporting tools.",
+    excerpt: "The EU's CBAM update covers the proposed downstream-products expansion and rules for deducting qualifying carbon prices paid outside the EU. EUDR preparation now includes two Commission repositories opened on 11 December 2026; exporters should distinguish enacted requirements from supporting reference tools.",
     category: "Trade Policy",
     date: "Apr 5, 2026",
     dateISO: "2026-04-05",
-    dateModifiedISO: "2026-12-08",
+    dateModifiedISO: "2026-12-21",
     autoPublished: true,
     readTime: "8 min",
     seoTitle: "EU CBAM and EUDR 2026–28: Exporter Compliance Guide | GTI",
-    seoDescription: "The EU's proposed CBAM expansion and new EUDR certification repository create practical preparation priorities for exporters. Check legal status, scope and dates.",
+    seoDescription: "Review the EU CBAM downstream-products proposal, evidence-based deduction of qualifying third-country carbon prices and the EUDR legislation and certification repositories opened on 11 December 2026.",
     searchKeywords: [
-      "EU CBAM downstream products 2028",
-      "CBAM 417 products European Union",
-      "EU EUDR certification schemes repository",
-      "EUDR application dates 2026 2027 exporters",
-      "EU exporter compliance steel aluminium emissions",
-      "EUDR traceability geolocation due diligence"
-    ],
+  "EU CBAM downstream products 2028",
+  "CBAM 417 products European Union",
+  "CBAM carbon price deduction third country",
+  "Regulation EU 2026/2498 carbon price paid",
+  "EU EUDR legislation repository 2026",
+  "EUDR certification schemes repository",
+  "EUDR application dates 2026 2027 exporters",
+  "EUDR traceability geolocation due diligence"
+],
     byline: "Global Trade Intell Research Desk",
     content: [],
     sections: [
@@ -278,7 +280,7 @@ export const articles: Article[] = [
         "id": "eu-eudr-certification-repository-and-waste-guidance",
         "heading": "EUDR: a new certification-schemes repository and waste clarification",
         "paragraphs": [
-          "On 4 December, the Commission launched an EUDR Certification Schemes Repository listing public and private certification and independent verification schemes. A separate producing-country legislation repository is planned. The repository is a reference tool; holding a certificate does not discharge statutory due-diligence duties.",
+          "On 11 December, the Commission announced that the EUDR repositories are open. The platform contains two repositories: one for relevant producing-country legislation and another for public and private certification, traceability and third-party verification schemes. These are reference tools contributed to by authorities and scheme owners; they do not transfer statutory due-diligence responsibility or make a certificate a substitute for the required due-diligence statement.",
           "The Commission also clarified the EUDR waste exemption for materials including wood residues, palm oil mill effluent, used cooking oil and palm fatty acid distillate (PFAD). Whether a material qualifies as waste depends on legal definitions and facts; a by-product is not automatically exempt."
         ]
       },
@@ -298,6 +300,15 @@ export const articles: Article[] = [
           "CBAM addresses carbon-related costs; EUDR addresses deforestation, legality and traceability. A sustainability certificate does not replace EUDR due diligence. GTI can help review EU product classification, market-access scope and supplier-document readiness."
         ]
       }
+    ,
+{
+  "id": "eu-cbam-carbon-price-deduction-third-country-rules",
+  "heading": "CBAM: how qualifying carbon prices paid outside the EU can be deducted",
+  "paragraphs": [
+    "With effect from 19 November 2026, Commission Implementing Regulation (EU) 2026/2498 sets out how an authorised EU CBAM declarant may account for a carbon price effectively paid in a non-EU country for the embedded emissions of imported goods. The rules cover emissions generated from 1 January 2026 and are intended to avoid charging twice for the same emissions. The deduction is not automatic and must be reflected in the annual CBAM declaration.",
+    "The regulation permits a default-price route or a claim based on the actual net carbon price, supported by documentary evidence. Evidence can include allowance purchase or surrender records, compliance-unit records, tax invoices and official payment certificates. The installation operator must prepare a carbon-price report using the Commission's CBAM Registry template. The actual price is subject to independent certification. During 2026 and 2027, accredited CBAM verifiers can certify the evidence without additional EU national accreditation; from 2028, specific accreditation is required. From 1 February 2027, the certification report is issued in the CBAM Registry. Exporters should retain facility-level carbon-price, emissions and payment records and coordinate with their EU importer; a general environmental levy or energy charge does not automatically qualify."
+  ]
+}
     ],
     faqs: [
       {
@@ -316,6 +327,11 @@ export const articles: Article[] = [
         "question": "When does the EUDR apply to large and small businesses?",
         "answer": "The Commission lists 30 December 2026 for large and medium-sized companies and micro and small companies already covered by the EU Timber Regulation, and 30 June 2027 for other micro and small enterprises. Newly added Annex I products have a 30 December 2027 application date."
       }
+    ,
+{
+  "question": "Can an EU CBAM importer automatically deduct a carbon price paid in India or another third country?",
+  "answer": "No. The deduction is not automatic. The declarant must use the default-price route or an actual-price claim supported by the required evidence and independent certification under Implementing Regulation (EU) 2026/2498."
+}
     ],
     sources: [
       {
@@ -342,6 +358,23 @@ export const articles: Article[] = [
         "label": "GTI services — export-import consulting and trade-compliance advisory",
         "url": "https://www.globaltradeintell.com/services"
       }
+    ,
+{
+  "label": "European Commission — CBAM rules on recognition of carbon prices paid in non-EU countries, 16 November 2026",
+  "url": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en"
+},
+{
+  "label": "Commission Implementing Regulation (EU) 2026/2498 — deduction of carbon prices paid in third countries",
+  "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2498/oj"
+},
+{
+  "label": "European Commission — CBAM: Recent and upcoming developments, 17 December 2026",
+  "url": "https://trade.ec.europa.eu/access-to-markets/en/news/recent-and-upcoming-developments-cbam-eu"
+},
+{
+  "label": "European Commission — EUDR repositories opened, 11 December 2026",
+  "url": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en"
+}
     ]
   },
   {
@@ -3113,4 +3146,1157 @@ export const articles: Article[] = [
     ],
     readTime: "6 min"
   },
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "g20-doral-declaration-forced-labour-supply-chain-due-diligence-2026",
+  "title": "G20 Doral Declaration: What Businesses Should Know About Forced Labour in Supply Chains",
+  "excerpt": "The 15 December 2026 G20 Doral Declaration calls for stronger action against goods produced using forced labour. It is a political commitment, not a new directly applicable import ban; exporters should understand the practical due-diligence implications.",
+  "category": "Supply Chain",
+  "image": supplyChainImg,
+  "imageAvif": supplyChainAvif,
+  "imageWebp": supplyChainWebp,
+  "imageAlt": "Container port at sunset with cranes and cargo ship",
+  "seoTitle": "G20 Doral Declaration: Forced Labour Supply Chains",
+  "seoDescription": "Understand the G20 Doral Declaration on forced labour in supply chains, its non-binding status and practical supplier due-diligence steps for exporters.",
+  "searchKeywords": [
+    "G20 Doral Declaration forced labour 2026",
+    "forced labour supply chain due diligence exporters",
+    "G20 declaration import goods forced labour",
+    "supplier labour risk assessment international trade",
+    "OECD responsible business conduct supply chains"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "doral-declaration-content",
+      "heading": "What the G20 Doral Declaration says",
+      "paragraphs": [
+        "G20 Leaders adopted the Doral Declaration on 15 December 2026 at the Miami summit. It addresses resilient supply chains and affirms that forced labour has no place in global supply chains. The declaration recognises efforts to eradicate forced labour through domestic measures and international cooperation, including measures to prohibit and prevent the importation or sale of goods produced wholly or partly with forced labour.",
+        "The declaration is a political statement by G20 leaders. It is not, by itself, a directly applicable customs regulation, a new blanket import prohibition or an automatic change to every G20 economy's import rules. Businesses must continue to assess the laws and enforcement measures that actually apply in each destination market. A declaration does not itself create a new universal certificate or audit format."
+      ]
+    },
+    {
+      "id": "doral-supply-chains",
+      "heading": "Which exporters and supply chains should pay attention?",
+      "paragraphs": [
+        "The issue is relevant to labour-intensive and multi-tier supply chains, including textiles and garments, footwear and leather, agriculture, minerals and metals, and manufacturing. Overseas buyers may ask exporters to demonstrate how labour risks are identified and addressed beyond the immediate factory. The declaration does not establish a new G20-wide certificate or prescribe one universal supplier-audit format.",
+        "For Indian manufacturers and merchant exporters, supplier statements, employment records and traceability information should support representations made to overseas customers. A supplier declaration alone may be insufficient where the buyer's applicable law requires risk-based due diligence, evidence of remediation or a traceable chain of custody. Requirements will depend on the destination, product, buyer contract and applicable legislation."
+      ]
+    },
+    {
+      "id": "doral-due-diligence-actions",
+      "heading": "Practical supplier due-diligence steps",
+      "paragraphs": [
+        "Map the production chain for products sold into markets with forced-labour import controls. Identify material inputs, subcontractors, recruitment channels and locations where labour risks may arise. Maintain proportionate records of supplier onboarding, worker-age verification, wages and working hours, grievance mechanisms and corrective actions, while respecting privacy and local employment law.",
+        "Review buyer contracts and questionnaires to understand the precise standard requested. Distinguish a voluntary code, a customer policy and a legal obligation. Where a concern is identified, document investigation and remediation rather than making unsupported assurances. ILO conventions and OECD responsible-business-conduct guidance provide reference frameworks, but they do not replace destination-specific legal advice. GTI can help map suppliers and review counterparty and export-market compliance risks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the Doral Declaration create a new import ban?",
+      "answer": "No. It is a G20 political declaration, not a directly applicable customs regulation or a new blanket import prohibition."
+    },
+    {
+      "question": "Does every exporter need a new forced-labour certificate?",
+      "answer": "The declaration does not create a universal G20 certificate. Requirements depend on the laws and buyer standards applicable to the destination and product."
+    },
+    {
+      "question": "What records should suppliers prepare?",
+      "answer": "Depending on applicable rules and buyer requirements, useful records include supplier mapping, employment and wage records, subcontractor checks, risk assessments and documented corrective actions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The White House — Doral Declaration, 15 December 2026",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+    },
+    {
+      "label": "ILO — Forced Labour Convention, 1930 (No. 29)",
+      "url": "https://www.ilo.org/resource/c29-forced-labour-convention-1930"
+    },
+    {
+      "label": "OECD — Due Diligence Guidance for Responsible Business Conduct",
+      "url": "https://mneguidelines.oecd.org/due-diligence-guidance-for-responsible-business-conduct.htm"
+    },
+    {
+      "label": "GTI Insights — Before You Ship: 7 Checks to Verify an Overseas Buyer",
+      "url": "https://www.globaltradeintell.com/insights/verify-overseas-buyer-before-exporting"
+    },
+    {
+      "label": "GTI Services — International trade and supply-chain advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "us-colombia-reciprocal-trade-framework-december-2026",
+  "title": "U.S.–Colombia Reciprocal Trade Framework: What Exporters Should Watch",
+  "excerpt": "The United States and Colombia announced a framework for a reciprocal trade agreement on 16 December 2026. Negotiations still need to be finalised; proposed tariff and customs commitments should not be treated as operative preferences.",
+  "category": "Market Trends",
+  "image": emergingMarketsImg,
+  "imageAvif": emergingMarketsAvif,
+  "imageWebp": emergingMarketsWebp,
+  "imageAlt": "World map, trade planning documents and notebook",
+  "seoTitle": "U.S.–Colombia Reciprocal Trade Framework: Business Impact",
+  "seoDescription": "Review the 16 December 2026 U.S.–Colombia trade framework, its proposed tariff and customs commitments, pending legal steps and implications for competing suppliers.",
+  "searchKeywords": [
+    "US Colombia reciprocal trade framework 2026",
+    "Colombia US trade agreement negotiations",
+    "Colombia agricultural tariff commitments US",
+    "Colombia customs digitalisation trade framework",
+    "Indian exporters competition Colombia US suppliers"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "us-colombia-framework-status",
+      "heading": "What the United States and Colombia announced",
+      "paragraphs": [
+        "On 16 December 2026, the United States and Colombia announced a framework for an Agreement on Reciprocal Trade. The joint statement describes commitments across goods, agriculture, customs procedures, standards, digital trade, labour and environmental matters. The parties said negotiations would continue in the coming weeks to finalise the agreement.",
+        "This is not a signed and implemented free trade agreement. Businesses should not assume new tariff preferences, quotas or customs procedures are already available. The final legal text, product schedules, commencement provisions and domestic procedures must be reviewed before a shipment is priced or declared on the basis of this framework. Current tariffs and import requirements remain the operating baseline."
+      ]
+    },
+    {
+      "id": "us-colombia-tariff-customs-terms",
+      "heading": "Proposed changes cover tariffs, standards and customs processes",
+      "paragraphs": [
+        "The published framework refers to Colombia eliminating remaining tariffs and quotas on specified U.S. agricultural imports, while the United States describes treatment for certain Colombian exports. It also addresses acceptance of specified agricultural certificates, barriers affecting products such as ethanol and dairy, and streamlined approvals for pharmaceuticals and medical devices. Precise product coverage and conditions depend on the final text and implementing schedules.",
+        "Customs commitments include work towards pre-arrival processing, paperless trade, digitalised cross-border procedures and faster treatment for eligible low-risk shipments. These are framework commitments, not evidence that every process has already been implemented at Colombian ports. Importers must continue to use current customs and licensing procedures until competent authorities publish implementation instructions."
+      ]
+    },
+    {
+      "id": "us-colombia-indian-exporter-impact",
+      "heading": "What Indian exporters and importers should do",
+      "paragraphs": [
+        "The development matters to Indian suppliers competing in Colombia, particularly agricultural and processed foods, rice, pharmaceuticals, medical devices, automotive products and engineering goods. If U.S. products receive improved access under a final arrangement, Colombian buyers may reassess sourcing, but the competitive effect depends on product-level tariffs, origin rules, logistics, certification and pricing.",
+        "Indian exporters with Colombian customers should establish a baseline for current duties and product requirements, identify competing U.S. suppliers and check whether buyer specifications or procurement plans may change. Importers should not rely on a press statement as proof of preferential origin or clearance eligibility. Monitor the final agreement, compare its tariff schedules and confirm origin procedures before applying a preference. GTI can assist with product-level market and competitor assessments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Has the U.S.–Colombia framework entered into force?",
+      "answer": "No. The 16 December announcement describes a framework for an agreement, with negotiations continuing to finalise it."
+    },
+    {
+      "question": "Can importers use new preferential tariffs now?",
+      "answer": "No. Businesses should continue applying current customs treatment until a final agreement is signed, enters into force and is implemented."
+    },
+    {
+      "question": "Which Indian exporters may be affected?",
+      "answer": "Businesses selling agricultural products, processed foods, pharmaceuticals, medical devices, automotive products and engineering goods into Colombia may wish to monitor competitive changes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The White House — Joint Statement on the U.S.–Colombia Framework Agreement, 16 December 2026",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
+    },
+    {
+      "label": "USTR — Statement on framework agreement with Colombia",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia"
+    },
+    {
+      "label": "USTR — Fact sheet on U.S.–Colombia framework agreement",
+      "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+    },
+    {
+      "label": "GTI Insights — Canada–Indonesia CEPA: Tariff and origin checks",
+      "url": "https://www.globaltradeintell.com/insights/canada-indonesia-cepa-entry-into-force-2026"
+    },
+    {
+      "label": "GTI Services — Market research and market-access advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "india-eu-fta-signed-exporter-importer-preparation-2026",
+  "title": "India–EU Free Trade Agreement Signed: What Exporters and Importers Should Prepare",
+  "excerpt": "India and the European Union signed their Free Trade Agreement on 16 December 2026. The signing is a major market-access milestone, but preferential tariffs will apply only after the agreement completes the required procedures and enters into force.",
+  "category": "Market Trends",
+  "image": emergingMarketsImg,
+  "imageAvif": emergingMarketsAvif,
+  "imageWebp": emergingMarketsWebp,
+  "imageAlt": "World map and export planning documents representing India–EU trade",
+  "seoTitle": "India–EU FTA Signed: Exporter and Importer Preparation",
+  "seoDescription": "Understand the India–EU FTA signed on 16 December 2026, the next approval steps and how businesses should prepare product classifications, origin evidence and compliance.",
+  "searchKeywords": [
+    "India EU Free Trade Agreement signed 2026",
+    "India EU FTA exporters preparation",
+    "India Europe tariff concessions entry into force",
+    "India EU rules of origin certificate of origin",
+    "EU market access Indian MSME exporters"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "india-eu-fta-signing",
+      "heading": "What happened on 16 December 2026?",
+      "paragraphs": [
+        "India and the European Union signed their Free Trade Agreement at the EU–India Leaders' Meeting in Brussels on 16 December 2026. The signing followed the conclusion of negotiations on 27 January 2026 and marks an important step towards a new framework for goods, services, investment and wider economic cooperation. The European Commission and Government of India have published summaries of the negotiated outcome.",
+        "Signing does not mean that the agreement is already in force. The EU process requires European Parliament consent and completion of applicable Council procedures. India's domestic procedures and final commencement arrangements must also be completed. Until the agreement enters into force and relevant tariff schedules are implemented, importers must continue applying existing customs duties and rules."
+      ]
+    },
+    {
+      "id": "india-eu-sectors-market-access",
+      "heading": "Sectors and market-access areas to examine",
+      "paragraphs": [
+        "Official summaries identify sectors including textiles and apparel, leather and footwear, gems and jewellery, chemicals, pharmaceuticals, machinery, automotive products, medical devices, marine products and processed foods. The agreement also addresses services, intellectual property, digital trade and sustainability. Both sides have identified sensitive sectors and product-specific arrangements, so a broad sector reference is not a universal tariff exemption.",
+        "Commercial value depends on final tariff schedules, product-specific rules of origin, exclusions, tariff-rate quotas where applicable and implementation timing. Standards, sanitary and phytosanitary controls, labelling, technical regulations and buyer specifications continue to matter. A lower customs duty does not remove the need to comply with EU product and market-access rules."
+      ]
+    },
+    {
+      "id": "india-eu-exporter-importer-preparation",
+      "heading": "What Indian exporters and importers should prepare now",
+      "paragraphs": [
+        "Exporters should identify priority EU-bound products at the correct HS/CN level and record current import duties, competitor origins, product standards and trade-defence measures. Map material origins and manufacturing operations so the business can test the eventual product-specific rules of origin when the final text and implementation guidance are available. Keep supplier declarations, cost records and production evidence in an organised file.",
+        "Indian importers should identify EU-origin products that may be affected by India's future tariff commitments and prepare landed-cost comparisons using today's rates until commencement. Do not quote preferential duty, issue a certificate of origin or claim that a shipment qualifies before entry-into-force conditions and operational procedures are confirmed. GTI can help prepare product-wise tariff and origin-readiness assessments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Has the India–EU FTA entered into force?",
+      "answer": "No. It was signed on 16 December 2026, but the required EU and Indian procedures and commencement arrangements remain to be completed."
+    },
+    {
+      "question": "Can an Indian exporter claim FTA tariff benefits immediately?",
+      "answer": "No. Current customs duties continue until the agreement enters into force and the relevant tariff commitments and origin procedures become operational."
+    },
+    {
+      "question": "Which documents should exporters begin preparing?",
+      "answer": "Businesses can map HS/CN classifications, input origins, production steps, supplier declarations, product standards and current duty treatment. Final origin documents must follow the agreement's operative rules."
+    },
+    {
+      "question": "Will every product receive zero duty?",
+      "answer": "No. Tariff treatment depends on the final product schedule, exclusions, staging, origin rule and any quota or safeguard conditions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "European Commission — EU–India Agreements and signed FTA status",
+      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en"
+    },
+    {
+      "label": "European Commission — EU–India Leaders' Meeting joint press release, 16 December 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
+    },
+    {
+      "label": "Government of India, PIB — India–EU FTA: key facts and negotiated outcome",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161148&id=161148&lang=1&reg=13"
+    },
+    {
+      "label": "GTI Insights — EU CBAM and EUDR compliance update",
+      "url": "https://www.globaltradeintell.com/insights/understanding-new-eu-trade-regulations"
+    },
+    {
+      "label": "GTI Services — Market research and trade-compliance advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "eu-22nd-russia-sanctions-package-third-country-entities-2026",
+  "title": "EU 22nd Russia Sanctions Package: Screening Risks for Global Trade",
+  "excerpt": "The EU adopted its 22nd Russia sanctions package on 17 December 2026, adding measures affecting finance, energy and controlled goods. Businesses must check exact listed entities, goods and transaction rules rather than assume a blanket prohibition applies to every third-country transaction.",
+  "category": "Compliance",
+  "image": complianceChecklistImg,
+  "imageAvif": complianceChecklistAvif,
+  "imageWebp": complianceChecklistWebp,
+  "imageAlt": "Export compliance checklist and sanctions-screening documents",
+  "seoTitle": "EU 22nd Russia Sanctions Package: Trade Compliance",
+  "seoDescription": "Review the EU's 17 December 2026 Russia sanctions package, third-country entities, dual-use restrictions and practical screening steps for exporters and importers.",
+  "searchKeywords": [
+    "EU 22nd Russia sanctions package 2026",
+    "EU sanctions India UAE Thailand entities",
+    "Regulation EU 2026/2846 dual use exports",
+    "EU Russia sanctions third country screening",
+    "EU export control counterparty end user checks"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "eu-22nd-sanctions-package",
+      "heading": "What the EU adopted on 17 December",
+      "paragraphs": [
+        "On 17 December 2026, the Council of the European Union adopted its 22nd package of restrictive measures against Russia. The package extends the sanctions framework and introduces measures concerning financial networks, energy, shipping, trade and access to sensitive goods and technologies. The Council's announcement and individual legal acts must be read together because commencement dates and transaction rules can differ across measures.",
+        "The Council identifies 19 entities established in Russia, Türkiye, Thailand, the United Arab Emirates, India and Serbia that are subject to tighter export restrictions concerning dual-use goods and advanced technologies under Annex IV of Regulation (EU) No. 833/2014. The package also contains measures targeting financial and energy-related networks and shipping enablers."
+      ]
+    },
+    {
+      "id": "third-country-sanctions-scope",
+      "heading": "Why third-country businesses should review transactions",
+      "paragraphs": [
+        "The inclusion of an entity established in India or another third country does not mean every transaction with that country, every locally established company or every product is automatically prohibited. The precise listed legal entity, goods or technology, transaction, parties, jurisdictional connection and applicable authorisation rules must be checked against the amended regulation and annexes.",
+        "The issue is relevant to engineering, electronics, industrial machinery, chemicals, technology, logistics and trading businesses dealing with EU-origin goods, controlled technology or Russia-related supply chains. An Indian intermediary should not assume routing, invoicing or a change of consignee removes an EU export-control restriction. A general country reference is not a substitute for screening the exact counterparty and item."
+      ]
+    },
+    {
+      "id": "sanctions-screening-actions",
+      "heading": "Practical screening and documentation actions",
+      "paragraphs": [
+        "Re-screen customers, suppliers, banks, intermediaries, freight operators and end users against current EU consolidated and sectoral lists before accepting or fulfilling sensitive orders. Check whether goods fall within dual-use or other controlled classifications, whether an export authorisation is required and whether end use, final destination or onward transfer raises diversion concerns. Confirm the rules that apply to the exporter and transaction; EU measures do not automatically bind every non-EU transaction in the same way.",
+        "Review payment routes, trade-finance counterparties, shipping instructions and contractual end-use declarations. Retain dated screening results, classification decisions, licences, customer explanations and escalation records. Recheck relevant lists before shipment because sanctions can change quickly. Obtain specialist advice where ownership, control, indirect supply or jurisdictional nexus is unclear. GTI can support counterparty due diligence and trade-compliance risk reviews."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the EU's 22nd package ban all trade with Indian companies?",
+      "answer": "No. The legal effect depends on the specific listed entity, goods, transaction and applicable jurisdiction. A country-wide blanket ban should not be inferred."
+    },
+    {
+      "question": "Which businesses should pay particular attention?",
+      "answer": "Businesses dealing in dual-use goods, advanced technologies, industrial machinery, electronics, chemicals, finance, logistics or Russia-related supply chains should review counterparties and transactions."
+    },
+    {
+      "question": "Is a standard customer-name check sufficient?",
+      "answer": "Not necessarily. Screening may need to consider exact legal identity, ownership or control, goods classification, end user, end use, destination, banks and intermediaries."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Council of the European Union — 22nd package of sanctions against Russia, 17 December 2026",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+    },
+    {
+      "label": "Council Regulation (EU) 2026/2846 amending Regulation (EU) No. 833/2014",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj"
+    },
+    {
+      "label": "Council Decision (CFSP) 2026/2847",
+      "url": "https://eur-lex.europa.eu/eli/dec/2026/2847/oj"
+    },
+    {
+      "label": "GTI Insights — Before You Ship: 7 Checks to Verify an Overseas Buyer",
+      "url": "https://www.globaltradeintell.com/insights/verify-overseas-buyer-before-exporting"
+    },
+    {
+      "label": "GTI Services — Counterparty due diligence and trade-compliance advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "eu-recycled-pet-rpet-food-contact-declarations-2026",
+  "title": "EU rPET Rules: New Supply-Chain Declarations for Food-Contact Recycled Plastic",
+  "excerpt": "Commission Regulation (EU) 2026/2376 changes traceability and declaration requirements for specified recycled PET materials and food-contact products. Transitional arrangements run into February and May 2027, so suppliers should identify the correct declaration for their stage in the chain.",
+  "category": "Compliance",
+  "image": complianceChecklistImg,
+  "imageAvif": complianceChecklistAvif,
+  "imageWebp": complianceChecklistWebp,
+  "imageAlt": "Product compliance documentation and recycled plastic packaging specifications",
+  "seoTitle": "EU rPET Rules: Food-Contact Declarations and Deadlines",
+  "seoDescription": "Understand EU Regulation 2026/2376 for recycled PET food-contact materials, declarations P, A, B and C, product scope and 2027 transition deadlines.",
+  "searchKeywords": [
+    "EU rPET declaration requirements 2026",
+    "Regulation EU 2026/2376 recycled PET",
+    "recycled PET food contact declarations P A B C",
+    "EU recycled plastic traceability importers",
+    "rPET EU transition deadline February May 2027"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "rpet-regulation-change",
+      "heading": "What Regulation (EU) 2026/2376 changes",
+      "paragraphs": [
+        "Commission Regulation (EU) 2026/2376 amends the EU framework for recycled plastic materials and articles intended to come into contact with food. It strengthens information that must accompany specified recycled PET materials and products as they move through recycling, conversion and later manufacturing stages. The measure forms part of the EU's traceability and food-contact compliance framework, not a general declaration rule for every plastic product.",
+        "The measure applies from 18 November 2026. Transitional arrangements allow certain products complying with the earlier rules and requiring Declarations A or B to be placed on the market until 18 February 2027, and products requiring Declarations C or P until 18 May 2027, subject to the exact product and declaration conditions in the regulation. The transition is not a blanket exemption from food-contact requirements."
+      ]
+    },
+    {
+      "id": "rpet-scope-declarations",
+      "heading": "Which recycled PET products and declarations are relevant?",
+      "paragraphs": [
+        "The regulation covers specified recycled PET input materials and food-contact supply-chain products, including plastic input or partially pre-treated material intended for recycling, recycled plastic supplied by a recycler, material after converter post-processing and later manufacturing stages where composition no longer changes. The exact scope is determined by the regulation's product descriptions and annexes, not by the broad commercial label “rPET”.",
+        "The declarations identified in the amended framework include P, A, B and C for different stages of the supply chain. A supplier should establish which declaration applies to its actual role and material at dispatch, and ensure supporting information remains traceable to the previous operator. The declarations support compliance documentation; they do not replace food-contact safety requirements, authorisations or the need to verify that a recycling process is permitted."
+      ]
+    },
+    {
+      "id": "rpet-supplier-actions",
+      "heading": "What suppliers and EU importers should do before shipping",
+      "paragraphs": [
+        "Indian recyclers, resin manufacturers, converters, sheet and film producers and packaging suppliers should map the product form and transaction stage against Annex I and the relevant declaration. Obtain the required declaration and upstream records from the previous operator, reconcile batch identity and quantities, and ensure documents accompany applicable goods. Do not assume a certification scheme or customer audit automatically substitutes for the statutory declaration.",
+        "EU importers should confirm which supplier in the chain is responsible for issuing each declaration, how records will be retained and whether transitional relief applies to the specific material and stage. Build the February and May 2027 milestones into purchase specifications and supplier onboarding. If a product is not intended for food contact or does not fall within listed scope, do not extend the rule to it without checking the legal text. GTI can help review destination-market product documentation and supplier readiness."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Regulation 2026/2376 apply to every recycled plastic product?",
+      "answer": "No. It applies to specified recycled plastic materials and articles intended for food contact within the amended legal scope. Product descriptions and annexes must be checked."
+    },
+    {
+      "question": "What are the transition dates for the declarations?",
+      "answer": "The transition for specified A and B declaration products runs to 18 February 2027, and for specified C and P declaration products to 18 May 2027, subject to Article 2."
+    },
+    {
+      "question": "Does an rPET certificate replace the new declaration?",
+      "answer": "No. A certification scheme or audit document does not automatically replace a declaration required by the regulation or the wider food-contact safety framework."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Commission Regulation (EU) 2026/2376 amending Regulation (EU) 2022/1616",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2376/oj"
+    },
+    {
+      "label": "Regulation (EU) 2022/1616 on recycled plastic materials and articles intended to come into contact with food",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/1616/oj"
+    },
+    {
+      "label": "European Commission — Food Contact Materials",
+      "url": "https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials_en"
+    },
+    {
+      "label": "GTI Insights — EU CBAM and EUDR compliance update",
+      "url": "https://www.globaltradeintell.com/insights/understanding-new-eu-trade-regulations"
+    },
+    {
+      "label": "GTI Services — Product compliance and market-access advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "eu-provisional-safeguard-quotas-hybrid-passenger-vehicles-2026",
+  "title": "EU Introduces Provisional Import Quotas for Specified Hybrid Passenger Vehicles",
+  "excerpt": "The EU's provisional safeguard measure applies origin-specific quotas to specified new hybrid passenger vehicles from 1 December 2026. It is a quantitative restriction, not an additional tariff, and country exclusions and product scope must be checked before shipment.",
+  "category": "Trade Policy",
+  "image": euRegulationsImg,
+  "imageAvif": euRegulationsAvif,
+  "imageWebp": euRegulationsWebp,
+  "imageAlt": "EU regulation documents and a small EU flag on a warm-lit wooden table",
+  "seoTitle": "EU Hybrid Vehicle Import Quotas: Scope and Origin Rules",
+  "seoDescription": "Review EU Regulation 2026/2614 on provisional safeguard quotas for specified hybrid passenger vehicles, origin-based limits, exemptions and the 2027 end date.",
+  "searchKeywords": [
+    "EU hybrid vehicle import quotas 2026",
+    "Regulation EU 2026/2614 hybrid safeguard",
+    "EU provisional safeguard hybrid passenger cars",
+    "EU CN 8703 hybrid vehicle quotas",
+    "EU origin based vehicle import restrictions"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "hybrid-quota-safeguard",
+      "heading": "A quota-based safeguard, not an additional customs duty",
+      "paragraphs": [
+        "Commission Implementing Regulation (EU) 2026/2614 establishes provisional safeguard quotas for specified new hybrid passenger vehicles. The measure applies from 1 December 2026 and runs for 200 calendar days, ending on 18 June 2027. It uses quantitative limits by country of origin rather than imposing an additional tariff rate.",
+        "For an import within scope, the applicable country quota and remaining balance matter. Once the relevant quota is exhausted, further imports covered by the measure cannot be admitted under that quota arrangement. The regulation also specifies country and developing-country exclusions, so traders must not assume every origin is treated in the same way."
+      ]
+    },
+    {
+      "id": "hybrid-vehicle-scope",
+      "heading": "Which vehicles and tariff classifications are covered?",
+      "paragraphs": [
+        "The measure concerns certain new passenger hybrid vehicles designed for the transport of nine or fewer persons, including the driver, with an internal-combustion engine and one or more electric motors. It covers specified goods under CN codes ex 8703 40 10, ex 8703 50 00, ex 8703 60 10 and ex 8703 70 00 with named TARIC codes. “Ex” means the legal product description limits the tariff heading.",
+        "Origin is assessed under the EU's non-preferential origin rules. A vehicle's shipping country, seller address or route is not proof of origin. The regulation contains country and developing-country exclusions, with exceptions. Whether an Indian-origin vehicle is excluded must be checked against the operative annexes and origin rules, not inferred from a general description."
+      ]
+    },
+    {
+      "id": "hybrid-vehicle-actions",
+      "heading": "Practical checks before placing or clearing orders",
+      "paragraphs": [
+        "Manufacturers, exporters and EU importers should confirm whether the vehicle is new, its powertrain configuration, passenger capacity, CN/TARIC code and non-preferential origin. Ask the customs broker to verify the specific quota allocation and remaining balance applicable on the planned declaration date. Keep technical specifications, production records and origin evidence consistent with the customs entry.",
+        "Indian automotive businesses should distinguish complete vehicles from components: this measure does not automatically extend to every automotive part. Importers should monitor quota use and the measure's end date, and should not describe it as a new duty. Exporters should obtain transaction-specific customs advice where classification, origin or an exclusion is uncertain. GTI can support product-classification and destination-market compliance reviews."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the EU hybrid vehicle measure an additional tariff?",
+      "answer": "No. Regulation 2026/2614 establishes provisional quantitative import quotas by origin rather than an additional customs duty."
+    },
+    {
+      "question": "When does the provisional safeguard end?",
+      "answer": "The measure runs for 200 calendar days from 1 December 2026, ending on 18 June 2027."
+    },
+    {
+      "question": "Are all hybrid vehicles and automotive components covered?",
+      "answer": "No. The regulation covers specified new passenger vehicles meeting the legal product description and tariff subdivisions. Components are not automatically covered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Commission Implementing Regulation (EU) 2026/2614 on provisional safeguard quotas for hybrid passenger vehicles",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj"
+    },
+    {
+      "label": "European Commission Access2Markets — Provisional import quotas for hybrid passenger vehicles",
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eu-imposes-provisional-import-quotas-hybrid-passenger-vehicles"
+    },
+    {
+      "label": "Regulation (EU) 2015/478 on common rules for imports",
+      "url": "https://eur-lex.europa.eu/eli/reg/2015/478/oj"
+    },
+    {
+      "label": "GTI Insights — EU trade-defence measures affecting Indian steel and PVDF exporters",
+      "url": "https://www.globaltradeintell.com/insights/eu-trade-defence-indian-steel-pvdf-exports-2026"
+    },
+    {
+      "label": "GTI Services — Customs and market-access advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "eu-2027-combined-nomenclature-customs-classification-january-2027",
+  "title": "EU 2027 Combined Nomenclature Takes Effect on 1 January: Customs Checks for Traders",
+  "excerpt": "The EU's 2027 Combined Nomenclature applies from 1 January 2027. Exporters and importers should review affected product classifications, customs master data and declarations before shipments made under the new nomenclature.",
+  "category": "Compliance",
+  "image": complianceChecklistImg,
+  "imageAvif": complianceChecklistAvif,
+  "imageWebp": complianceChecklistWebp,
+  "imageAlt": "Customs tariff classification paperwork and product master data checklist",
+  "seoTitle": "EU 2027 Combined Nomenclature: Customs Code Changes",
+  "seoDescription": "Prepare for the EU 2027 Combined Nomenclature from 1 January. Review affected product groups, CN code changes and customs master-data checks.",
+  "searchKeywords": [
+    "EU 2027 Combined Nomenclature January 1",
+    "2027 CN codes EU customs tariff",
+    "EU Combined Nomenclature classification changes 2027",
+    "TARIC tariff code product master update",
+    "EU customs classification wind turbines batteries PET flakes"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "cn-start-date",
+      "heading": "When the 2027 Combined Nomenclature applies",
+      "paragraphs": [
+        "The European Commission published the 2027 version of the Combined Nomenclature (CN) in October 2026. The updated nomenclature applies from 1 January 2027 and forms the basis for the EU's goods classification and Common Customs Tariff. This annual classification update is a practical priority for businesses preparing January shipments.",
+        "The CN is used to classify goods for customs declarations, tariff measures and trade statistics. It is based on the Harmonized System but adds EU-specific subdivisions. A code used in 2026 should not automatically be copied into a declaration made under the 2027 nomenclature; product descriptions, legal notes and new or deleted subdivisions must be checked."
+      ]
+    },
+    {
+      "id": "cn-product-groups",
+      "heading": "Product areas identified for classification review",
+      "paragraphs": [
+        "The 2027 update includes changes relevant to sustainability, renewable energy, recycling and other goods. Areas highlighted by the Commission include wind-turbine components, permanent magnets, rare-earth-containing waste, lithium-ion accumulators, aluminium waste and scrap, PET flakes, and selected beef and wood products. These descriptions are prompts for a review, not a statement that every broad commercial category receives a new code.",
+        "The correct classification depends on objective characteristics, composition, function, condition and wording of the CN. A product name or supplier's legacy code is not enough. Where a code changes, the tariff rate, licence requirement, trade-defence measure, statistical reporting or other control may also need to be rechecked in TARIC."
+      ]
+    },
+    {
+      "id": "cn-customs-actions",
+      "heading": "What exporters, importers and customs teams should do",
+      "paragraphs": [
+        "Review product masters for EU-bound goods and identify SKUs that may be affected by new or revised CN subdivisions. Ask the EU importer or customs broker to confirm the 2027 code and TARIC measures before the first relevant declaration. Update invoices, product specifications, customs instructions, ERP mappings and internal classification notes where required.",
+        "Do not apply a new code merely because an item is associated with a named sector. Compare precise legal wording and explanatory notes, and seek Binding Tariff Information where appropriate and commercially justified. Retain the rationale and supporting product information used for classification. GTI can assist with HS/CN classification reviews; final EU declarations should be confirmed with the responsible importer or customs representative."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "When does the EU 2027 Combined Nomenclature apply?",
+      "answer": "The 2027 CN applies from 1 January 2027."
+    },
+    {
+      "question": "Does every product keep the same CN code as in 2026?",
+      "answer": "Not necessarily. Traders should check the 2027 nomenclature for new, revised or deleted subdivisions and compare legal product descriptions."
+    },
+    {
+      "question": "Does a CN code alone determine all import requirements?",
+      "answer": "No. The code helps identify tariff and control measures, but product characteristics, origin, intended use and applicable legal text also matter."
+    }
+  ],
+  "sources": [
+    {
+      "label": "European Commission — 2027 version of the Combined Nomenclature, published 30 October 2026",
+      "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en"
+    },
+    {
+      "label": "Commission Implementing Regulation (EU) 2026/2163 amending the Combined Nomenclature",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2163/oj"
+    },
+    {
+      "label": "European Commission — EU Customs Tariff and TARIC",
+      "url": "https://taxation-customs.ec.europa.eu/customs-4/calculation-customs-duties/customs-tariff/eu-customs-tariff-taric_en"
+    },
+    {
+      "label": "GTI Insights — EU CBAM and EUDR compliance update",
+      "url": "https://www.globaltradeintell.com/insights/understanding-new-eu-trade-regulations"
+    },
+    {
+      "label": "GTI Services — Customs classification and trade-compliance advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "india-raw-sugar-dgft-registration-certificate-duty-free-import-mechanism-2026",
+  "title": "India Opens Separate DGFT Registration Certificate Route for Duty-Free Raw Sugar Imports",
+  "excerpt": "DGFT's December 2026 changes create a separate Registration Certificate route for eligible raw-sugar processors and qualifying bulk consumers through July 2027. This route is distinct from the existing 10-lakh-MT TRQ and carries processing, sale and reporting conditions.",
+  "category": "Trade Policy",
+  "image": euRegulationsImg,
+  "imageAvif": euRegulationsAvif,
+  "imageWebp": euRegulationsWebp,
+  "imageAlt": "Indian commodity import paperwork and sugar trade documentation",
+  "seoTitle": "India Raw Sugar Duty-Free Imports: DGFT RC Route 2026",
+  "seoDescription": "Understand DGFT Notification 54/2026-27 and Public Notice 44/2026-27 for the separate raw-sugar Registration Certificate route, eligibility and deadlines.",
+  "searchKeywords": [
+    "India raw sugar duty free import Registration Certificate 2026",
+    "DGFT Notification 54/2026-27 raw sugar",
+    "DGFT Public Notice 44/2026-27 sugar",
+    "ITC HS 170114 raw sugar import",
+    "India raw sugar RC processing deadline October 2027"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "sugar-rc-route",
+      "heading": "A separate Registration Certificate route—not an extension of the existing TRQ",
+      "paragraphs": [
+        "DGFT Notification No. 54/2026-27 and Public Notice No. 44/2026-27 introduce a separate Registration Certificate (RC) mechanism for specified raw sugar under ITC(HS) 170114. The mechanism provides an additional route for eligible applicants to import raw sugar subject to prescribed conditions and a Bill of Entry deadline of 31 July 2027.",
+        "This route is distinct from the existing duty-free 10-lakh-metric-tonne tariff-rate quota, whose import period runs to 31 March 2027 under its own conditions. The RC process is not a general permission for any trader to import unlimited raw sugar duty-free. Applicants must qualify, obtain a registration and comply with linked processing, domestic-sale and reporting requirements."
+      ]
+    },
+    {
+      "id": "sugar-rc-eligibility",
+      "heading": "Who may apply and what the application requires",
+      "paragraphs": [
+        "The DGFT procedure identifies sugar mills and refineries with their own functional capacity to convert raw sugar into white or refined sugar, Indian Sugar Exim Corporation Ltd., and qualifying bulk consumers with an agreement with a sugar mill or refinery for processing. Applicants must provide a valid import purchase contract, contracted quantity, supplier and origin details, expected shipment and delivery schedule and evidence supporting eligibility. A processing agreement is required where the applicant relies on another mill or refinery.",
+        "Applications are made through DGFT's Import Management System. The RC is valid for two months from issue or until 31 July 2027, whichever is earlier. The procedure provides for online issuance on a first-come, first-served basis subject to eligibility and completeness. Businesses should not commit to shipment until they understand the RC conditions, processing arrangements and customs treatment applicable to the consignment."
+      ]
+    },
+    {
+      "id": "sugar-processing-sale",
+      "heading": "Processing, domestic sale and reporting conditions",
+      "paragraphs": [
+        "Raw sugar imported under the RC must be processed at the mill or refinery declared in the certificate. It cannot be sold as raw sugar in the domestic market. The resulting white or refined sugar must be sold domestically by 31 October 2027. The procedure also requires periodic reporting covering contract, shipment, arrival and clearance quantities. Applicants need a quantity-wise control trail from import through processing and final domestic sale.",
+        "The DGFT registration is only one part of import compliance. Notification 54/2026-27 refers to a relevant Department of Revenue customs exemption instrument; importers must verify that operative notification, classification, eligibility and documentary conditions before assuming the concession applies to a Bill of Entry. Do not confuse the new RC route with the previously published amendment to the existing TRQ. GTI can assist with import-process mapping and documentation review."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the new raw-sugar RC route the same as the existing 10-lakh-MT TRQ?",
+      "answer": "No. The DGFT RC route is a separate mechanism with its own eligible applicants, registration validity, processing and domestic-sale conditions. The existing TRQ remains governed by its own terms."
+    },
+    {
+      "question": "Who can apply for the raw-sugar Registration Certificate?",
+      "answer": "Eligible sugar mills or refineries with functional processing capacity, Indian Sugar Exim Corporation Ltd. and qualifying bulk consumers with a processing agreement are identified in the DGFT procedure."
+    },
+    {
+      "question": "What is the deadline for domestic sale of refined sugar?",
+      "answer": "The DGFT procedure specifies that white or refined sugar produced from the RC imports must be sold domestically by 31 October 2027."
+    },
+    {
+      "question": "Does DGFT registration alone prove customs duty-free treatment?",
+      "answer": "No. Importers must also verify the applicable Department of Revenue Customs exemption instrument and the conditions applying to the specific import."
+    }
+  ],
+  "sources": [
+    {
+      "label": "DGFT Notification No. 54/2026-27 — raw sugar import policy conditions, Gazette of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278743.pdf"
+    },
+    {
+      "label": "DGFT Public Notice No. 44/2026-27 — Registration Certificate procedure, Gazette of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278744.pdf"
+    },
+    {
+      "label": "Directorate General of Foreign Trade — Import Management System",
+      "url": "https://www.dgft.gov.in/CP/"
+    },
+    {
+      "label": "GTI Insights — Existing raw sugar TRQ extension and domestic-sale condition",
+      "url": "https://www.globaltradeintell.com/insights/india-raw-sugar-trq-import-deadline-extended-march-2027"
+    },
+    {
+      "label": "GTI Services — Import compliance and customs advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "india-cbic-notification-107-2026-customs-tariff-values-december",
+  "title": "India Revises Customs Tariff Values for Edible Oils, Gold, Silver and Other Imports",
+  "excerpt": "CBIC Notification 107/2026-Customs (N.T.), effective 16 December 2026, revises notified tariff values for specified edible oils, brass scrap, gold, silver and areca nuts. Importers should match the precise description and tariff entry before filing.",
+  "category": "Compliance",
+  "image": complianceChecklistImg,
+  "imageAvif": complianceChecklistAvif,
+  "imageWebp": complianceChecklistWebp,
+  "imageAlt": "Customs valuation documents and import commodity records",
+  "seoTitle": "India Customs Tariff Values: CBIC Notification 107/2026",
+  "seoDescription": "Check revised Indian customs tariff values effective 16 December 2026 for specified edible oils, brass scrap, gold, silver and areca nuts.",
+  "searchKeywords": [
+    "CBIC Notification 107/2026 Customs NT tariff values",
+    "India customs tariff value edible oil December 2026",
+    "gold silver tariff value India 16 December 2026",
+    "brass scrap notified tariff value India",
+    "areca nut customs tariff value December 2026"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "cbic-tariff-value-notification",
+      "heading": "Revised notified values effective 16 December 2026",
+      "paragraphs": [
+        "The Central Board of Indirect Taxes and Customs issued Notification No. 107/2026-Customs (N.T.) dated 15 December 2026, revising notified tariff values under section 14(2) of the Customs Act, 1962. The new values apply from 16 December 2026 to specified goods and tariff descriptions in the notification.",
+        "The revised entries include crude and refined palm oil and palmolein, crude soybean oil, brass scrap, specified gold and silver categories and areca nuts. A notified tariff value is a statutory customs-valuation reference for covered goods; it is not necessarily the commercial invoice price or prevailing market value."
+      ]
+    },
+    {
+      "id": "cbic-tariff-values",
+      "heading": "Key revised values and product distinctions",
+      "paragraphs": [
+        "The notification lists crude palm oil at USD 1,109 per metric tonne; RBD palm oil at USD 1,155 per tonne; other palm oil at USD 1,132 per tonne; crude palmolein at USD 1,163 per tonne; RBD palmolein at USD 1,166 per tonne; other palmolein at USD 1,165 per tonne; and crude soybean oil at USD 1,248 per tonne. Brass scrap is listed at USD 7,213 per tonne; specified gold at USD 1,185 per 10 grams; specified silver at USD 1,398 per kilogram; and areca nuts at USD 11,015 per tonne.",
+        "The tariff descriptions and exclusions are essential. The silver entry excludes foreign-currency coins, jewellery made of silver and articles made of silver. The gold and silver entries also refer to specified categories and customs-benefit conditions. Importers should not apply a bullion-related value to a finished article merely because it contains the metal."
+      ]
+    },
+    {
+      "id": "cbic-tariff-value-actions",
+      "heading": "What importers should update before the next Bill of Entry",
+      "paragraphs": [
+        "Importers of edible oils, bullion, brass scrap and areca nuts should update customs valuation references and product masters for the effective date. Check the exact goods description, classification, unit of measure and category against the amending notification. Review pending and planned Bills of Entry with the customs broker, taking account of the legally relevant date and applicable notification.",
+        "Where goods do not match the listed description or fall within an exclusion, do not apply the tariff value by analogy. Retain the invoice, product specification, weight and quality records and a record of the tariff-value entry considered. For a complex product or unclear classification, obtain a documented review before filing. GTI can assist with import documentation and customs valuation-process checks; final assessment remains with Customs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "When do the revised tariff values apply?",
+      "answer": "Notification 107/2026-Customs (N.T.) is effective from 16 December 2026."
+    },
+    {
+      "question": "Does the notified tariff value replace the supplier's commercial invoice value?",
+      "answer": "It is a statutory customs-valuation reference for the specified goods and does not simply replace the commercial transaction price for all purposes."
+    },
+    {
+      "question": "Does the notified silver value cover silver jewellery?",
+      "answer": "No. The notification's explanation excludes foreign-currency coins, jewellery made of silver and articles made of silver. Check the exact description and category."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CBIC Notification No. 107/2026-Customs (N.T.), 15 December 2026, Gazette of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278810.pdf"
+    },
+    {
+      "label": "Customs Act, 1962 — section 14, India Code",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    {
+      "label": "CBIC — Customs notifications and tariff-value updates",
+      "url": "https://taxinformation.cbic.gov.in/content-page/explore-notification"
+    },
+    {
+      "label": "GTI Insights — Previous notified silver customs tariff-value update",
+      "url": "https://www.globaltradeintell.com/insights/india-silver-customs-tariff-value-revised-november-2026"
+    },
+    {
+      "label": "GTI Services — Import compliance and customs advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "india-draft-non-basmati-rice-export-quality-inspection-rules-2026",
+  "title": "India Proposes Quality-Control and Inspection Rules for Non-Basmati Rice Exports",
+  "excerpt": "The draft Export of Non-Basmati Rice (Quality Control and Inspection) Rules, 2026 proposes consignment inspection and quality standards, but APEDA has confirmed that the provisions remain unimplemented. Exporters should review the proposal without treating it as current law.",
+  "category": "Compliance",
+  "image": complianceChecklistImg,
+  "imageAvif": complianceChecklistAvif,
+  "imageWebp": complianceChecklistWebp,
+  "imageAlt": "Rice export quality inspection documents and shipment records",
+  "seoTitle": "India Non-Basmati Rice Export Inspection Rules: Draft 2026",
+  "seoDescription": "Review India's draft non-Basmati rice export inspection order, proposed testing and certification requirements and the current consultation status.",
+  "searchKeywords": [
+    "India draft non Basmati rice export inspection rules 2026",
+    "S.O. 6685(E) rice quality control inspection",
+    "APEDA non Basmati rice draft order",
+    "rice export pesticide residue mycotoxin limits India",
+    "non basmati rice export certification proposal"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "rice-inspection-draft-status",
+      "heading": "A draft proposal—not an implemented export requirement",
+      "paragraphs": [
+        "The Ministry of Commerce and Industry published draft Export of Non-Basmati Rice (Quality Control and Inspection) Rules, 2026 through Gazette notification S.O. 6685(E) dated 7 December 2026. APEDA issued an advisory on 14 December explaining that the proposed order remains at the draft stage and none of its provisions has been implemented. Existing export procedures therefore continue to apply unless and until a final order is notified.",
+        "The draft invites objections and suggestions within the specified 30-day period from Gazette publication. Exporters, millers, processors, merchant exporters and inspection bodies should distinguish consultation language from an enforceable requirement. A proposed standard, inspection step or certificate should not be represented as mandatory for shipments under the current rules."
+      ]
+    },
+    {
+      "id": "rice-draft-content",
+      "heading": "What the draft inspection framework proposes",
+      "paragraphs": [
+        "The draft contemplates a formal quality-control and inspection framework for non-Basmati rice exports, including consignment-wise inspection, approval and monitoring of establishments, inspection certification by designated agencies and risk-based monitoring. It also refers to food-safety and product-quality requirements and alignment with importing-country and international standards.",
+        "The proposal includes pesticide-residue and mycotoxin specifications for substances relevant to some destination markets, including examples such as acephate, carbendazim, chlorpyrifos, tricyclazole, thiamethoxam, aflatoxins and ochratoxin A. Exact limits and product scope must be read from the draft annexures; examples are not a substitute for the actual prescribed values."
+      ]
+    },
+    {
+      "id": "rice-exporter-readiness",
+      "heading": "How rice exporters should prepare during consultation",
+      "paragraphs": [
+        "Exporters can compare current laboratory testing, batch identification, pesticide-use controls, storage practices, traceability and supplier declarations with the draft's proposed requirements. They should examine whether laboratories can test the specified analytes at proposed limits and whether mill-level records can link a tested sample to the exported consignment.",
+        "Do not stop shipments or issue new mandatory declarations solely on the basis of the draft. Continue to meet current Indian export policy and destination-market food-safety requirements. Interested stakeholders may submit evidence-based representations within the consultation period, identifying technical feasibility, sampling, testing capacity and cost implications. Monitor APEDA and the Ministry for any final notification and effective date. GTI can help review destination-market food-compliance requirements and export documentation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are the proposed non-Basmati rice inspection rules already mandatory?",
+      "answer": "No. APEDA's 14 December 2026 advisory states that the order remains a draft and its proposed provisions have not been implemented."
+    },
+    {
+      "question": "Which products are covered by the draft?",
+      "answer": "The draft concerns non-Basmati rice exports, with detailed scope and technical requirements set out in the Gazette draft and its annexures."
+    },
+    {
+      "question": "What should exporters do now?",
+      "answer": "Review the draft, assess laboratory and traceability readiness, continue complying with existing requirements and consider submitting comments within the consultation period."
+    }
+  ],
+  "sources": [
+    {
+      "label": "APEDA — Advisory on Draft Export of Non-Basmati Rice Quality Control and Inspection Order, 14 December 2026",
+      "url": "https://apeda.gov.in/sites/default/files/announcements/Advisory_Draft_Order_on_Quality_Control_and_Inspection.pdf"
+    },
+    {
+      "label": "Gazette of India — Draft Order S.O. 6685(E), 7 December 2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278622.pdf"
+    },
+    {
+      "label": "Export Inspection Council of India — Export inspection and certification",
+      "url": "https://eicindia.gov.in/"
+    },
+    {
+      "label": "GTI Insights — India Export Compliance Checklist",
+      "url": "https://www.globaltradeintell.com/insights/export-compliance-checklist"
+    },
+    {
+      "label": "GTI Services — Export compliance and documentation advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "us-vietnam-reciprocal-fair-balanced-trade-agreement-negotiations-2026",
+  "title": "U.S.–Vietnam Trade Agreement Negotiations Substantially Concluded: What Suppliers Should Watch",
+  "excerpt": "The United States and Vietnam announced substantial conclusion of negotiations for a reciprocal trade agreement on 14 December 2026. Signature and entry into force remain pending, so current tariff treatment continues.",
+  "category": "Market Trends",
+  "image": emergingMarketsImg,
+  "imageAvif": emergingMarketsAvif,
+  "imageWebp": emergingMarketsWebp,
+  "imageAlt": "Southeast Asian port and international trade planning map",
+  "seoTitle": "U.S.–Vietnam Trade Agreement: Negotiations Concluded",
+  "seoDescription": "Understand the U.S.–Vietnam reciprocal trade agreement announcement, its pending legal status and potential implications for ASEAN sourcing and competing exporters.",
+  "searchKeywords": [
+    "US Vietnam reciprocal trade agreement 2026",
+    "US Vietnam trade negotiations concluded December 2026",
+    "Vietnam US tariff commitments agreement",
+    "ASEAN sourcing US market access",
+    "Indian exporters compete Vietnam US suppliers"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "us-vietnam-agreement-status",
+      "heading": "What the two governments announced",
+      "paragraphs": [
+        "The United States and Vietnam announced on 14 December 2026 that negotiations for an Agreement on Reciprocal, Fair and Balanced Trade had reached substantial conclusion. The joint statement describes a negotiating outcome intended to support reciprocal market access and strengthen the trade relationship between the two countries. The parties must still undertake internal processes to prepare the agreement for signature and entry into force.",
+        "The announcement should not be treated as an operational free trade agreement or an immediate change in U.S. or Vietnamese import duties. Businesses should continue to apply current tariff schedules, origin rules and customs procedures until the final legal text and implementation notices are published."
+      ]
+    },
+    {
+      "id": "us-vietnam-supply-chain",
+      "heading": "Why the development matters to ASEAN supply chains",
+      "paragraphs": [
+        "Vietnam is a significant manufacturing and export base for goods supplied to the United States. The announced framework covers reciprocal market access and industrial and agricultural trade, with the U.S. and Vietnamese statements identifying intended tariff and non-tariff commitments. The actual product effect will depend on final schedules, rules of origin, exclusions and implementation timing.",
+        "For buyers, changes in relative treatment of Vietnamese-origin goods could affect sourcing comparisons in textiles and apparel, footwear, electronics, furniture, machinery and agricultural products. For Indian exporters, this is a competitive-monitoring issue, not proof that Vietnamese products already receive new preferences. Transshipment or relabelling should never be used to misstate country of origin."
+      ]
+    },
+    {
+      "id": "us-vietnam-business-actions",
+      "heading": "Practical actions for exporters and importers",
+      "paragraphs": [
+        "Indian suppliers competing in the U.S. market should identify product lines where Vietnamese manufacturers are direct competitors and establish current tariff, origin, quality, logistics and price benchmarks. Importers should monitor whether the final agreement changes buyer sourcing decisions and whether new origin documentation or customs procedures will be required after implementation.",
+        "Vietnam-based manufacturers and U.S. buyers should wait for the final legal instrument and confirm product-level provisions before recalculating duties. Review origin evidence, production operations and input sourcing so any future preference can be supported. Businesses trading through ASEAN should keep each country's origin and customs requirements distinct; goods do not acquire Vietnamese origin merely by passing through Vietnam. GTI can assist with competitor and market-access assessments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Has the U.S.–Vietnam reciprocal trade agreement entered into force?",
+      "answer": "No. The governments announced substantial conclusion of negotiations on 14 December 2026; signature and entry into force procedures remain pending."
+    },
+    {
+      "question": "Can importers claim the announced tariff concessions now?",
+      "answer": "No. Continue to use current tariff treatment until the final agreement is signed, in force and implemented for the relevant product."
+    },
+    {
+      "question": "Why should Indian exporters monitor this agreement?",
+      "answer": "It may change the competitive position of Vietnamese-origin goods in the U.S. market, depending on final product commitments and rules of origin."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The White House — U.S.–Vietnam Joint Statement on Reciprocal, Fair and Balanced Trade, 14 December 2026",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+    },
+    {
+      "label": "The White House — Fact sheet on the U.S.–Vietnam trade agreement announcement",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+    },
+    {
+      "label": "Vietnam Ministry of Industry and Trade — Joint statement concluding negotiations",
+      "url": "https://moit.gov.vn/en/news/viet-nam-and-us-sign-joint-statement-concluding-negotiations-on-the-viet-nam-us-agreement-on-reciprocal-fair-and-balance.html"
+    },
+    {
+      "label": "GTI Insights — India–U.S. Interim Bilateral Trade Agreement",
+      "url": "https://www.globaltradeintell.com/insights/india-us-interim-bilateral-trade-agreement-substantial-conclusion-2026"
+    },
+    {
+      "label": "GTI Services — International market research and trade advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "eu-definitive-antidumping-duty-chinese-silico-manganese-welding-wire-2026",
+  "title": "EU Imposes Definitive Anti-Dumping Duties on Chinese Silico-Manganese Welding Wire",
+  "excerpt": "The EU imposed definitive anti-dumping duties on specified silico-manganese steel welding wire originating in China, with rates from 75.2% to 102.4%. Importers must verify the precise product description, origin and producer category.",
+  "category": "Trade Policy",
+  "image": euRegulationsImg,
+  "imageAvif": euRegulationsAvif,
+  "imageWebp": euRegulationsWebp,
+  "imageAlt": "Industrial welding wire and European trade compliance documentation",
+  "seoTitle": "EU Anti-Dumping Duty on Chinese Silico-Manganese Welding Wire",
+  "seoDescription": "Check the EU's definitive 2026 anti-dumping measure on Chinese silico-manganese welding wire, product scope, duty rates and importer actions.",
+  "searchKeywords": [
+    "EU anti dumping Chinese silico manganese welding wire",
+    "EU Regulation 2026/2750 welding wire duty",
+    "CN 7229 20 00 silico manganese welding wire",
+    "EU welding wire anti dumping duty 102.4 percent",
+    "Chinese welding consumables EU import duty"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "welding-wire-definitive-measure",
+      "heading": "Definitive anti-dumping duties adopted in December",
+      "paragraphs": [
+        "The European Commission announced on 17 December 2026 that the EU had imposed definitive anti-dumping duties on specified silico-manganese steel welding wire originating in China. The definitive measure follows an investigation and replaces the earlier provisional stage in accordance with the operative regulation. The duties apply for an initial period of five years, subject to the regulation and any later review.",
+        "The rates range from 75.2% for the named producer Changzhou City Yunhe Welding Material Co. Ltd. to 102.4% for the Juli group and all other imports, with 93.1% applying to other cooperating producers listed in the regulation. Importers must use the correct producer category and TARIC additional code rather than apply a single assumed rate to every shipment."
+      ]
+    },
+    {
+      "id": "welding-wire-legal-scope",
+      "heading": "Product scope: the legal description matters as much as the code",
+      "paragraphs": [
+        "The measure concerns specified silico-manganese steel welding wire classified under CN code ex 7229 20 00, with TARIC subdivision 7229 20 00 10. The described product has a wire cross-section diameter of 0.6–4 mm, carbon not exceeding 0.2%, silicon from 0.6% to 1.4%, and manganese from 0.9% to 1.9%, subject to the regulation's full product definition.",
+        "The “ex” prefix means not every product under the broader tariff heading is covered. Importers should compare diameter, carbon, silicon and manganese composition, product form and origin with the legal text and technical data. A commercial description such as “welding wire” is not enough to decide scope. The goods are used in automotive, construction, aviation, shipbuilding, defence and power-generation applications."
+      ]
+    },
+    {
+      "id": "welding-wire-importer-actions",
+      "heading": "Practical checks for EU importers and alternative suppliers",
+      "paragraphs": [
+        "EU importers should review open purchase orders, goods in transit and future contracts for the covered product. Confirm Chinese origin, producer identity, exact CN/TARIC code, applicable rate and any invoice or additional-code requirements. Recalculate landed cost and discuss contractual allocation of trade-remedy duties with the supplier. Do not assume a trader or shipping country changes product origin.",
+        "Manufacturers in other countries, including India, may be asked by EU buyers to quote alternative supply. Any opportunity depends on the product meeting the same technical specifications, quality approvals, delivery capability and commercial terms. Suppliers should not claim the EU measure guarantees a market opportunity. GTI can assist with product-scope screening, buyer research and market-entry assessments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the duty range in the EU measure?",
+      "answer": "The definitive rates range from 75.2% to 102.4%, with a separate 93.1% rate for other cooperating producers listed in the regulation."
+    },
+    {
+      "question": "Which product is covered?",
+      "answer": "Specified silico-manganese steel welding wire under ex CN 7229 20 00 / TARIC 7229 20 00 10, subject to the regulation's precise technical description."
+    },
+    {
+      "question": "Does the measure apply to every welding wire from China?",
+      "answer": "No. Product composition, diameter, form and exact legal product description determine scope; the tariff code alone is not enough."
+    }
+  ],
+  "sources": [
+    {
+      "label": "European Commission — Definitive anti-dumping duties on silico-manganese welding wire from China, 17 December 2026",
+      "url": "https://policy.trade.ec.europa.eu/news/commission-acts-against-imports-silico-manganese-welding-wire-china-2026-12-17_en"
+    },
+    {
+      "label": "Commission Implementing Regulation (EU) 2026/2750 — definitive duties",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2750/oj"
+    },
+    {
+      "label": "Commission Implementing Regulation (EU) 2026/297 — product-scope and provisional investigation background",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/297/oj"
+    },
+    {
+      "label": "GTI Insights — UK coated-steel anti-dumping investigation",
+      "url": "https://www.globaltradeintell.com/insights/uk-coated-steel-anti-dumping-investigation-indian-exporters"
+    },
+    {
+      "label": "GTI Services — Trade-remedy and market-access advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+},
+{
+  "date": "Dec 21, 2026",
+  "dateISO": "2026-12-21",
+  "dateModifiedISO": "2026-12-21",
+  "autoPublished": true,
+  "byline": "Global Trade Intell Research Desk",
+  "content": [],
+  "slug": "eu-australia-fta-council-signature-approval-process-december-2026",
+  "title": "EU–Australia Free Trade Agreement Moves to Council Approval: What Businesses Should Watch",
+  "excerpt": "On 17 December 2026 the European Commission submitted proposals to the Council for signature and conclusion of the EU–Australia Free Trade Agreement and a separate Wine Agreement. The agreements are not yet signed or in force.",
+  "category": "Market Trends",
+  "image": emergingMarketsImg,
+  "imageAvif": emergingMarketsAvif,
+  "imageWebp": emergingMarketsWebp,
+  "imageAlt": "Trade route map and international shipping documents for EU–Australia commerce",
+  "seoTitle": "EU–Australia FTA: Council Approval and Business Preparation",
+  "seoDescription": "Understand the EU–Australia FTA's December 2026 Council approval step, expected market-access changes and why current tariffs remain in place until implementation.",
+  "searchKeywords": [
+    "EU Australia free trade agreement December 2026",
+    "EU Australia FTA Council approval signature",
+    "Australia EU trade agreement not yet in force",
+    "EU Australia tariff elimination 99 percent",
+    "Indian exporters competition Australia EU FTA"
+  ],
+  "readTime": "6 min",
+  "sections": [
+    {
+      "id": "eu-australia-proposal-stage",
+      "heading": "A procedural step towards signature—not entry into force",
+      "paragraphs": [
+        "On 17 December 2026, the European Commission submitted proposals to the Council for the signature and conclusion of the EU–Australia Free Trade Agreement and a separate EU–Australia Wine Agreement. The negotiations had been concluded earlier in March 2026. The December move begins an important institutional approval stage; it does not mean the agreements have already been signed or entered into force.",
+        "The FTA requires Council approval for signature, European Parliament consent and the relevant EU conclusion procedures, together with Australia's domestic processes. Businesses should continue to apply current customs duties and regulatory requirements until the final legal instruments are concluded and the agreements' commencement provisions take effect."
+      ]
+    },
+    {
+      "id": "eu-australia-market-access",
+      "heading": "What the proposed agreement is expected to cover",
+      "paragraphs": [
+        "The Commission says the agreement would remove tariffs on well over 99% of EU exports to Australia, improve access to Australia's services market, facilitate EU participation in public procurement and protect specified EU geographical indications. It also describes provisions on sustainability, labour and safeguards for sensitive agricultural sectors. These are government projections and negotiated expectations, not tariff changes that importers can claim today.",
+        "The Commission has estimated that EU exports to Australia could increase by approximately 15% over the next decade if the agreement enters into force. That is an estimate, not a guaranteed outcome or a forecast for any individual exporter. Product-level tariff schedules, exclusions, rules of origin and relevant standards will determine how a particular business may benefit."
+      ]
+    },
+    {
+      "id": "eu-australia-indian-traders",
+      "heading": "Why Indian exporters and importers should monitor the process",
+      "paragraphs": [
+        "The agreement may influence competitive conditions in Australia and the EU for chemicals, automotive products, dairy and food products, industrial goods, critical raw materials and services. If EU-origin goods obtain preferential access to Australia, Indian suppliers competing in the same product segments may face different landed-cost comparisons. Improved Australian access to the EU may also affect sourcing and competition in Europe.",
+        "Indian businesses should identify product lines sold into Australia or the EU, record current tariff and origin treatment and monitor final schedules. Do not assume a product receives headline market-access treatment simply because its sector is mentioned. Verify origin, standards, certifications, procurement rules and commencement dates before revising quotations. GTI can assist with destination-market screening and competitor analysis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Has the EU–Australia FTA been signed?",
+      "answer": "The Commission submitted proposals to the Council on 17 December 2026 for signature and conclusion. The agreements are not yet signed or in force."
+    },
+    {
+      "question": "Can importers use the proposed tariff reductions now?",
+      "answer": "No. Current customs duties continue until the required approval, signature, conclusion and entry-into-force steps are completed."
+    },
+    {
+      "question": "Does the Commission's 15% export estimate guarantee growth?",
+      "answer": "No. It is an estimate of potential EU export growth over a decade if the agreement enters into force, not a guaranteed result for any company or product."
+    }
+  ],
+  "sources": [
+    {
+      "label": "European Commission — Proposals for signature and conclusion of the EU–Australia FTA, 17 December 2026",
+      "url": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en"
+    },
+    {
+      "label": "Council of the European Union — Proposal for a Council decision on signature of the EU–Australia FTA",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17424-2026-INIT/en/pdf"
+    },
+    {
+      "label": "European Commission — EU trade relations with Australia",
+      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/australia_en"
+    },
+    {
+      "label": "GTI Insights — Canada–India CEPA business preparation",
+      "url": "https://www.globaltradeintell.com/insights/canada-india-cepa-negotiations-concluded-business-preparation-2026"
+    },
+    {
+      "label": "GTI Services — International market research and trade advisory",
+      "url": "https://www.globaltradeintell.com/services"
+    }
+  ]
+}
+
 ];
