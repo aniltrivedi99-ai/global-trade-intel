@@ -664,7 +664,7 @@ export const articles: Article[] = [
     imageAlt: "Southeast Asian trade port town at golden hour with crates of goods",
     title: "ASEAN Trade Agreements: Tariffs, Rules of Origin and Form D",
     excerpt: "A practical guide to comparing ATIGA, ASEAN’s external trade agreements and RCEP, checking product-specific origin rules, and preparing the correct proof of origin before claiming a tariff preference.",
-    category: "Trade Policy",
+    category: "Market Trends",
     date: "Mar 12, 2026",
     dateISO: "2026-03-12",
     dateModifiedISO: "2026-12-21",
