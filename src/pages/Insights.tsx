@@ -45,7 +45,7 @@ const indiaToday =
   `${indiaDatePart("year")}-${indiaDatePart("month")}-${indiaDatePart("day")}`;
 
 const shiftIsoDate = (value: string, days: number) => {
-  const match = /^(\\d{4})-(\\d{2})-(\\d{2})$/.exec(value);
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
   if (!match) return "";
   const [, year, month, day] = match;
   return new Date(Date.UTC(Number(year), Number(month) - 1, Number(day) + days))
