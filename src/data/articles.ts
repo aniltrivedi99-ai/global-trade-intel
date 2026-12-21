@@ -2919,5 +2919,198 @@ export const articles: Article[] = [
       }
     ],
     "readTime": "5 min"
-  }
+  },
+
+  {
+    date: "Dec 21, 2026",
+    dateISO: "2026-12-21",
+    dateModifiedISO: "2026-12-21",
+    autoPublished: true,
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    slug: "us-preliminary-countervailing-duty-welded-stainless-pipe-india-2026",
+    title: "U.S. Announces Preliminary Subsidy Rates in Welded Stainless Pipe Investigation Involving India",
+    excerpt: "The U.S. Department of Commerce announced preliminary countervailing-duty subsidy rates for welded stainless line and pressure pipe from India. Exporters and U.S. importers should check the exact product scope, company rate and Federal Register implementation status.",
+    category: "Trade Policy",
+    image: complianceChecklistImg,
+    imageAvif: complianceChecklistAvif,
+    imageWebp: complianceChecklistWebp,
+    imageAlt: "Trade compliance papers and a checklist used to review an export shipment",
+    seoTitle: "U.S. CVD Investigation: Indian Stainless Pipe Exports",
+    seoDescription: "U.S. Commerce announced preliminary countervailing-duty rates for welded stainless line and pressure pipe from India. Check scope, company rates and next steps.",
+    searchKeywords: [
+      "US countervailing duty India stainless steel pipe",
+      "welded stainless line and pressure pipe CVD",
+      "C-533-951 India subsidy rates",
+      "US trade remedy investigation Indian pipe exporters",
+      "US CBP cash deposit preliminary CVD"
+    ],
+    sections: [
+      {
+        id: "preliminary-cvd-determination",
+        heading: "What the U.S. Department of Commerce announced",
+        paragraphs: [
+          "On 15 December 2026, the U.S. Department of Commerce announced preliminary affirmative determinations in its countervailing-duty (CVD) investigations concerning welded stainless line and pressure pipe from India and Türkiye. The India investigation is identified as case C-533-951. Commerce's published preliminary subsidy-rate table lists 8.06% for Suncity Metals & Tubes Private Limited, 4.09% for Venus Pipes and Tubes Limited, 63.10% for Apex Tubes and Trilok Steel Industries, and 6.91% for all other Indian exporters. These are preliminary company-specific rates, not final determinations or a general rate for every stainless-steel pipe product.",
+          "The investigation concerns the product described by Commerce as welded stainless line and pressure pipe. The exact scope is controlled by the investigation record and legal notice, not simply by a broad commercial description or an HS/HTS code. Commerce also has a concurrent anti-dumping investigation involving India and Türkiye; that is a separate proceeding and its outcome should not be inferred from the CVD rates."
+        ]
+      },
+      {
+        id: "what-preliminary-rates-mean",
+        heading: "Preliminary rates are not the final outcome",
+        paragraphs: [
+          "A preliminary affirmative CVD determination is one stage in a U.S. trade-remedy proceeding. Under Commerce's general explanation, provisional cash-deposit measures are implemented from the date the preliminary determination is published in the Federal Register. The date of the Department's announcement and the Federal Register publication date should therefore not be treated as interchangeable. Importers should confirm the operative notice and U.S. Customs and Border Protection instructions before calculating or paying any deposit.",
+          "Commerce states that the final CVD determination is currently scheduled for 27 April 2027, although the date may be extended. Final rates can differ after verification, comments and further proceedings. The U.S. International Trade Commission separately examines whether the relevant U.S. industry is materially injured or threatened with injury. The investigation is therefore ongoing; the preliminary rates should not be described as a final finding or permanent duty order."
+        ]
+      },
+      {
+        id: "exporter-importer-actions",
+        heading: "Checks for Indian producers, exporters and U.S. importers",
+        paragraphs: [
+          "First, compare the product's technical specifications and manufacturing process with the written scope in the case record. Do not rely on the invoice description alone. Second, identify the producer and exporter involved in the U.S. entry and confirm whether the company-specific or all-others rate is applicable. Third, reconcile the U.S. HTS classification, country-of-origin analysis, producer identity and entry documentation with the importer and customs broker. The tariff headings listed by Commerce are useful screening references, but they do not replace the legal scope.",
+          "Affected businesses should preserve sales, cost, subsidy-programme, production and shipment records and coordinate with qualified U.S. trade-remedy counsel on participation, verification and case deadlines. U.S. importers should obtain current written instructions from their broker before making landed-cost or deposit assumptions. GTI's services information outlines its trade-compliance and international trade advisory scope; the related UK coated-steel investigation article provides a separate example of how an active trade-remedy case can affect export planning."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "Are the announced subsidy rates final anti-dumping duties?",
+        answer: "No. They are preliminary countervailing-duty subsidy rates. The concurrent anti-dumping investigation is separate, and the CVD proceeding has not reached its final determination."
+      },
+      {
+        question: "Do the rates apply to every stainless-steel pipe export from India?",
+        answer: "No. The legal product scope and the producer/exporter circumstances must be checked against the investigation record. A commercial description or tariff code alone is not sufficient."
+      },
+      {
+        question: "When do U.S. importers need to consider cash deposits?",
+        answer: "Commerce's general guidance says provisional measures take effect on publication of the preliminary determination in the Federal Register. Importers should verify the actual notice and CBP instructions for this case."
+      },
+      {
+        question: "When is the final determination expected?",
+        answer: "Commerce currently lists 27 April 2027 for the final CVD determination, but states that the date may be extended."
+      }
+    ],
+    sources: [
+      {
+        label: "U.S. Department of Commerce — Preliminary affirmative CVD determinations, 15 December 2026",
+        url: "https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and"
+      },
+      {
+        label: "U.S. Department of Commerce — Investigation initiation and case scope background",
+        url: "https://www.trade.gov/initiation-ad-cvd-investigations-welded-stainless-line-and-pressure-pipe-india-republic-turkiye-and"
+      },
+      {
+        label: "U.S. Department of Commerce — Preliminary determination FAQs and cash-deposit process",
+        url: "https://www.trade.gov/faq/faqs-preliminary-determination-antidumping-duty-andor-countervailing-duty-investigation"
+      },
+      {
+        label: "USITC — Preliminary investigation continued, 28 August 2026",
+        url: "https://www.usitc.gov/press_room/news_release/2026/er0828_69140.htm"
+      },
+      {
+        label: "GTI Insights — UK coated-steel trade-remedy investigation",
+        url: "https://www.globaltradeintell.com/insights/uk-coated-steel-anti-dumping-investigation-indian-exporters"
+      },
+      {
+        label: "GTI Services — trade compliance and advisory",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ],
+    readTime: "6 min"
+  },
+  {
+    date: "Dec 21, 2026",
+    dateISO: "2026-12-21",
+    dateModifiedISO: "2026-12-21",
+    autoPublished: true,
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    slug: "india-us-interim-bilateral-trade-agreement-substantial-conclusion-2026",
+    title: "India–U.S. Interim Trade Agreement: Negotiations Substantially Concluded, but Not Yet in Force",
+    excerpt: "India and the United States announced substantial conclusion of negotiations for an interim bilateral trade agreement in December 2026. Businesses should prepare product-level assessments without treating proposed preferences as available tariff benefits before signature and entry into force.",
+    category: "Trade Policy",
+    image: emergingMarketsImg,
+    imageAvif: emergingMarketsAvif,
+    imageWebp: emergingMarketsWebp,
+    imageAlt: "International trade planning documents beside a world map",
+    seoTitle: "India–U.S. Interim Trade Agreement: Exporter Guide",
+    seoDescription: "What the India–U.S. Interim Bilateral Trade Agreement announcement means for exporters and importers, what remains unpublished and what to prepare now.",
+    searchKeywords: [
+      "India US interim bilateral trade agreement 2026",
+      "India US trade agreement tariff benefits",
+      "India exports to United States market access",
+      "India US agreement not yet in force",
+      "India US rules of origin and product compliance"
+    ],
+    sections: [
+      {
+        id: "status-of-interim-agreement",
+        heading: "What has been agreed and what remains pending",
+        paragraphs: [
+          "On 14 December 2026, India and the United States announced that negotiations for an Interim Bilateral Trade Agreement had reached substantial conclusion. India's Ministry of Commerce and Industry published its summary on 15 December, and the joint statement says both countries will begin their internal processes to prepare the agreement for signature and entry into force. This is a significant negotiating milestone, but it is not the same as a signed agreement or an agreement already in force.",
+          "As at 21 December 2026, the final legal text, product-level tariff schedules and implementation date have not been published in the cited joint statement. The Ministry's release describes expected or agreed areas of market access in broad terms, but those summaries do not allow an exporter to calculate a definitive preferential duty for a particular HS code. Existing customs treatment continues to apply until the final instrument takes effect and the relevant tariff arrangements are implemented."
+        ]
+      },
+      {
+        id: "sectors-and-market-access",
+        heading: "Sectors identified in the official announcements",
+        paragraphs: [
+          "The Indian government describes opportunities for labour-intensive and MSME-linked sectors, including textiles and apparel, leather and footwear, gems and jewellery, toys, home décor, glass and ceramics, artisanal products, marine products, basmati rice, spices, tea, coffee, oilseeds, selected fruits and processed foods. It also refers to manufacturing, machinery, technology, automotive parts and cooperation on standards, accreditation and conformity assessment. The U.S. statement highlights India's intended tariff reductions on U.S. industrial goods and a range of food and agricultural products.",
+          "The announcements also describe safeguards for sensitive Indian sectors and a preferential tariff-rate quota pathway for certain Indian automotive parts under the U.S. Section 232 framework. The precise product coverage, quota volumes, conditions, rates and procedures must be confirmed from the final text and implementing notices. Broad sector references are not proof that every product in a sector will qualify."
+        ]
+      },
+      {
+        id: "business-preparation",
+        heading: "What exporters and importers should do before implementation",
+        paragraphs: [
+          "Exporters should identify their priority U.S. product lines and confirm the correct Indian export and U.S. import classifications at the appropriate level of detail. For each product, record the current U.S. duty treatment, any additional trade measures, country-of-origin position, competing supplier countries and relevant U.S. product standards or buyer specifications. Keep a baseline quotation and landed-cost model using current duties; do not price a shipment on the assumption that a future preference is already available.",
+          "Importers sourcing from the United States should similarly identify products that may be affected by India's future tariff changes and assess supplier, inventory and customs implications only after the schedules and commencement provisions are known. Both sides should monitor rules of origin, documentary proof, product exclusions, quota administration and conformity-assessment arrangements. GTI's existing U.S. Section 301 analysis is useful background on tariff exposure, but it concerns a separate measure and should not be treated as the interim agreement's tariff schedule."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: "Has the India–U.S. Interim Bilateral Trade Agreement entered into force?",
+        answer: "No. The two governments announced substantial conclusion of negotiations. The final text must be signed and both sides must complete their domestic legal procedures before entry into force."
+      },
+      {
+        question: "Are preferential U.S. tariffs already available to Indian exporters?",
+        answer: "The announcement alone does not activate preferential treatment. Exporters should continue using the current applicable tariff treatment until the agreement is signed, brought into force and implemented for the relevant product."
+      },
+      {
+        question: "Have the final product-level tariff schedules been published?",
+        answer: "The cited joint statement and government summaries do not provide a complete final product-level tariff schedule. Businesses should wait for the final text and official implementation material."
+      },
+      {
+        question: "Which businesses should start preparing?",
+        answer: "Exporters and importers in the sectors identified by the governments can begin product classification, origin, standards and landed-cost reviews, while keeping current duty assumptions until implementation is confirmed."
+      }
+    ],
+    sources: [
+      {
+        label: "Government of India, PIB — India–United States Interim Bilateral Trade Agreement, 15 December 2026",
+        url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&lang=1&reg=3"
+      },
+      {
+        label: "U.S. Trade Representative — Joint Statement on the Interim Bilateral Trade Agreement, 14 December 2026",
+        url: "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf"
+      },
+      {
+        label: "The White House — G20 Miami trade agreements fact sheet, 16 December 2026",
+        url: "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/"
+      },
+      {
+        label: "USTR — Statement on the U.S.–India Bilateral Trade Agreement, 14 December 2026",
+        url: "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+      },
+      {
+        label: "GTI Insights — U.S. Section 301 tariff proposals affecting India",
+        url: "https://www.globaltradeintell.com/insights/us-section-301-proposed-tariffs-india-14-economies-2026"
+      },
+      {
+        label: "GTI Services — international trade and market-access advisory",
+        url: "https://www.globaltradeintell.com/services"
+      }
+    ],
+    readTime: "6 min"
+  },
 ];
