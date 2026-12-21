@@ -104,12 +104,14 @@ jobs:
         id: oauth
         shell: bash
         env:
-          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
+          # Reuse the existing read-only monitor OAuth Desktop client ID by default.
+          # A separate write-enabled client ID may override it when configured.
+          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID || secrets.GSC_MONITOR_OAUTH_CLIENT_ID }}
           GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
         run: |
           missing=()
-          [[ -n "$GSC_OAUTH_CLIENT_ID" ]] || missing+=("GSC_OAUTH_CLIENT_ID")
-          [[ -n "$GSC_OAUTH_REFRESH_TOKEN" ]] || missing+=("GSC_OAUTH_REFRESH_TOKEN")
+          [[ -n "$GSC_OAUTH_CLIENT_ID" ]] || missing+=("GSC_OAUTH_CLIENT_ID or GSC_MONITOR_OAUTH_CLIENT_ID")
+          [[ -n "$GSC_OAUTH_REFRESH_TOKEN" ]] || missing+=("GSC_OAUTH_REFRESH_TOKEN (must include webmasters write scope)")
           if (( ${#missing[@]} > 0 )); then
             echo "ready=false" >> "$GITHUB_OUTPUT"
             echo "::error::Missing GitHub Actions secrets: ${missing[*]}. Add them under Settings → Secrets and variables → Actions."
@@ -120,7 +122,7 @@ jobs:
       - name: Validate and submit the GTI sitemap
         if: steps.gate.outputs.run == 'true' && steps.oauth.outputs.ready == 'true'
         env:
-          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
-          GSC_OAUTH_CLIENT_SECRET: ${{ secrets.GSC_OAUTH_CLIENT_SECRET }}
+          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID || secrets.GSC_MONITOR_OAUTH_CLIENT_ID }}
+          GSC_OAUTH_CLIENT_SECRET: ${{ secrets.GSC_OAUTH_CLIENT_SECRET || secrets.GSC_MONITOR_OAUTH_CLIENT_SECRET }}
           GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
         run: python3 scripts/submit-google-search-console-sitemap.py
