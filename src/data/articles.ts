@@ -214,22 +214,101 @@ export const articles: Article[] = [
     imageAvif: emergingMarketsAvif,
     imageWebp: emergingMarketsWebp,
     imageAlt: "Sunlit desk with a world map marked with pins, notebook and coffee",
-    title: "Top 10 Emerging Export Markets in 2026",
-    excerpt:
-      "Discover which markets are poised for significant growth and how to position your business to take advantage.",
-    seoTitle: "Emerging Export Markets 2026: Market Selection Guide | GTI",
-    seoDescription: "A starting framework for assessing export destinations through economic growth, import demand, trade-agreement access and market-entry conditions. Validate product-level demand before prioritising a market.",
-    searchKeywords: ["emerging export markets 2026","export market selection for Indian exporters","international market research","global import demand analysis","market entry assessment","export destination screening"],
+    title: "How to Select Emerging Export Markets: A Product-Led Framework",
+    excerpt: "A product-led method for shortlisting export destinations using verified import demand, tariff access, compliance costs, logistics and buyer feasibility—without relying on unsupported country rankings.",
     category: "Market Trends",
     date: "Apr 10, 2026",
     dateISO: "2026-04-10",
-    readTime: "5 min",
-    content: [
-      "Global trade is shifting. As supply chains diversify away from concentrated hubs, a new wave of high-growth destinations is emerging for exporters in 2026.",
-      "From Vietnam and Indonesia in Southeast Asia, to Mexico's nearshoring boom, to the rapid industrialisation of East Africa, the opportunity set has never been wider — or more nuanced.",
-      "In this analysis we rank the ten markets we believe deserve the most attention this year, based on GDP growth, import demand, trade-agreement coverage, and ease of market entry for mid-sized exporters.",
-      "Each market profile includes the leading product categories, typical buyer profiles, and the regulatory checkpoints you should clear before your first shipment.",
-    ],
+    dateModifiedISO: "2026-12-21",
+    autoPublished: true,
+    readTime: "7 min",
+    seoTitle: "How to Select Export Markets: A Product-Led Guide | GTI",
+    seoDescription: "Shortlist export markets using product-level import demand, tariff access, standards, logistics, competition and buyer feasibility—not headline GDP rankings.",
+    searchKeywords: ["export market selection","emerging export markets","product market research","HS code import demand analysis","export destination screening","market access tariffs and standards","international market entry assessment"],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+            "id": "start-with-product-and-capability",
+            "heading": "Start with the product, not a country ranking",
+            "paragraphs": [
+                  "A useful export-market shortlist begins with the product the business can reliably supply. Define the product specification, end use, quality grade, packaging, production capacity and target price before comparing countries. Confirm the HS classification at the level needed for trade-data analysis; a broad chapter or four-digit code can combine products with very different demand and tariff treatment.",
+                  "Next, establish which markets are realistically serviceable. Consider production scale, delivery lead time, shelf life where relevant, technical documentation, language, after-sales support and the ability to meet destination-market standards. A country with fast GDP growth is not automatically attractive for a particular product, and a large national import total does not prove that buyers are seeking a new supplier."
+            ]
+      },
+      {
+            "id": "measure-real-product-demand",
+            "heading": "Measure demand with official product-level trade data",
+            "paragraphs": [
+                  "Use UN Comtrade to examine imports by reporter, partner and commodity over several comparable years. Review both value and quantity, the latest available period, unit-price movements, supplier concentration and the share of imports supplied by competing origins. Check whether the apparent increase reflects genuine volume growth, higher prices, re-exports, a one-off purchase or a change in reporting coverage.",
+                  "The International Trade Centre’s Export Potential Map can provide an analytical indication of export potential using supply, demand and ease-of-trade factors. Treat modelled potential as a screening signal, not a forecast or evidence of a named buyer’s purchasing intention. Validate the data period, HS revision and country reporting gaps before comparing destinations."
+            ]
+      },
+      {
+            "id": "assess-market-access-and-cost",
+            "heading": "Assess tariffs, rules of origin and non-tariff requirements",
+            "paragraphs": [
+                  "Check the destination’s applied MFN duty and any available preferential rate at the relevant tariff line. ITC Market Access Map can help compare tariffs, tariff-rate quotas, trade remedies and selected non-tariff measures. Where a trade agreement is relevant, verify its entry-into-force status, product-specific origin rule, proof-of-origin method and any exclusions. A signed or negotiated agreement is not the same as an operative preference.",
+                  "Build a compliance map for the actual product: technical regulations, testing, labelling, packaging, food or plant-health controls, chemical restrictions, importer licensing and registration. Estimate landed cost by including freight, insurance, duties, taxes, brokerage, local handling, certification, financing and distribution margins. A tariff advantage can disappear when compliance or logistics costs are included."
+            ]
+      },
+      {
+            "id": "validate-commercial-feasibility",
+            "heading": "Score the shortlist and validate buyers before committing",
+            "paragraphs": [
+                  "Compare candidate markets using a consistent scorecard: import demand and growth, competitive intensity, tariff and origin advantage, compliance effort, logistics reliability, payment risk, distributor availability and fit with the exporter’s capacity. Weight the factors according to the product and commercial strategy; document the data date and any missing information instead of creating a false precision score.",
+                  "Finally, validate the shortlist through buyer and distributor research, trade-fair or procurement evidence, competitor checks, sample feedback and realistic payment terms. Import statistics identify flows, not importer identities or buying intent. GTI can help turn the data into a product-country shortlist and an evidence-led buyer-discovery plan before management allocates market-entry resources."
+            ]
+      }
+],
+    faqs: [
+      {
+            "question": "Is GDP growth enough to identify an attractive export market?",
+            "answer": "No. Product-specific import demand, competition, tariff access, compliance costs, logistics and buyer feasibility are more directly relevant."
+      },
+      {
+            "question": "How many years of trade data should be reviewed?",
+            "answer": "Use several comparable years where available, while clearly stating the period and checking whether the latest data are complete and comparable."
+      },
+      {
+            "question": "Does high import value mean that buyers are looking for new suppliers?",
+            "answer": "No. Import values describe reported trade flows. They do not identify current buying intent, procurement contacts or an exporter’s likelihood of winning an order."
+      },
+      {
+            "question": "Can a trade agreement guarantee a lower duty?",
+            "answer": "No. The agreement must be in force and the product must meet the applicable tariff schedule, origin rule and documentation requirements."
+      }
+],
+    sources: [
+      {
+            "label": "UN Comtrade — Official trade statistics by product and partner",
+            "url": "https://comtradeplus.un.org/en/trade-statistics?freq=A"
+      },
+      {
+            "label": "International Trade Centre — Export Potential Map and methodology",
+            "url": "https://exportpotential.intracen.org/en/"
+      },
+      {
+            "label": "ITC — Market Access Map: tariffs, quotas, trade remedies and non-tariff measures",
+            "url": "https://www.macmap.org/en"
+      },
+      {
+            "label": "WTO — Regional Trade Agreements Information System",
+            "url": "https://rtais.wto.org/UserGuide/RTAIS_USER_GUIDE_EN.html"
+      },
+      {
+            "label": "World Bank — Logistics Performance Index 2023",
+            "url": "https://lpi.worldbank.org/"
+      },
+      {
+            "label": "GTI Insights — Canada–India CEPA business preparation",
+            "url": "https://www.globaltradeintell.com/insights/canada-india-cepa-negotiations-concluded-business-preparation-2026"
+      },
+      {
+            "label": "GTI Services — Market research and market-access advisory",
+            "url": "https://www.globaltradeintell.com/services"
+      }
+]
   },
   {
     slug: "understanding-new-eu-trade-regulations",
@@ -382,22 +461,98 @@ export const articles: Article[] = [
     image: aiTradeDataImg,
     imageAvif: aiTradeDataAvif,
     imageWebp: aiTradeDataWebp,
-    imageAlt: "Laptop showing glowing trade analytics charts on a cozy evening desk",
-    title: "How AI Is Transforming Trade Data Analysis",
-    excerpt:
-      "Machine learning and AI are revolutionizing how businesses analyze trade flows and predict market movements.",
-    seoTitle: "AI in Trade Data Analysis: Export Intelligence | GTI",
-    seoDescription: "Explore how AI can support trade-flow analysis, buyer discovery, price benchmarking and risk monitoring, alongside the data-quality and human-validation checks businesses need.",
-    searchKeywords: ["AI in trade data analysis","AI export market intelligence","trade data analytics","AI buyer discovery","import export data analysis","trade risk monitoring"],
+    imageAlt: "Laptop showing trade analytics charts on a desk",
+    title: "AI in Trade Data Analysis: Practical EXIM Uses and Controls",
+    excerpt: "How exporters, importers and trade teams can use AI for trade-data analysis, document workflows and risk screening—while controlling HS-classification errors, data quality, privacy and human review.",
     category: "Technology",
     date: "Mar 28, 2026",
     dateISO: "2026-03-28",
-    readTime: "6 min",
-    content: [
-      "Trade data has always been abundant, but until recently it was hard to turn into actionable intelligence. AI changes that.",
-      "Modern models can ingest HS-coded shipment records, freight rates, and macro indicators to surface demand shifts weeks before they show up in traditional reports.",
-      "We look at the practical use cases — buyer discovery, price benchmarking, and risk monitoring — and what to look for when evaluating an AI-driven trade intelligence platform.",
-    ],
+    dateModifiedISO: "2026-12-21",
+    autoPublished: true,
+    readTime: "7 min",
+    seoTitle: "AI in Trade Data Analysis: EXIM Uses and Risk Controls | GTI",
+    seoDescription: "Explore practical AI uses in EXIM data and documents, with controls for HS-code quality, source verification, privacy, model errors and human review.",
+    searchKeywords: ["AI in trade data analysis","AI for export import operations","trade data quality and analytics","HS classification AI limitations","AI buyer supplier due diligence","customs data document automation","human review AI trade compliance"],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+            "id": "where-ai-can-assist-exim-teams",
+            "heading": "Where AI can assist export and import teams",
+            "paragraphs": [
+                  "AI tools can help trade teams organise information that is spread across customs datasets, tariff schedules, purchase orders, invoices, shipping documents, regulatory notices and supplier records. Appropriate uses include extracting fields from documents, translating product descriptions, grouping trade-flow data, identifying unusual values, summarising regulatory changes and preparing a first-pass list of potential supplier or market questions.",
+                  "AI can also help compare large data tables or flag patterns for investigation, such as a sudden change in declared quantity, a mismatch between product descriptions and a tariff code, or a repeated delay on a route. These outputs are leads for human review, not proof of buyer demand, fraud, a legal breach or a future market movement."
+            ]
+      },
+      {
+            "id": "trade-data-quality-and-hs-classification",
+            "heading": "Data quality and HS classification remain the foundation",
+            "paragraphs": [
+                  "An AI system cannot repair unreliable source data simply by producing a fluent explanation. Trade records may use different HS editions, product descriptions, units, partner-country conventions, customs procedures and reporting periods. Values can be affected by re-exports, freight and insurance treatment, confidentiality thresholds, revisions or missing reports. Compare like with like and record the source, extraction date, classification version and data limitations.",
+                  "HS classification needs particular care. A model may suggest a code from a product description, but legal classification depends on the product’s objective characteristics, composition, function, notes, interpretative rules and the tariff schedule of the importing jurisdiction. Treat an AI-generated code as a research lead only. Verify it against official tariff material and obtain a binding or advance ruling where the applicable system and risk justify it."
+            ]
+      },
+      {
+            "id": "privacy-model-risk-and-human-review",
+            "heading": "Protect confidential information and manage model risk",
+            "paragraphs": [
+                  "Export and import files can contain customer identities, supplier prices, bank details, shipment volumes, product formulas, contracts and personal data. Before using an AI tool, review its data-retention, access, training, regional-processing and deletion terms. Do not upload client or commercially sensitive records to a public tool unless the organisation has authority and appropriate safeguards. Apply least-privilege access and remove unnecessary personal or confidential fields.",
+                  "Generative models can invent sources, misread tables, omit exceptions or present a proposal as an enacted rule. The World Customs Organization’s 2026 work on disruptive technologies stresses governance, organisational readiness and human oversight in customs technology adoption. OECD AI principles and NIST’s AI Risk Management Framework likewise support transparency, accountability, testing and ongoing risk management."
+            ]
+      },
+      {
+            "id": "implement-controlled-ai-pilots",
+            "heading": "Start with a controlled pilot and measurable review",
+            "paragraphs": [
+                  "Choose one bounded workflow, define the approved source data and output format, and compare the AI result with a competent human baseline. Test accuracy on known examples, record omissions and false positives, measure time saved and set a threshold for mandatory escalation. Keep the original source document and an audit trail of the model, prompt, reviewer, correction and final decision.",
+                  "Do not automate a customs declaration, origin claim, sanctions decision, licence determination, buyer approval or payment release solely on an AI response. Assign a qualified owner to verify legal and commercial decisions against current primary sources. GTI can help trade teams assess data sources, design review checks and use AI as an assistive layer without surrendering professional judgement."
+            ]
+      }
+],
+    faqs: [
+      {
+            "question": "Can AI determine the correct HS code for a product?",
+            "answer": "It can suggest candidate headings from the supplied description, but the legal classification must be checked against the relevant tariff schedule, notes and product facts."
+      },
+      {
+            "question": "Can AI identify genuine overseas buyers from import statistics?",
+            "answer": "No. Trade-flow data can indicate market activity, but it does not by itself establish a named importer’s identity, current procurement intent or financial reliability."
+      },
+      {
+            "question": "Is it safe to upload invoices and buyer data to an AI tool?",
+            "answer": "Only after checking the tool’s data terms, access controls, retention and processing arrangements, and confirming that the organisation is authorised to share the information."
+      },
+      {
+            "question": "Should AI output be used directly for customs or compliance decisions?",
+            "answer": "No. It should support research and triage. A competent person must verify material decisions against current primary sources and the transaction facts."
+      }
+],
+    sources: [
+      {
+            "label": "World Customs Organization — Study Report on Disruptive Technologies 2026",
+            "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/tools/wco-study-report-on-disruptive-technologies-2026.aspx"
+      },
+      {
+            "label": "OECD — AI Principles, updated in 2024",
+            "url": "https://www.oecd.org/en/topics/ai-principles.html"
+      },
+      {
+            "label": "NIST — AI Risk Management Framework Core: Govern, Map, Measure and Manage",
+            "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      },
+      {
+            "label": "GTI Insights — Verify an overseas buyer before exporting",
+            "url": "https://www.globaltradeintell.com/insights/verify-overseas-buyer-before-exporting"
+      },
+      {
+            "label": "GTI Insights — India’s IUPAC/CAS declaration requirement for 47 dual-use chemicals",
+            "url": "https://www.globaltradeintell.com/insights/india-cbic-circular-56-2026-iupac-cas-47-dual-use-chemicals"
+      },
+      {
+            "label": "GTI Services — Trade intelligence and advisory",
+            "url": "https://www.globaltradeintell.com/services"
+      }
+]
   },
   {
     slug: "supply-chain-resilience-lessons",
@@ -405,21 +560,101 @@ export const articles: Article[] = [
     imageAvif: supplyChainAvif,
     imageWebp: supplyChainWebp,
     imageAlt: "Container port at golden sunset with cranes and a cargo ship",
-    title: "Supply Chain Resilience: Lessons from 2025",
-    excerpt:
-      "Key takeaways from last year's supply chain disruptions and strategies for building more resilient networks.",
-    seoTitle: "Supply Chain Resilience for Exporters: Risk Guide | GTI",
-    seoDescription: "An introductory guide to supply-chain resilience for exporters, covering route diversification, supplier visibility and contractual flexibility when disruptions affect shipments.",
-    searchKeywords: ["supply chain resilience for exporters","export supply chain risk management","supplier diversification","freight route risk","international logistics resilience","export contract flexibility"],
+    title: "Supply Chain Resilience: A Practical Risk-Management Guide",
+    excerpt: "A practical exporter and importer framework for mapping supply-chain exposure, testing supplier and route alternatives, managing contractual risk and building measurable response plans.",
     category: "Supply Chain",
     date: "Mar 20, 2026",
     dateISO: "2026-03-20",
+    dateModifiedISO: "2026-12-21",
+    autoPublished: true,
     readTime: "7 min",
-    content: [
-      "2025 reminded every exporter that resilience is no longer optional. From the Red Sea diversions to extreme weather affecting key ports, single-source supply chains were repeatedly tested.",
-      "The exporters who weathered the year best had three things in common: diversified routing, transparent tier-2 supplier visibility, and contractual flexibility with buyers.",
-      "We break down each of those practices with concrete examples and a checklist you can apply to your own operation this quarter.",
-    ],
+    seoTitle: "Supply Chain Resilience: Risk Management for Trade | GTI",
+    seoDescription: "Map supplier, route, customs and payment risks. Build practical alternatives, contract safeguards and response triggers for more resilient export and import operations.",
+    searchKeywords: ["supply chain resilience","export supply chain risk management","supplier diversification strategy","shipping route disruption planning","international logistics risk","trade continuity planning","supplier due diligence"],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+            "id": "map-supply-chain-exposure",
+            "heading": "Map the supply chain beyond the direct supplier",
+            "paragraphs": [
+                  "Supply-chain resilience starts with a map of how a product reaches the customer: critical raw materials, direct and sub-tier suppliers, manufacturing sites, ports, carriers, border procedures, warehouses, payment flows and final distribution. Record which components have a single source, long replenishment time, limited substitutes or specialised certification. A tier-one supplier’s location alone may not reveal where the real dependency sits.",
+                  "Assess risks that can interrupt or change the cost of trade, including geopolitical events, port or canal disruption, severe weather, labour action, cyber incidents, sanctions, customs changes, product recalls, quality failures, foreign-exchange movements and supplier liquidity. Segment products by criticality, value, margin, shelf life and replaceability so the response matches the commercial exposure."
+            ]
+      },
+      {
+            "id": "identify-alternatives-and-route-options",
+            "heading": "Build realistic supplier, inventory and transport alternatives",
+            "paragraphs": [
+                  "Identify alternative suppliers and routes before a disruption occurs. Qualify substitute suppliers for specification, capacity, quality systems, origin, sanctions exposure, export controls, financial standing and delivery performance. A second supplier is not a genuine alternative if it depends on the same upstream factory, port, raw material or transport corridor as the first.",
+                  "Evaluate alternate ports, carriers, inland corridors and shipment modes using transit-time variability, capacity, customs capability, insurance, handling risk and total landed cost. Consider targeted safety stock or a time buffer for critical inputs, rather than indiscriminate inventory increases. UNCTAD’s Review of Maritime Transport 2026 highlights how rerouting can maintain flows while lengthening voyages and raising costs; an alternative route therefore needs a tested cost and capacity assessment."
+            ]
+      },
+      {
+            "id": "contracts-finance-and-compliance-controls",
+            "heading": "Make contracts, finance and compliance part of the plan",
+            "paragraphs": [
+                  "Review purchase and sales contracts for delivery windows, named places, Incoterms® 2020 responsibilities, force-majeure wording, notice obligations, substitute-port options, inspection, insurance, demurrage, cancellation rights and allocation of extra costs. Confirm whether the chosen cargo policy covers the risks that matter and whether exclusions, deductibles or war and strike clauses require separate attention.",
+                  "Protect the payment chain as well as the physical shipment. Monitor buyer and supplier credit, concentration limits, currency exposure, working-capital needs and the effect of longer transit on cash conversion. Recheck product classification, origin, licences, sanctions and destination requirements when routes or counterparties change. A shipment rerouted through another country does not automatically change its origin or remove export-control and end-use obligations."
+            ]
+      },
+      {
+            "id": "monitoring-and-response-plan",
+            "heading": "Use triggers, owners and review dates—not a static risk register",
+            "paragraphs": [
+                  "Create a short response plan for each material exposure. Define the event that triggers action, the person who decides, the information required, the alternate supplier or route, the approval needed and the maximum acceptable delay or cost. Useful triggers include a port closure notice, a carrier schedule change, a supplier financial warning, a sudden lead-time increase, a sanctions-list update or a customs-policy change.",
+                  "Test the plan with realistic scenarios and record what failed: supplier capacity, alternative route availability, customer acceptance, financing, customs documentation or decision speed. Review the map after a material change and at a defined management interval. GTI can help exporters and importers assess country, counterparty, route and trade-compliance exposures as part of a documented continuity review."
+            ]
+      }
+],
+    faqs: [
+      {
+            "question": "Does supply-chain resilience mean holding more inventory?",
+            "answer": "Not necessarily. It means understanding critical dependencies and choosing proportionate alternatives, which may include selective buffers, supplier options or route changes."
+      },
+      {
+            "question": "Is a second supplier enough to remove single-source risk?",
+            "answer": "No. Both suppliers may depend on the same upstream producer, port, raw material, country or carrier. Check the full dependency chain."
+      },
+      {
+            "question": "Does rerouting a shipment change its country of origin?",
+            "answer": "Usually not by itself. Origin depends on the applicable origin rules and production facts, not merely the transit route."
+      },
+      {
+            "question": "How often should a supply-chain risk plan be reviewed?",
+            "answer": "Review it after a material change or incident and at a defined management interval. Critical suppliers, routes and products may require more frequent monitoring."
+      }
+],
+    sources: [
+      {
+            "label": "UNCTAD — Review of Maritime Transport 2026: Shipping risks and resilience",
+            "url": "https://unctad.org/publication/review-maritime-transport-2026"
+      },
+      {
+            "label": "World Bank — Logistics Performance Index 2023",
+            "url": "https://www.worldbank.org/en/news/press-release/2023/04/21/world-bank-releases-logistics-performance-index-2023"
+      },
+      {
+            "label": "OECD — Due Diligence Guidance for Responsible Business Conduct",
+            "url": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-business-conduct_15f5f4b3-en.html"
+      },
+      {
+            "label": "GTI Insights — EU DiversifyEU supply-chain and trade-defence proposal",
+            "url": "https://www.globaltradeintell.com/insights/eu-diversifyeu-proposal-supply-chain-risk-trade-defence-2026"
+      },
+      {
+            "label": "GTI Insights — South Africa–Zambia customs data exchange corridor",
+            "url": "https://www.globaltradeintell.com/insights/south-africa-zambia-customs-data-exchange-corridor-2026"
+      },
+      {
+            "label": "GTI Insights — Verify an overseas buyer before exporting",
+            "url": "https://www.globaltradeintell.com/insights/verify-overseas-buyer-before-exporting"
+      },
+      {
+            "label": "GTI Services — Trade intelligence and advisory",
+            "url": "https://www.globaltradeintell.com/services"
+      }
+]
   },
   {
     slug: "asean-free-trade-agreements",
@@ -427,21 +662,101 @@ export const articles: Article[] = [
     imageAvif: aseanFtaAvif,
     imageWebp: aseanFtaWebp,
     imageAlt: "Southeast Asian trade port town at golden hour with crates of goods",
-    title: "ASEAN Free Trade Agreements: Opportunities for Exporters",
-    excerpt:
-      "How to leverage ASEAN's expanding trade agreements for competitive advantage in Southeast Asian markets.",
-    seoTitle: "ASEAN Free Trade Agreements: Tariffs & Origin | GTI",
-    seoDescription: "Understand how ASEAN-related trade agreements can affect tariffs, rules of origin and certificates of origin, and why exporters should compare product-specific preference rules.",
-    searchKeywords: ["ASEAN free trade agreements","ASEAN rules of origin","ASEAN certificate of origin","RCEP tariff preferences","ASEAN exporter market access","preferential tariff eligibility"],
-    category: "Market Trends",
+    title: "ASEAN Trade Agreements: Tariffs, Rules of Origin and Form D",
+    excerpt: "A practical guide to comparing ATIGA, ASEAN’s external trade agreements and RCEP, checking product-specific origin rules, and preparing the correct proof of origin before claiming a tariff preference.",
+    category: "Trade Policy",
     date: "Mar 12, 2026",
     dateISO: "2026-03-12",
-    readTime: "6 min",
-    content: [
-      "ASEAN has quietly become one of the most preferential trade blocks in the world, with overlapping FTAs covering nearly every major economy.",
-      "For exporters, the real value is not just lower tariffs — it's the cumulation rules that let you blend inputs across the region to qualify for preferential origin.",
-      "This piece explains how to read a certificate of origin, when RCEP beats bilateral FTAs, and the documentation traps that catch first-time shippers.",
-    ],
+    dateModifiedISO: "2026-12-21",
+    autoPublished: true,
+    readTime: "7 min",
+    seoTitle: "ASEAN Trade Agreements: Tariffs and Origin | GTI",
+    seoDescription: "Compare ATIGA, ASEAN+1 agreements and RCEP. Check product-specific tariffs, rules of origin and proof-of-origin requirements before claiming preferences.",
+    searchKeywords: ["ASEAN trade agreements","ATIGA tariff preferences","ASEAN rules of origin","ASEAN Form D certificate of origin","RCEP tariff preferences","ASEAN+1 free trade agreements","preferential tariff eligibility"],
+    byline: "Global Trade Intell Research Desk",
+    content: [],
+    sections: [
+      {
+            "id": "asean-agreements-not-one-tariff-system",
+            "heading": "ASEAN trade preferences are not one common tariff schedule",
+            "paragraphs": [
+                  "ASEAN trade preferences are not one single tariff schedule. Intra-ASEAN goods trade is covered by the ASEAN Trade in Goods Agreement (ATIGA), while ASEAN also has separate agreements with external partners and participates in wider regional frameworks, including the Regional Comprehensive Economic Partnership (RCEP). The exporter’s product, origin and destination determine which instrument may be relevant.",
+                  "A tariff preference is not automatic just because a shipment moves between ASEAN economies or an ASEAN member is involved. The importer must identify the applicable agreement, tariff line, staging category, exclusions and origin conditions. Some products may already face a low or zero most-favoured-nation rate, so a preference may offer little or no additional saving."
+            ]
+      },
+      {
+            "id": "compare-tariff-lines-and-origin-rules",
+            "heading": "Compare tariff lines and product-specific rules of origin",
+            "paragraphs": [
+                  "Begin with the correct HS classification and then verify the importing country’s national tariff line. Compare the ordinary customs duty with the rates available under ATIGA, RCEP and any other agreement that can lawfully apply to the transaction. Use the ASEAN Tariff Finder and the ASEAN Trade Repository as starting points, then confirm current national schedules and customs instructions.",
+                  "Next, read the product-specific rule of origin in the chosen agreement. Depending on the product, the test may involve wholly obtained status, a change in tariff classification, a regional value-content threshold or a specified manufacturing process. Cumulation can allow qualifying materials or processing from another party to count, but the conditions are agreement-specific. An origin rule under one FTA cannot simply be transferred to another."
+            ]
+      },
+      {
+            "id": "proof-of-origin-and-records",
+            "heading": "Prepare the correct proof of origin and supporting records",
+            "paragraphs": [
+                  "For ATIGA, Form D is the recognised proof of origin for claiming the agreement’s preferential tariff treatment; electronic issuance and exchange arrangements may apply. Other ASEAN external agreements and RCEP use their own origin-certification or declaration procedures. Do not assume that one certificate, exporter registration or self-certification route is valid for every destination and agreement.",
+                  "Keep the bill of materials, supplier declarations, production records, costing calculations, invoices and transport evidence needed to support the origin claim. Check the issuing authority, authorised exporter conditions, direct-consignment or non-alteration rules, validity period and data fields before dispatch. A certificate with an incorrect HS code, exporter name, origin criterion or invoice reference can delay clearance or cause a preference claim to be refused."
+            ]
+      },
+      {
+            "id": "exporter-importer-action-checklist",
+            "heading": "A practical exporter and importer check before quoting",
+            "paragraphs": [
+                  "Before quoting, the seller and buyer should agree the product description and HS code, identify the actual country of origin, compare the relevant preference with the MFN rate, and confirm whether the product-specific origin rule can be met. The importer should also check any quota, safeguard, non-tariff measure, licensing or product-standard requirement that continues to apply despite a lower customs duty.",
+                  "Where inputs are sourced across several countries, calculate the origin test using the agreement’s own definitions and retain the underlying evidence. Ask the customs broker or issuing body to confirm the required proof-of-origin format before the first shipment. GTI can support product-level market-access comparison and origin-document readiness where a business is assessing more than one ASEAN destination."
+            ]
+      }
+],
+    faqs: [
+      {
+            "question": "Does every ASEAN shipment qualify for a zero tariff?",
+            "answer": "No. The applicable tariff line, product-specific rule of origin, proof-of-origin procedure and any exclusions or safeguards must all be checked."
+      },
+      {
+            "question": "Is ATIGA the same as RCEP?",
+            "answer": "No. They are separate agreements with different parties, tariff schedules and origin rules. Compare them for the specific product and destination."
+      },
+      {
+            "question": "What is Form D used for?",
+            "answer": "Form D is the proof of origin used for claims under ATIGA. Other agreements have their own certification or declaration procedures."
+      },
+      {
+            "question": "Can materials from another country count towards origin?",
+            "answer": "Possibly. Cumulation rules differ by agreement and product-specific rule, so verify the exact legal text and supplier evidence."
+      }
+],
+    sources: [
+      {
+            "label": "ASEAN — Rules of Origin under ATIGA",
+            "url": "https://asean.org/our-communities/economic-community/rules-of-origin/"
+      },
+      {
+            "label": "ASEAN Trade Repository — official trade measures, tariffs and origin procedures",
+            "url": "https://atr.asean.org/read/about-asean-trade-repository/22"
+      },
+      {
+            "label": "ASEAN Tariff Finder — ATIGA agreement and Form D information",
+            "url": "https://tariff-finder.asean.org/index.php?page=atiga"
+      },
+      {
+            "label": "WTO Data Portal — Rules of Origin Facilitator",
+            "url": "https://data.wto.org/dataset/ext_roo"
+      },
+      {
+            "label": "GTI Insights — Singapore ATIGA e-Form D documentation update",
+            "url": "https://www.globaltradeintell.com/insights/singapore-atiga-eformd-hardcopy-printing-ends-2027"
+      },
+      {
+            "label": "GTI Insights — Canada–Indonesia CEPA tariff and origin checks",
+            "url": "https://www.globaltradeintell.com/insights/canada-indonesia-cepa-entry-into-force-2026"
+      },
+      {
+            "label": "GTI Services — International trade and compliance advisory",
+            "url": "https://www.globaltradeintell.com/services"
+      }
+]
   },
   {
     "slug": "export-compliance-checklist",
