@@ -3596,7 +3596,7 @@ export const articles: Article[] = [
       "heading": "What Indian exporters and importers should do",
       "paragraphs": [
         "The development matters to Indian suppliers competing in Colombia, particularly agricultural and processed foods, rice, pharmaceuticals, medical devices, automotive products and engineering goods. If U.S. products receive improved access under a final arrangement, Colombian buyers may reassess sourcing, but the competitive effect depends on product-level tariffs, origin rules, logistics, certification and pricing.",
-        "Indian exporters with Colombian customers should establish a baseline for current duties and product requirements, identify competing U.S. suppliers and check whether buyer specifications or procurement plans may change. Importers should not rely on a press statement as proof of preferential origin or clearance eligibility. Monitor the final agreement, compare its tariff schedules and confirm origin procedures before applying a preference. GTI can assist with product-level market and competitor assessments."
+        "Indian exporters with Colombian customers should establish a baseline for current duties and product requirements, identify competing U.S. suppliers and check whether buyer specifications or procurement plans may change. Importers should not rely on a press statement as proof of preferential origin or clearance eligibility. Monitor the final agreement, compare its tariff schedules and confirm origin procedures before applying a preference. GTI can assist with product-level market and competitor assessments. A market comparison should also separate goods covered by the framework from services, procurement or regulatory commitments that may follow different implementation tracks."
       ]
     }
   ],
@@ -3684,7 +3684,7 @@ export const articles: Article[] = [
       "heading": "What Indian exporters and importers should prepare now",
       "paragraphs": [
         "Exporters should identify priority EU-bound products at the correct HS/CN level and record current import duties, competitor origins, product standards and trade-defence measures. Map material origins and manufacturing operations so the business can test the eventual product-specific rules of origin when the final text and implementation guidance are available. Keep supplier declarations, cost records and production evidence in an organised file.",
-        "Indian importers should identify EU-origin products that may be affected by India's future tariff commitments and prepare landed-cost comparisons using today's rates until commencement. Do not quote preferential duty, issue a certificate of origin or claim that a shipment qualifies before entry-into-force conditions and operational procedures are confirmed. GTI can help prepare product-wise tariff and origin-readiness assessments."
+        "Indian importers should identify EU-origin products that may be affected by India's future tariff commitments and prepare landed-cost comparisons using today's rates until commencement. Do not quote preferential duty, issue a certificate of origin or claim that a shipment qualifies before entry-into-force conditions and operational procedures are confirmed. GTI can help prepare product-wise tariff and origin-readiness assessments. Businesses should also check whether future concessions are phased, subject to tariff-rate quotas, or affected by trade-remedy measures and safeguards."
       ]
     }
   ],
@@ -3952,7 +3952,7 @@ export const articles: Article[] = [
       "heading": "Practical checks before placing or clearing orders",
       "paragraphs": [
         "Manufacturers, exporters and EU importers should confirm whether the vehicle is new, its powertrain configuration, passenger capacity, CN/TARIC code and non-preferential origin. Ask the customs broker to verify the specific quota allocation and remaining balance applicable on the planned declaration date. Keep technical specifications, production records and origin evidence consistent with the customs entry.",
-        "Indian automotive businesses should distinguish complete vehicles from components: this measure does not automatically extend to every automotive part. Importers should monitor quota use and the measure's end date, and should not describe it as a new duty. Exporters should obtain transaction-specific customs advice where classification, origin or an exclusion is uncertain. GTI can support product-classification and destination-market compliance reviews."
+        "Indian automotive businesses should distinguish complete vehicles from components: this measure does not automatically extend to every automotive part. Importers should monitor quota use and the measure's end date, and should not describe it as a new duty. Exporters should obtain transaction-specific customs advice where classification, origin or an exclusion is uncertain. GTI can support product-classification and destination-market compliance reviews. Quota availability can change as declarations are accepted, so obtain the latest customs allocation before confirming delivery and release timing."
       ]
     }
   ],
@@ -4040,7 +4040,7 @@ export const articles: Article[] = [
       "heading": "What exporters, importers and customs teams should do",
       "paragraphs": [
         "Review product masters for EU-bound goods and identify SKUs that may be affected by new or revised CN subdivisions. Ask the EU importer or customs broker to confirm the 2027 code and TARIC measures before the first relevant declaration. Update invoices, product specifications, customs instructions, ERP mappings and internal classification notes where required.",
-        "Do not apply a new code merely because an item is associated with a named sector. Compare precise legal wording and explanatory notes, and seek Binding Tariff Information where appropriate and commercially justified. Retain the rationale and supporting product information used for classification. GTI can assist with HS/CN classification reviews; final EU declarations should be confirmed with the responsible importer or customs representative."
+        "Do not apply a new code merely because an item is associated with a named sector. Compare precise legal wording and explanatory notes, and seek Binding Tariff Information where appropriate and commercially justified. Retain the rationale and supporting product information used for classification. GTI can assist with HS/CN classification reviews; final EU declarations should be confirmed with the responsible importer or customs representative. Keep the old-to-new code mapping, effective-date note and broker confirmation together so later post-clearance questions can be answered consistently."
       ]
     }
   ],
@@ -4308,7 +4308,7 @@ export const articles: Article[] = [
       "heading": "How rice exporters should prepare during consultation",
       "paragraphs": [
         "Exporters can compare current laboratory testing, batch identification, pesticide-use controls, storage practices, traceability and supplier declarations with the draft's proposed requirements. They should examine whether laboratories can test the specified analytes at proposed limits and whether mill-level records can link a tested sample to the exported consignment.",
-        "Do not stop shipments or issue new mandatory declarations solely on the basis of the draft. Continue to meet current Indian export policy and destination-market food-safety requirements. Interested stakeholders may submit evidence-based representations within the consultation period, identifying technical feasibility, sampling, testing capacity and cost implications. Monitor APEDA and the Ministry for any final notification and effective date. GTI can help review destination-market food-compliance requirements and export documentation."
+        "Do not stop shipments or issue new mandatory declarations solely on the basis of the draft. Continue to meet current Indian export policy and destination-market food-safety requirements. Interested stakeholders may submit evidence-based representations within the consultation period, identifying technical feasibility, sampling, testing capacity and cost implications. Monitor APEDA and the Ministry for any final notification and effective date. GTI can help review destination-market food-compliance requirements and export documentation. Keep existing export-policy checks and destination-market test results separate from the draft-gap assessment, so consultation preparation does not interrupt compliant shipments."
       ]
     }
   ],
@@ -4396,7 +4396,7 @@ export const articles: Article[] = [
       "heading": "Practical actions for exporters and importers",
       "paragraphs": [
         "Indian suppliers competing in the U.S. market should identify product lines where Vietnamese manufacturers are direct competitors and establish current tariff, origin, quality, logistics and price benchmarks. Importers should monitor whether the final agreement changes buyer sourcing decisions and whether new origin documentation or customs procedures will be required after implementation.",
-        "Vietnam-based manufacturers and U.S. buyers should wait for the final legal instrument and confirm product-level provisions before recalculating duties. Review origin evidence, production operations and input sourcing so any future preference can be supported. Businesses trading through ASEAN should keep each country's origin and customs requirements distinct; goods do not acquire Vietnamese origin merely by passing through Vietnam. GTI can assist with competitor and market-access assessments."
+        "Vietnam-based manufacturers and U.S. buyers should wait for the final legal instrument and confirm product-level provisions before recalculating duties. Review origin evidence, production operations and input sourcing so any future preference can be supported. Businesses trading through ASEAN should keep each country's origin and customs requirements distinct; goods do not acquire Vietnamese origin merely by passing through Vietnam. GTI can assist with competitor and market-access assessments. Suppliers should document substantial transformation and input origin, and must not change invoice origin declarations based solely on transit, relabelling or minor assembly."
       ]
     }
   ],
@@ -4484,7 +4484,7 @@ export const articles: Article[] = [
       "heading": "Practical checks for EU importers and alternative suppliers",
       "paragraphs": [
         "EU importers should review open purchase orders, goods in transit and future contracts for the covered product. Confirm Chinese origin, producer identity, exact CN/TARIC code, applicable rate and any invoice or additional-code requirements. Recalculate landed cost and discuss contractual allocation of trade-remedy duties with the supplier. Do not assume a trader or shipping country changes product origin.",
-        "Manufacturers in other countries, including India, may be asked by EU buyers to quote alternative supply. Any opportunity depends on the product meeting the same technical specifications, quality approvals, delivery capability and commercial terms. Suppliers should not claim the EU measure guarantees a market opportunity. GTI can assist with product-scope screening, buyer research and market-entry assessments."
+        "Manufacturers in other countries, including India, may be asked by EU buyers to quote alternative supply. Any opportunity depends on the product meeting the same technical specifications, quality approvals, delivery capability and commercial terms. Suppliers should not claim the EU measure guarantees a market opportunity. GTI can assist with product-scope screening, buyer research and market-entry assessments. Request technical composition certificates and producer identification before booking, because these details determine whether the goods fall within scope and which rate applies."
       ]
     }
   ],
@@ -4572,7 +4572,7 @@ export const articles: Article[] = [
       "heading": "Why Indian exporters and importers should monitor the process",
       "paragraphs": [
         "The agreement may influence competitive conditions in Australia and the EU for chemicals, automotive products, dairy and food products, industrial goods, critical raw materials and services. If EU-origin goods obtain preferential access to Australia, Indian suppliers competing in the same product segments may face different landed-cost comparisons. Improved Australian access to the EU may also affect sourcing and competition in Europe.",
-        "Indian businesses should identify product lines sold into Australia or the EU, record current tariff and origin treatment and monitor final schedules. Do not assume a product receives headline market-access treatment simply because its sector is mentioned. Verify origin, standards, certifications, procurement rules and commencement dates before revising quotations. GTI can assist with destination-market screening and competitor analysis."
+        "Indian businesses should identify product lines sold into Australia or the EU, record current tariff and origin treatment and monitor final schedules. Do not assume a product receives headline market-access treatment simply because its sector is mentioned. Verify origin, standards, certifications, procurement rules and commencement dates before revising quotations. GTI can assist with destination-market screening and competitor analysis. Monitor Council and Parliament decision records, then compare the final tariff staging and origin rules with the current Australian and EU treatment."
       ]
     }
   ],
