@@ -37,11 +37,10 @@ The script never prints OAuth tokens. If validation or API submission fails, the
 
 This integration is designed for a single authorised GTI Google account. Use the Google account that owns or has full access to the Search Console URL-prefix property https://www.globaltradeintell.com/.
 
-1. Open Google Cloud Console and create a dedicated project, for example GTI Search Console Sitemap Automation. No Google Cloud billing account or payment method is required for the Search Console API submission workflow. Do not enable billing or attach a payment method for this setup.
-2. In APIs & Services → Library, find Google Search Console API and enable it for the project.
-3. Open Google Auth Platform. For a single-user integration, select Personal mode if that option is available and appropriate for the account. Personal mode is permanently bound to the Google account that creates it and cannot later be converted to External or Internal. Do not choose External → Testing for the long-lived weekly connection: Google states that refresh tokens for External apps in Testing expire after seven days for non-basic scopes.
-4. In Google Auth Platform → Clients, create an OAuth client of type Desktop app. This local desktop client is used only once to obtain Anil's consent and a refresh token. The weekly GitHub Action will use the resulting token without opening a browser.
-5. Confirm that the Google account used in the OAuth consent flow has access to the exact Search Console property https://www.globaltradeintell.com/. The Search Console API requires an authorised Google user; a Cloud project or OAuth client alone does not grant site access.
+1. The daily read-only Google Search Console monitoring integration is already active. Its existing GitHub Actions secrets are `GSC_MONITOR_OAUTH_CLIENT_ID` and `GSC_MONITOR_OAUTH_REFRESH_TOKEN`.
+2. Reuse that same Desktop OAuth client ID for the sitemap-write consent. Do not create another Google Cloud project or OAuth client solely for sitemap submission. The existing monitor refresh token is read-only and must remain unchanged.
+3. The sitemap workflow needs a separate refresh token with the broader `https://www.googleapis.com/auth/webmasters` scope. The local helper below requests this scope. Keep the read-only `webmasters.readonly` token for daily monitoring and use the new write-enabled token only for the sitemap workflow.
+4. Confirm that the Google account used in the OAuth consent flow has access to the exact Search Console property https://www.globaltradeintell.com/. No billing account or payment method is required for this Search Console API submission workflow.
 
 Google references:
 - Search Console API authorization: https://developers.google.com/webmaster-tools/v1/how-tos/authorizing
@@ -53,16 +52,15 @@ Google references:
 
 Do not send credentials to ChatGPT and do not add them to the repository.
 
-1. Download or clone the GTI repository to your computer and open a terminal in its root folder.
-2. Ensure Python 3 is installed.
-3. Run:
+1. Use the existing local GTI repository copy and ensure Python 3 is installed.
+2. Run:
 
    python scripts/authorize-google-search-console.py
 
-4. Enter the OAuth Desktop client ID when prompted. Enter the optional client secret only if Google issued one for that client.
-5. A browser window opens. Sign in with the Google account that owns the GTI Search Console property and approve the requested webmasters scope.
-6. The helper receives the OAuth response on a temporary loopback port on your computer, exchanges it using PKCE, and prints the client ID and refresh token to the local terminal. It does not save them to a file.
-7. Keep the terminal output private. If the token is exposed, revoke the application's access in your Google Account and create a replacement.
+3. Enter the same OAuth Desktop client ID already used for the working read-only monitor. Enter the optional client secret only if Google issued one for that client.
+4. A browser window opens. Sign in with the same Google account that owns the GTI Search Console property and approve the requested `webmasters` (read/write) scope.
+5. The helper receives the OAuth response on a temporary loopback port on your computer, exchanges it using PKCE, and prints the client ID and new write-capable refresh token to the local terminal. It does not save them to a file. Do not replace the existing `GSC_MONITOR_OAUTH_REFRESH_TOKEN` read-only token.
+6. Keep the terminal output private. If the new token is exposed, revoke the application's access in your Google Account and create a replacement.
 
 The helper uses the Desktop-app loopback OAuth flow and PKCE. Google continues to support loopback redirects for Desktop app clients on Windows, macOS and Linux.
 
@@ -78,11 +76,11 @@ Add:
 
 | Secret name | Value |
 |---|---|
-| GSC_OAUTH_CLIENT_ID | OAuth Desktop client ID printed by the local helper |
-| GSC_OAUTH_REFRESH_TOKEN | Refresh token printed by the local helper |
-| GSC_OAUTH_CLIENT_SECRET | Optional; add only if a client secret was issued |
+| GSC_OAUTH_REFRESH_TOKEN | New refresh token printed by the helper after granting the `webmasters` scope |
+| GSC_OAUTH_CLIENT_ID | Optional override. The workflow falls back to the existing `GSC_MONITOR_OAUTH_CLIENT_ID` |
+| GSC_OAUTH_CLIENT_SECRET | Optional override. The workflow falls back to `GSC_MONITOR_OAUTH_CLIENT_SECRET` when available |
 
-Do not add these values as repository variables. Do not put them in source files, workflow YAML, commit messages or chat messages. GitHub encrypts repository secrets and exposes them to the workflow only through the secrets context.
+For the current GTI repository, the only new required secret is the write-capable `GSC_OAUTH_REFRESH_TOKEN`. The workflow reuses the already-configured monitor OAuth client ID by default. Do not add tokens as repository variables or put them in source files, workflow YAML, commit messages or chat messages. GitHub encrypts repository secrets and exposes them to the workflow only through the secrets context. The existing read-only monitor token remains separate and unchanged.
 
 ## First submission and test
 
@@ -112,7 +110,7 @@ Vercel's GitHub integration can send deployment_status events; if those events h
 - Required Google scope: https://www.googleapis.com/auth/webmasters. Google documents this as Search Console read/write access; the read-only webmasters.readonly scope cannot submit a sitemap.
 - The Google scope is account-level rather than limited to one website. The submitted site and sitemap URLs are hard-coded in this script to the GTI www property; the code does not list, inspect or mutate other properties.
 - The workflow uses only the GitHub Actions default token with contents: read. It does not write to the repository.
-- OAuth credentials exist only in GitHub Actions secrets and on the local computer during the one-time consent step.
+- The read-only monitor OAuth credentials remain in the `GSC_MONITOR_*` GitHub Actions secrets. The new write-capable refresh token is stored separately as `GSC_OAUTH_REFRESH_TOKEN`; the workflow falls back to the monitor's client ID and optional client secret. The token itself exists only in GitHub Actions secrets and briefly on the local computer during consent.
 - No service-account private key, GitHub personal access token, Vercel API token, BigQuery dataset, paid intermediary, Google Cloud billing account or payment method is required.
 - The Google Search Console API is quota-limited. This workflow makes one sitemap PUT and one sitemap GET after an eligible article deployment.
 
