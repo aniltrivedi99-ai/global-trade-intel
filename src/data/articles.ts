@@ -4845,4 +4845,82 @@ export const articles: Article[] = [
   ]
 },
 
+
+{
+  slug: "india-dgft-it-hardware-import-management-system-2027",
+  title: "India's DGFT Sets 2027 Authorisation Process for Restricted IT Hardware Imports",
+  excerpt: "DGFT Policy Circular No. 03/2026-27 sets the 2027 application window and authorisation validity for restricted laptops, tablets, servers and specified computers under the Import Management System.",
+  category: "Compliance",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: aiTradeDataImg,
+  imageAvif: aiTradeDataAvif,
+  imageWebp: aiTradeDataWebp,
+  imageAlt: "IT hardware procurement and import compliance planning for laptops, tablets and servers",
+  seoTitle: "DGFT IT Hardware Import Authorisation 2027",
+  seoDescription: "DGFT's 2027 IT hardware Import Management System runs from 23 December 2026 to 15 December 2027. Check validity, covered products and importer actions.",
+  searchKeywords: [
+    "DGFT IT hardware import authorisation 2027",
+    "Import Management System laptops tablets servers India",
+    "Policy Circular 03/2026-27 DGFT",
+    "restricted IT hardware imports HSN 8471",
+    "India laptop server import licence 2027"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "6 min",
+  content: [],
+  sections: [
+    {
+      id: "dgft-ims-2027-procedure",
+      heading: "DGFT opens the 2027 Import Management System window",
+      paragraphs: [
+        "The Directorate General of Foreign Trade (DGFT) issued Policy Circular No. 03/2026-27 dated 21 December 2026, prescribing the procedure for the Import Management System (IMS) for restricted IT hardware during calendar year 2027. The circular continues the authorisation framework for specified products under HSN 8471. It does not remove the restricted-import policy; importers must obtain the applicable authorisation unless a notified exemption applies.",
+        "The 2027 application portal opened on 23 December 2026 and is scheduled to remain available until 15 December 2027. Authorisations issued under the system are valid from 1 January to 31 December 2027. DGFT permits multiple applications during the year and allows amendment requests during the validity of an authorisation. The circular also states that MeitY may undertake a mid-term review and that DGFT may amend or withdraw the procedure based on policy requirements."
+      ]
+    },
+    {
+      id: "dgft-ims-2027-products",
+      heading: "Which products and importers are affected?",
+      paragraphs: [
+        "The procedure covers laptops, tablets, all-in-one personal computers, ultra-small form-factor computers and servers falling within the specified HSN 8471 scope. The underlying restriction originated in DGFT Notification No. 23/2023 and related amendments. Importers should check the precise ITC(HS) tariff item and policy condition rather than rely only on a commercial product name.",
+        "The original restriction contains defined exemptions, including limited personal imports, specified research and development or testing consignments, repair-and-return cases and certain equipment that is an essential part of a capital good. DGFT's earlier Policy Circular No. 06/2023-24 also clarified that certain SEZ and EOU/EHTP/STPI/BTP units may import the specified hardware without restricted-import authorisation for captive consumption, and that spares, parts, assemblies and components are not covered by the same restriction. These exemptions are conditional; importers should verify the current notification wording and their exact use case before relying on them."
+      ]
+    },
+    {
+      id: "dgft-ims-2027-importer-checklist",
+      heading: "Practical checklist before placing 2027 import orders",
+      paragraphs: [
+        "First, map each product model and configuration to the correct ITC(HS) classification and confirm whether it falls within the restricted list. Second, identify whether the importer qualifies for a specific exemption and retain the supporting evidence, such as end-use, captive-consumption or repair documentation. Third, submit the IMS application with quantities and other required details early enough to align authorisation validity with the planned Bill of Entry. Fourth, monitor the authorisation for amendments and ensure the quantity, product description and validity period match the shipment documents.",
+        "Importers should not assume that a 2026 authorisation automatically covers 2027 imports. Confirm the applicable 2027 authorisation before shipment and coordinate the authorisation details with the customs broker. GTI can assist with import-policy review, documentation readiness and shipment-side compliance coordination; the final classification and eligibility decision should be supported by the applicable tariff entries and DGFT instruments."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "When can importers apply for the 2027 IT hardware authorisation?",
+      answer: "The portal opened on 23 December 2026 and is scheduled to remain open until 15 December 2027."
+    },
+    {
+      question: "How long is a 2027 IMS authorisation valid?",
+      answer: "The circular states that authorisations issued under the system are valid from 1 January to 31 December 2027."
+    },
+    {
+      question: "Can an importer submit more than one application?",
+      answer: "Yes. DGFT's 2027 procedure permits multiple applications during the year and allows amendment requests during the authorisation's validity."
+    },
+    {
+      question: "Are all IT products under HSN 8471 restricted?",
+      answer: "No. The restriction applies to specified product descriptions and tariff items. Importers must check the exact ITC(HS) entry, policy condition and any applicable exemption."
+    }
+  ],
+  sources: [
+    { label: "DGFT — Policy Circular No. 03/2026-27, 21 December 2026 (2027 IMS procedure)", url: "https://content.dgft.gov.in/Website/dgftprod/c3f51fab-92d3-4936-bded-251787ab6f80/Policy%20circular%20no.%2003%20dated%2021.12.2026.pdf" },
+    { label: "DGFT — Notification No. 23/2023, 3 August 2023 (restricted IT hardware policy)", url: "https://content.dgft.gov.in/Website/dgftprod/92df276a-d49b-43b5-809b-ea2a3ff8c481/Notification%20No.%2023%20dated%2003.08.2023%20Eng-1%20%281%29.pdf" },
+    { label: "DGFT — Policy Circular No. 06/2023-24, 19 October 2023 (IMS clarifications)", url: "https://content.dgft.gov.in/Website/dgftprod/7d029b5d-3992-4034-891d-13a3a69aaa64/Policy%20Circular%2006%20dated%2019-10-2023-.pdf" },
+    { label: "GTI Services — Import compliance and documentation advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+
 ];
