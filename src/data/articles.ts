@@ -5077,4 +5077,159 @@ export const articles: Article[] = [
   ]
 },
 
+
+{
+  slug: "australia-mars-vessel-reporting-bwms-24-7-contact-requirements-2027",
+  title: "Australia Updates MARS Vessel Reporting and 24/7 Contact Requirements for 2027",
+  excerpt: "DAFF has updated accepted ballast-water management system lists and MARS reporting forms, while a separate notice changes the prescribed 24/7 contact details for international vessel and aircraft operators. The contact update must be supplied by 15 March 2027.",
+  category: "Compliance",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: supplyChainImg,
+  imageAvif: supplyChainAvif,
+  imageWebp: supplyChainWebp,
+  imageAlt: "International vessel and maritime biosecurity reporting documentation",
+  seoTitle: "Australia MARS Vessel Reporting and 24/7 Contacts 2027",
+  seoDescription: "Australia's DAFF updated MARS ballast-water reporting lists and 24/7 contact requirements. See the 15 March 2027 deadline and vessel operator actions.",
+  searchKeywords: [
+    "Australia MARS vessel reporting changes 2027",
+    "DAFF Notice 212-2026 ballast water management systems",
+    "Australia 24/7 contact information vessel operators",
+    "DAFF Notice 210-2026 15 March 2027",
+    "Australian vessel pre-arrival reporting MARS"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "6 min",
+  content: [],
+  sections: [
+    {
+      id: "australia-mars-bwms-updates",
+      heading: "MARS and ballast-water reporting lists updated",
+      paragraphs: [
+        "Australia's Department of Agriculture, Fisheries and Forestry (DAFF) issued Industry Advice Notice 212-2026 on 22 December 2026. It updates accepted ballast-water management system (BWMS) lists used in the Maritime and Aircraft Reporting System (MARS) and the offline Ballast Water Report. The changes align the list with systems that have received type-approval certification under International Maritime Organization requirements. Several systems have been renamed, new systems added and some entries consolidated or removed.",
+        "The notice affects shipping agents and operators of commercial maritime conveyances required to submit pre-arrival information, as well as non-commercial vessel owners and agents. Operators should use the exact BWMS name shown on the type-approval certificate when completing the Ballast Water Report. Vessels with a system approved under the BWMS Code (MEPC.300(72)) must carry a copy of the type-approval certificate on board. DAFF also updated offline forms and reference lists for shipping agents, Australian and international ports and countries."
+      ]
+    },
+    {
+      id: "australia-24-7-contact-requirement",
+      heading: "Separate 24/7 contact-information requirement: deadline 15 March 2027",
+      paragraphs: [
+        "DAFF Notice 210-2026, dated 21 December 2026, explains a change to the prescribed contact information required under section 47 of the Biosecurity Act 2015 and Regulation 6 of the Biosecurity (Human Health) Regulations 2026. It applies to international aircraft operators, non-commercial vessel operators, cruise vessel operators and shipping agents representing international commercial and non-commercial vessels arriving in or departing from Australian territory.",
+        "The required details are the operator's name and phone number, its business address (where it has an Australian business address), and the nominated individual's job title and contact details. The nominated person does not have to be the same individual physically available around the clock; the contact details must enable the department to reach the person performing that role at any time. Operators must email the details to Humanbiosecurity@health.gov.au by 15 March 2027, use the subject line 'international operator 24/7 contact', and keep the information current."
+      ]
+    },
+    {
+      id: "australia-vessel-operator-checklist",
+      heading: "Practical checks for vessel masters and shipping agents",
+      paragraphs: [
+        "Download the current MARS Pre-Arrival Report and Ballast Water Report forms rather than reusing saved copies. Confirm that the selected BWMS name matches the type-approval certificate and that the relevant certificate is available on board. Check port, country and agency entries before submitting offline data into MARS. Keep the Biosecurity Status Document and current contact details available to the operations team.",
+        "Separately, identify the nominated role for 24/7 human-biosecurity contact, confirm that the listed phone and contact route are monitored, and submit the required information before 15 March 2027. These are separate notices with different compliance actions: the BWMS changes affect vessel reporting data, while the contact notice concerns human-biosecurity communication. GTI can help shipping and import teams review documentation readiness; confirm vessel-specific directions with DAFF and the relevant Australian authorities."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "What changed in DAFF Notice 212-2026?",
+      answer: "DAFF updated accepted ballast-water management system names, added and consolidated entries, and refreshed MARS offline forms and reference lists for ports, countries and shipping agents."
+    },
+    {
+      question: "When must the updated 24/7 contact information be provided?",
+      answer: "DAFF Notice 210-2026 sets 15 March 2027 as the deadline for the prescribed contact details."
+    },
+    {
+      question: "Does one named individual have to be personally available 24 hours a day?",
+      answer: "No. The nominated role must be reasonably contactable at any time; the same person does not have to be available 24/7."
+    },
+    {
+      question: "Where should the 24/7 contact details be sent?",
+      answer: "Email the required details to Humanbiosecurity@health.gov.au with the subject line 'international operator 24/7 contact'."
+    }
+  ],
+  sources: [
+    { label: "DAFF — Industry Advice Notice 212-2026, 22 December 2026", url: "https://www.agriculture.gov.au/biosecurity-trade/import/industry-advice/2026/212-2026" },
+    { label: "DAFF — Industry Advice Notice 210-2026, 21 December 2026", url: "https://www.agriculture.gov.au/biosecurity-trade/import/industry-advice/2026/210-2026" },
+    { label: "DAFF — MARS User Guide for International Vessels", url: "https://www.agriculture.gov.au/sites/default/files/documents/mars-user-guide.pdf" },
+    { label: "Related GTI Insight — 2027 Flighted Spongy Moth vessel surveillance", url: "https://www.globaltradeintell.com/insights/australia-flighted-spongy-moth-vessel-surveillance-2027" },
+    { label: "GTI Services — International trade and compliance advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+{
+  slug: "australia-first-point-entry-biosecurity-training-deadline-2026",
+  title: "Australia's First-Point-of-Entry Biosecurity Training Deadline Is 31 December 2026",
+  excerpt: "DAFF reminds Australian seaport and airport operators that workers interacting with international arrivals must complete the relevant biosecurity awareness training by 31 December 2026. Learnhub registration processing is affected by the year-end shutdown.",
+  category: "Compliance",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: supplyChainImg,
+  imageAvif: supplyChainAvif,
+  imageWebp: supplyChainWebp,
+  imageAlt: "Australian seaport first point of entry and biosecurity compliance operations",
+  seoTitle: "Australia FPOE Biosecurity Training Deadline 31 Dec 2026",
+  seoDescription: "DAFF Notice 211-2026 reminds Australian first-point-of-entry operators to complete biosecurity awareness training by 31 December 2026, with year-end registration delays.",
+  searchKeywords: [
+    "Australia first point of entry biosecurity training deadline",
+    "DAFF Notice 211-2026 FPOE training",
+    "Australian seaport airport biosecurity awareness training",
+    "FPOE Learnhub registration December 2026",
+    "Australia port operator biosecurity compliance"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "5 min",
+  content: [],
+  sections: [
+    {
+      id: "australia-fpoe-training-deadline",
+      heading: "DAFF reiterates the 31 December 2026 training deadline",
+      paragraphs: [
+        "The Australian Department of Agriculture, Fisheries and Forestry (DAFF) issued Industry Advice Notice 211-2026 on 22 December 2026 to remind first points of entry (FPOE) operators about biosecurity awareness training for 2027. The notice applies to port and airport authorities, military bases, fixed-base operators, wharf and terminal operators, and marina operators that facilitate international arrivals.",
+        "DAFF says its online FPOE biosecurity awareness packages for seaports and landing places were updated on 5 January 2026. Workers, including employees, contractors and other individuals who may interact with international vessels, aircraft or goods, must complete the training relevant to their workplace. Staff working at both a seaport and an airport may need to complete both packages. Workers who do not interact with international arrivals would not normally be required to complete the training."
+      ]
+    },
+    {
+      id: "australia-fpoe-registration-pause",
+      heading: "Year-end registration processing pause and operator responsibility",
+      paragraphs: [
+        "The notice states that workers must complete the applicable training by 31 December 2026 to maintain compliance with FPOE biosecurity risk-management requirements. Port or airport operators unable to meet the deadline must notify DAFF as soon as practicable at biosecurityfirstpoints@aff.gov.au to establish an appropriate action plan. The notice also warns that Learnhub registrations may not be processed between close of business on 24 December 2026 and Monday 4 January 2027 because of the department's year-end shutdown.",
+        "Workers register through DAFF's Learnhub platform, provide their role and work-location details, complete the applicable package and retain their completion certificate. DAFF says training is provided at no cost to learners or FPOE operators. Learnhub access expires after 60 days of inactivity, so operators should retain records and ensure new starters receive the required training."
+      ]
+    },
+    {
+      id: "australia-fpoe-operator-actions",
+      heading: "What seaport and airport operators should do immediately",
+      paragraphs: [
+        "Identify every work role that may interact with international arrivals, goods or conveyances. Map personnel to the seaport or airport package, check completion status and retain certificates. Where registration or completion is delayed because of the shutdown, document the affected workers and contact DAFF promptly to establish the appropriate action plan rather than assuming that the deadline has automatically been extended.",
+        "Integrate the training into workplace induction and contractor onboarding. The operator remains responsible for ensuring that relevant personnel understand and comply with biosecurity procedures. FPOE determinations are legislative instruments under the Biosecurity Act 2015; the training requirement forms part of the operational framework and does not replace other import conditions, approved-arrangement obligations or vessel/aircraft directions. GTI can help trade and logistics teams review destination-market documentation and operational readiness, while FPOE operators should confirm their training and site-specific obligations directly with DAFF."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "Who must complete Australia's FPOE biosecurity awareness training?",
+      answer: "Workers who may interact with international vessels, aircraft or goods at first-point-of-entry seaports and airports must complete the training applicable to their workplace."
+    },
+    {
+      question: "What is the deadline?",
+      answer: "DAFF Notice 211-2026 reiterates 31 December 2026 as the completion deadline."
+    },
+    {
+      question: "What if a worker cannot register during the year-end shutdown?",
+      answer: "DAFF says Learnhub registrations may not be processed from close of business on 24 December 2026 to 4 January 2027. Operators unable to meet the deadline should notify DAFF as soon as practicable to establish an action plan."
+    },
+    {
+      question: "Is the training paid?",
+      answer: "DAFF states that the FPOE awareness training is provided at no cost to learners or first points of entry operators."
+    }
+  ],
+  sources: [
+    { label: "DAFF — Industry Advice Notice 211-2026, 22 December 2026", url: "https://www.agriculture.gov.au/biosecurity-trade/import/industry-advice/2026/211-2026" },
+    { label: "DAFF — First points of entry: information for Australian seaport and airport operators", url: "https://www.agriculture.gov.au/biosecurity-trade/aircraft-vessels-military/vessels/first-point-entry-and-non-first-point-entry/fpoe-seaport-airport-operators" },
+    { label: "DAFF — FPOE Biosecurity Awareness Training registration", url: "https://learnhub.agriculture.gov.au/register?tenancyId=87" },
+    { label: "GTI Services — International trade and compliance advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+
 ];
