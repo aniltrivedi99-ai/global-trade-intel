@@ -5228,6 +5228,8 @@ export const articles: Article[] = [
     { label: "DAFF — Industry Advice Notice 211-2026, 22 December 2026", url: "https://www.agriculture.gov.au/biosecurity-trade/import/industry-advice/2026/211-2026" },
     { label: "DAFF — First points of entry: information for Australian seaport and airport operators", url: "https://www.agriculture.gov.au/biosecurity-trade/aircraft-vessels-military/vessels/first-point-entry-and-non-first-point-entry/fpoe-seaport-airport-operators" },
     { label: "DAFF — FPOE Biosecurity Awareness Training registration", url: "https://learnhub.agriculture.gov.au/register?tenancyId=87" },
+    { label: "Related GTI Insight — Australia MARS vessel reporting and 24/7 contact updates", url: "https://www.globaltradeintell.com/insights/australia-mars-vessel-reporting-bwms-24-7-contact-requirements-2027" },
+    { label: "Related GTI Insight — Australia 2027 Flighted Spongy Moth vessel surveillance", url: "https://www.globaltradeintell.com/insights/australia-flighted-spongy-moth-vessel-surveillance-2027" },
     { label: "GTI Services — International trade and compliance advisory", url: "https://www.globaltradeintell.com/services" }
   ]
 },
