@@ -4612,9 +4612,7 @@ export const articles: Article[] = [
       "url": "https://www.globaltradeintell.com/services"
     }
   ]
-}
-
-
+},
 {
   slug: "eu-pharmaceutical-legislation-2026-entry-into-force-implementation",
   title: "EU Pharmaceutical Reform Enters into Force: What Medicine Suppliers Should Prepare",
