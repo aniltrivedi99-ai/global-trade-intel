@@ -4614,4 +4614,237 @@ export const articles: Article[] = [
   ]
 }
 
+
+{
+  slug: "eu-pharmaceutical-legislation-2026-entry-into-force-implementation",
+  title: "EU Pharmaceutical Reform Enters into Force: What Medicine Suppliers Should Prepare",
+  excerpt: "The EU's new human-medicines framework entered into force on 23 December 2026, but most provisions apply later. Manufacturers, marketing-authorisation holders and suppliers should map the phased implementation rather than treat the entire reform as immediately applicable.",
+  category: "Compliance",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: euRegulationsImg,
+  imageAvif: euRegulationsAvif,
+  imageWebp: euRegulationsWebp,
+  imageAlt: "European medicines regulatory documents and pharmaceutical supply chain planning",
+  seoTitle: "EU Pharmaceutical Reform 2026: Implementation Timeline",
+  seoDescription: "Understand the EU human-medicines reform that entered into force on 23 December 2026, its phased application dates and practical preparation for suppliers.",
+  searchKeywords: [
+    "EU pharmaceutical legislation 2026",
+    "Regulation EU 2026/2648 implementation date",
+    "Directive EU 2026/2649 medicines",
+    "EU medicines shortage prevention obligations",
+    "EU pharmaceutical suppliers compliance 2028"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "6 min",
+  content: [],
+  sections: [
+    {
+      id: "eu-pharma-reform-entry-into-force",
+      heading: "Entry into force is not the same as full application",
+      paragraphs: [
+        "The EU's reformed human-medicines framework entered into force on 23 December 2026. It consists principally of Regulation (EU) 2026/2648, covering authorisation and supervision of medicinal products for human use and the European Medicines Agency, and Directive (EU) 2026/2649, establishing the Union code for human medicines. Both texts were published in the Official Journal on 3 December 2026. The reform replaces major parts of the previous EU pharmaceutical framework and also amends related legislation.",
+        "Businesses should not interpret 23 December as the date when every new requirement became operational. The legislation uses a phased timetable. Some measures apply immediately, while other provisions begin after six or twelve months and the general application of the Regulation is scheduled for 24 December 2028. The Directive also requires Member States to align national law during the implementation period."
+      ]
+    },
+    {
+      id: "eu-pharma-reform-phased-timeline",
+      heading: "What applies first, and what follows later?",
+      paragraphs: [
+        "The European Commission and EMA identify immediate provisions that include regulatory sandboxes, selected antimicrobial-resistance incentives and subscription arrangements, certain security-of-supply measures, international regulatory cooperation and EMA grants. Shortage-monitoring and management provisions are scheduled to apply six months after entry into force, while specified access provisions for new medicines follow after twelve months. The general application date for the Regulation is 24 December 2028. Certain orphan-medicine register and legacy-product environmental assessment provisions follow later.",
+        "The EMA's 8 December FAQ explains that the Commission, EMA and national authorities are still developing guidance, delegated and implementing acts, and the practical systems needed for consistent application. The FAQ is expressly not exhaustive or definitive guidance. Companies should therefore track later official guidance rather than infer detailed operating procedures from high-level summaries."
+      ]
+    },
+    {
+      id: "eu-pharma-reform-supplier-actions",
+      heading: "Practical preparation for manufacturers, exporters and EU importers",
+      paragraphs: [
+        "EU marketing-authorisation holders and responsible operators should map each product and activity against the legal text, identify which obligations apply immediately or on later dates, and assign responsibility for regulatory submissions, shortage notifications, supply-continuity planning and environmental information. The EMA describes stronger expectations around continuity of supply, advance notification of shortages or withdrawals, and shortage-prevention plans for prescription medicines; the precise duties and dates must be checked against the applicable provisions.",
+        "Manufacturers and exporters outside the EU are not automatically subject to every obligation imposed on EU marketing-authorisation holders. However, EU customers may request stronger evidence on manufacturing continuity, product information, environmental assessments, quality systems and shortage-risk controls. Review technical agreements and supply contracts, confirm who holds each regulatory responsibility, and avoid promising compliance based only on a summary. GTI can assist with trade-side market-access and supplier-document readiness reviews; product authorisation and legal interpretation should remain with qualified regulatory specialists."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "Did the entire EU pharmaceutical reform apply on 23 December 2026?",
+      answer: "No. The legislation entered into force on that date, but application is phased. The general application date for the Regulation is 24 December 2028, with some provisions applying earlier."
+    },
+    {
+      question: "Which EU medicines are covered?",
+      answer: "The framework concerns medicinal products for human use. The exact scope, exclusions and obligations must be checked in Regulation (EU) 2026/2648 and Directive (EU) 2026/2649."
+    },
+    {
+      question: "Are non-EU exporters directly responsible for every new EU obligation?",
+      answer: "Not necessarily. Many duties attach to EU marketing-authorisation holders or other defined operators. Non-EU suppliers should confirm their role and contractual responsibilities with their EU customers."
+    },
+    {
+      question: "Where should businesses monitor implementation guidance?",
+      answer: "Use the European Commission's pharmaceutical legislation implementation page and the EMA's dedicated reform pages and guidance updates."
+    }
+  ],
+  sources: [
+    { label: "European Commission — New EU pharmaceutical legislation and key dates", url: "https://health.ec.europa.eu/medicinal-products/new-eu-pharmaceutical-legislation-2026_en" },
+    { label: "European Medicines Agency — New EU pharmaceutical legislation and implementation timeline", url: "https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation" },
+    { label: "EUR-Lex — Directive (EU) 2026/2649", url: "https://eur-lex.europa.eu/eli/dir/2026/2649/oj" },
+    { label: "EUR-Lex — Regulation (EU) 2026/2648", url: "https://eur-lex.europa.eu/eli/reg/2026/2648/oj" },
+    { label: "EMA — FAQ on the reform of EU pharmaceutical legislation, 8 December 2026", url: "https://www.ema.europa.eu/en/documents/other/frequently-asked-questions-faq-reform-eu-pharmaceutical-legislation_en.pdf" },
+    { label: "GTI Services — International trade and compliance advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+{
+  slug: "australia-flighted-spongy-moth-vessel-surveillance-2027",
+  title: "Australia Begins 2027 Flighted Spongy Moth Vessel Surveillance from 1 January",
+  excerpt: "Australia's biosecurity authority will run heightened Flighted Spongy Moth Complex surveillance from 1 January to 31 May 2027. Vessel masters and shipping agents should prepare for targeted questionnaires and possible inspection directions.",
+  category: "Compliance",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: supplyChainImg,
+  imageAvif: supplyChainAvif,
+  imageWebp: supplyChainWebp,
+  imageAlt: "Cargo vessel and containers prepared for Australian maritime biosecurity checks",
+  seoTitle: "Australia 2027 Flighted Spongy Moth Vessel Checks",
+  seoDescription: "Australia's DAFF starts seasonal Flighted Spongy Moth vessel surveillance on 1 January 2027. See MARS questionnaire, inspection and pre-arrival actions.",
+  searchKeywords: [
+    "Australia Flighted Spongy Moth 2027",
+    "Australia vessel biosecurity inspection January 2027",
+    "DAFF notice 213-2026 FSMC",
+    "MARS FSMC questionnaire shipping agents",
+    "Australian seasonal pest vessel surveillance"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "6 min",
+  content: [],
+  sections: [
+    {
+      id: "australia-fsmc-2027-surveillance",
+      heading: "Seasonal surveillance starts on 1 January 2027",
+      paragraphs: [
+        "Australia's Department of Agriculture, Fisheries and Forestry (DAFF) issued Industry Advice Notice 213-2026 on 23 December 2026, confirming the start of its 2027 heightened vessel-surveillance period for Flighted Spongy Moth Complex (FSMC), previously referred to as Asian Gypsy Moth. The surveillance window is scheduled to run from 1 January to 31 May 2027. The notice is directed to vessel masters and shipping agents representing international commercial and non-commercial vessels seeking Australian biosecurity clearance.",
+        "The measure is a seasonal biosecurity assessment and inspection programme, not a blanket import ban or a new tariff. FSMC may be carried on vessel hulls and rigging, cargo containers and vehicles. DAFF says the aim is to identify and manage pest risks before arrival where possible, reducing the need for more extensive intervention after a vessel reaches Australia."
+      ]
+    },
+    {
+      id: "australia-fsmc-mars-process",
+      heading: "How the targeted vessel process works",
+      paragraphs: [
+        "After pre-arrival reporting is submitted, the Maritime and Aircraft Reporting System (MARS) will email a FSMC questionnaire to vessels selected for further assessment. The vessel master or shipping agent should complete the questionnaire and monitor communications from DAFF's National Maritime Centre. If an inspection or a specific risk-mitigation measure is required, the direction will be communicated through the Biosecurity Status Document issued via MARS.",
+        "DAFF asks masters and crew to remain vigilant for FSMC and report suspected detections promptly. The authority also reminds vessel operators to read and retain the current Biosecurity Status Document on board and report relevant changes during the voyage. Seasonal assessment and inspection activities are chargeable under DAFF's charging arrangements, so operators should factor possible inspection costs and operational time into voyage planning."
+      ]
+    },
+    {
+      id: "australia-fsmc-practical-checklist",
+      heading: "Actions for shipping agents, carriers and cargo interests",
+      paragraphs: [
+        "Before a vessel departs for Australia, confirm that the required pre-arrival report has been lodged in MARS and that the contact details for the master and shipping agent are current. Review the vessel's route and seasonal exposure, inspect accessible hull, rigging, deck, cargo and container areas for hitchhiking pests, and ensure the crew knows the reporting procedure. Where a vessel receives an FSMC questionnaire, return it accurately and within the requested timeframe.",
+        "Cargo owners and importers should coordinate with the carrier and agent rather than assume that every shipment will be inspected or that every vessel will receive the questionnaire. Keep the latest Biosecurity Status Document and any directions available to the operational team. If a suspected pest is found, follow DAFF's containment and reporting instructions and seek specialist advice before handling specimens. GTI can help importers review destination-market and shipping-document readiness, while vessel-specific biosecurity directions should be confirmed directly with DAFF."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "When does Australia's 2027 FSMC surveillance period run?",
+      answer: "DAFF schedules the heightened surveillance window from 1 January through 31 May 2027."
+    },
+    {
+      question: "Will every vessel receive an FSMC questionnaire?",
+      answer: "No. MARS emails the questionnaire to vessels targeted after pre-arrival reporting. DAFF communicates any inspection or mitigation directions through the Biosecurity Status Document."
+    },
+    {
+      question: "Does the notice impose a new import tariff or blanket cargo restriction?",
+      answer: "No. It concerns seasonal vessel biosecurity surveillance and possible inspection or mitigation measures."
+    },
+    {
+      question: "Who should complete the MARS process?",
+      answer: "Vessel masters and shipping agents are responsible for the relevant pre-arrival reporting and any targeted questionnaire or directions."
+    }
+  ],
+  sources: [
+    { label: "DAFF — Industry Advice Notice 213-2026, 23 December 2026", url: "https://www.agriculture.gov.au/biosecurity-trade/import/industry-advice/2026/213-2026" },
+    { label: "DAFF — Commercial vessel biosecurity reporting", url: "https://www.agriculture.gov.au/biosecurity/avm/vessels/commercial-vessels" },
+    { label: "DAFF — Maritime and Aircraft Reporting System (MARS)", url: "https://www.agriculture.gov.au/biosecurity/avm/vessels/mars" },
+    { label: "DAFF — MARS User Guide for international vessels", url: "https://www.agriculture.gov.au/sites/default/files/documents/mars-user-guide.pdf" },
+    { label: "GTI Services — International trade and compliance advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+{
+  slug: "us-lamb-meat-global-safeguard-trq-recommendations-december-2026",
+  title: "USITC Recommends Lamb Meat Tariff-Rate Quota: Presidential Decision Pending",
+  excerpt: "The USITC recommended a four-year tariff-rate quota remedy in its global safeguard investigation of imported lamb meat. The President will decide whether any relief is imposed, so the recommendation is not yet an operative tariff.",
+  category: "Trade Policy",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: emergingMarketsImg,
+  imageAvif: emergingMarketsAvif,
+  imageWebp: emergingMarketsWebp,
+  imageAlt: "International meat trade and customs documentation for cross-border food shipments",
+  seoTitle: "US Lamb Meat Safeguard: USITC TRQ Recommendation 2026",
+  seoDescription: "The USITC proposed a four-year lamb meat tariff-rate quota on 23 December 2026. Understand the recommendation, product scope and pending presidential decision.",
+  searchKeywords: [
+    "US lamb meat safeguard investigation 2026",
+    "USITC lamb meat tariff rate quota recommendation",
+    "Section 201 lamb meat imports",
+    "US lamb imports Australia New Zealand quota",
+    "US President lamb safeguard decision January 2027"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "6 min",
+  content: [],
+  sections: [
+    {
+      id: "us-lamb-safeguard-recommendation",
+      heading: "USITC recommends a four-year remedy; it is not yet in force",
+      paragraphs: [
+        "On 23 December 2026, the United States International Trade Commission (USITC) announced remedy recommendations in its global safeguard investigation of fresh, chilled and frozen lamb meat. Three Commissioners recommended that the President consider a four-year tariff-rate quota (TRQ), with three quantity bands and additional ad valorem rates of 12.5%, 22% and 30%. The recommendation also proposes annual quota growth and country allocations reflecting historical market share, including 73% for Australia, 26% for New Zealand and 1% for all other sources.",
+        "These figures describe the Commission's recommendation, not a tariff currently payable at the US border. The President makes the final decision on whether to provide relief and, if so, its form and amount. The USITC stated that it would send its final report to the President by 11 January 2027. Importers should therefore avoid changing customs declarations or landed-cost calculations solely on the basis of the recommendation."
+      ]
+    },
+    {
+      id: "us-lamb-safeguard-product-scope",
+      heading: "Product scope and the distinction from anti-dumping duties",
+      paragraphs: [
+        "The investigation concerns fresh, chilled or frozen lamb meat. The USITC describes the proceeding as a global safeguard investigation under Section 201 of the Trade Act of 1974. Unlike anti-dumping or countervailing duty proceedings, a Section 201 safeguard does not require a finding of unfair pricing or foreign subsidies. It examines whether increased imports are a substantial cause of serious injury, or threat of serious injury, to the domestic industry producing like or directly competitive goods.",
+        "The Commission's recommendation includes details on tariff bands, country allocations, exclusions and monitoring against possible circumvention. It also recommends that the proposed additional tariffs generally not be stacked on top of other additional tariffs, subject to the stated exception for anti-dumping and countervailing duties. The final presidential action may differ from the recommendation, so the operative proclamation and customs implementation instructions will control if relief is adopted."
+      ]
+    },
+    {
+      id: "us-lamb-safeguard-business-actions",
+      heading: "What exporters and importers should do now",
+      paragraphs: [
+        "US importers of lamb meat should monitor the President's decision, the final USITC report and any subsequent Customs and Border Protection implementation notice. Review product descriptions and tariff classifications against the investigation's precise scope, and avoid assuming that other sheep meat or unrelated meat products are covered merely because they compete in the market. Australian and New Zealand exporters should follow any later quota-administration arrangements if the President adopts a TRQ.",
+        "Suppliers in other countries, including India, should treat the proceeding as a market-monitoring development rather than a confirmed new barrier or a guaranteed export opportunity. Buyers may reassess sourcing if the final measure changes relative landed costs, but actual effects will depend on the final remedy, product coverage, quota allocation and existing trade preferences. GTI can assist with market-access screening and competitor monitoring. Revisit quotations only after the final legal action and US customs guidance are published."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "Has the United States imposed the recommended lamb meat TRQ?",
+      answer: "No. The USITC made recommendations on 23 December 2026. The President retains the final decision on whether to impose relief and its form and amount."
+    },
+    {
+      question: "Which products are covered by the investigation?",
+      answer: "The USITC identifies fresh, chilled and frozen lamb meat. Businesses should check the investigation documents for the precise scope."
+    },
+    {
+      question: "What are the recommended tariff rates?",
+      answer: "The recommended TRQ has three quantity bands with rates of 12.5%, 22% and 30%. They are proposed remedy rates, not currently operative duties."
+    },
+    {
+      question: "When is the USITC report due?",
+      answer: "The USITC says it will send its final report to the President by 11 January 2027."
+    }
+  ],
+  sources: [
+    { label: "USITC — Remedy recommendations in the lamb meat safeguard investigation, 23 December 2026", url: "https://www.usitc.gov/press_room/news_release/2026/er1223_69710.htm" },
+    { label: "USITC — Lamb Meat Global Safeguard Investigation, TA-201-080", url: "https://www.usitc.gov/investigations/import_injury/fact_sheets_usitc_global_safeguard_investigations/lamb_meat_ta-201-80" },
+    { label: "USITC — What is Section 201 of the Trade Act of 1974?", url: "https://www.usitc.gov/faq/question/what_section_201_trade_act_1974.htm" },
+    { label: "GTI Services — International trade and market-access advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+
 ];
