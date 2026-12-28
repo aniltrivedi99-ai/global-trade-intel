@@ -71,3 +71,5 @@ jobs:
           test -s dist/sitemap.xml
           echo "Production-equivalent build and prerender completed."
           echo "Generated sitemap: dist/sitemap.xml"
+
+# Smoke test trigger: comment-only change to verify this pre-publication workflow executes.
