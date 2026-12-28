@@ -4997,6 +4997,7 @@ export const articles: Article[] = [
     { label: "CBIC — Notification No. 40/2026-Customs (ADD), 22 December 2026", url: "https://egazette.gov.in/WriteReadData/2026/278998.pdf" },
     { label: "DGTR — HFC Component R-125 investigation and final findings record", url: "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-hydrofluorocarbon-hfc-component-r" },
     { label: "DGTR — Final Findings, 23 September 2026 (Case AD(OI)-31/2025)", url: "https://dgtr.gov.in/sites/default/files/2026-09/Final%20Findings%20NCV_English%20-HFC%20125.pdf" },
+    { label: "Ozone Cell, MoEFCC — HFC licensing system and DGFT import/export authorisations", url: "https://ozonecell.nic.in/wp-content/uploads/2024/09/1-26th-edition-of-The-Montreal-Protocol-India%E2%80%99s-Success-Story.pdf" },
     { label: "GTI Services — Import compliance and documentation advisory", url: "https://www.globaltradeintell.com/services" }
   ]
 },
