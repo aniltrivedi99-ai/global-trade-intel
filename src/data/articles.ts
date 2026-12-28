@@ -4923,4 +4923,158 @@ export const articles: Article[] = [
   ]
 },
 
+
+{
+  slug: "india-hfc-r125-antidumping-duty-china-december-2026",
+  title: "India Imposes Five-Year Anti-Dumping Duty on HFC Component R-125 from China",
+  excerpt: "CBIC Notification No. 40/2026-Customs (ADD), dated 22 December 2026, imposes producer-specific anti-dumping duties on HFC Component R-125 of Chinese origin. The applicable amount depends on the producer and supporting invoice declaration.",
+  category: "Trade Policy",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: aiTradeDataImg,
+  imageAvif: aiTradeDataAvif,
+  imageWebp: aiTradeDataWebp,
+  imageAlt: "Refrigerant chemical supply chain and customs import documentation",
+  seoTitle: "India ADD on HFC R-125 from China: 2026 Duty Rates",
+  seoDescription: "India's 22 December 2026 notification imposes five-year anti-dumping duty on HFC R-125 from China, with producer-specific USD/MT rates and invoice conditions.",
+  searchKeywords: [
+    "India anti dumping duty HFC R-125 China",
+    "Notification 40/2026 Customs ADD HFC 125",
+    "HFC R-125 import duty India December 2026",
+    "HFC 125 producer specific anti dumping rates",
+    "HS 38276300 anti dumping duty India"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "6 min",
+  content: [],
+  sections: [
+    {
+      id: "hfc-r125-add-notification",
+      heading: "CBIC imposes anti-dumping duty from 22 December 2026",
+      paragraphs: [
+        "The Ministry of Finance issued Notification No. 40/2026-Customs (ADD) on 22 December 2026, imposing anti-dumping duty on Hydrofluorocarbon (HFC) Component R-125 originating in China and imported into India. The product is listed under tariff item 3827 63 00. The notification follows DGTR's final findings dated 23 September 2026 and imposes the duty for five years from publication in the Official Gazette, unless it is revoked, superseded or amended earlier.",
+        "R-125, also known as HFC-125 or pentafluoroethane, is used mainly as a component in refrigerant blends such as R-410 and R-407 for residential and commercial cooling applications. The duty is not a single flat rate: the Gazette specifies producer-wise amounts in US dollars per metric tonne, with a residual rate for other producers."
+      ]
+    },
+    {
+      id: "hfc-r125-duty-rates",
+      heading: "Producer-specific duty amounts and invoice declaration",
+      paragraphs: [
+        "The notified rates are USD 92/MT for Ruyuan Dongyangguang Fluorine Co., Ltd.; USD 1,254/MT for Shandong Dongyue Refrigerants Co., Ltd.; USD 743/MT for Sinochem Environmental Protection Chemicals (Taicang) Co., Ltd.; and USD 903/MT for Zibo Feiyuan Chemical Co., Ltd. The rate for any other producer from China is USD 1,335/MT. The notification also specifies USD 1,335/MT where goods originate in a country other than China but are exported from China.",
+        "For the four named producers, the individual rate is conditional on the customs authorities receiving a valid commercial invoice with a dated and signed declaration from an officer of the issuing entity certifying the quantity of R-125 sold for export to India and the Chinese manufacturer. If that invoice declaration is not presented, the residual rate for other producers applies. Importers should therefore check both actual manufacturing origin and export route, not just the country shown on the shipment documents."
+      ]
+    },
+    {
+      id: "hfc-r125-importer-actions",
+      heading: "What Indian importers should verify before filing the Bill of Entry",
+      paragraphs: [
+        "Before shipment, confirm that the goods meet the precise product description in the notification, identify the actual manufacturer, establish country of origin and country of export, and obtain the required invoice declaration where a named producer rate is claimed. Match the commercial invoice, packing list, bill of lading, certificate of origin and technical product documents. Keep the producer identity and supporting evidence available for customs verification.",
+        "The notification notes that customs classification is indicative and that duty follows the product description. It also refers to historical tariff items 2903 39 19, 2903 42 00 and 2903 44 00 in addition to the current tariff item. Do not assume a different tariff code by itself removes the measure. Importers should also check the separate DGFT import authorisation and Ozone Cell requirements applicable to restricted HFC imports. GTI can assist with import-policy and documentation-readiness reviews; confirm the final classification and assessment with the relevant customs and regulatory professionals."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "When did India's HFC R-125 anti-dumping duty take effect?",
+      answer: "Notification No. 40/2026-Customs (ADD) is dated 22 December 2026 and applies from publication in the Official Gazette."
+    },
+    {
+      question: "What is the duty rate for HFC R-125 from China?",
+      answer: "The rate is producer-specific, ranging from USD 92/MT to USD 1,335/MT. The applicable amount depends on the manufacturer and the invoice declaration condition."
+    },
+    {
+      question: "Can a named producer claim its individual rate without the prescribed invoice declaration?",
+      answer: "No. The notification makes the individual rates conditional on a valid commercial invoice with a dated and signed manufacturer declaration. Otherwise, the residual rate applies."
+    },
+    {
+      question: "Does the tariff code alone decide whether the duty applies?",
+      answer: "No. The notification says tariff classification is indicative; the product description governs the scope of the measure."
+    }
+  ],
+  sources: [
+    { label: "CBIC — Notification No. 40/2026-Customs (ADD), 22 December 2026", url: "https://egazette.gov.in/WriteReadData/2026/278998.pdf" },
+    { label: "DGTR — HFC Component R-125 investigation and final findings record", url: "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-hydrofluorocarbon-hfc-component-r" },
+    { label: "DGTR — Final Findings, 23 September 2026 (Case AD(OI)-31/2025)", url: "https://dgtr.gov.in/sites/default/files/2026-09/Final%20Findings%20NCV_English%20-HFC%20125.pdf" },
+    { label: "GTI Services — Import compliance and documentation advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+{
+  slug: "india-decor-paper-antidumping-duty-extended-june-2027",
+  title: "India Extends Anti-Dumping Duty on Chinese Decor Paper to 26 June 2027",
+  excerpt: "Notification No. 41/2026-Customs (ADD) moves the existing anti-dumping duty expiry date for specified Chinese decor paper from 26 March to 26 June 2027. It extends the existing measure; it does not create a new duty rate.",
+  category: "Trade Policy",
+  date: "Dec 28, 2026",
+  dateISO: "2026-12-28",
+  dateModifiedISO: "2026-12-28",
+  autoPublished: true,
+  image: supplyChainImg,
+  imageAvif: supplyChainAvif,
+  imageWebp: supplyChainWebp,
+  imageAlt: "Decorative laminate paper rolls in an industrial paper supply chain",
+  seoTitle: "India Extends Chinese Decor Paper ADD to June 2027",
+  seoDescription: "CBIC Notification 41/2026 extends India's existing anti-dumping duty on specified Chinese decor paper until 26 June 2027. Check product scope and importer actions.",
+  searchKeywords: [
+    "India decor paper anti dumping duty extension 2027",
+    "Notification 41/2026 Customs ADD decor paper",
+    "Chinese decor paper import duty India June 2027",
+    "decorative laminate base paper India customs",
+    "HS 4805 91 00 decor paper anti dumping"
+  ],
+  byline: "Global Trade Intell Research Desk",
+  readTime: "5 min",
+  content: [],
+  sections: [
+    {
+      id: "decor-paper-add-extension",
+      heading: "Existing duty period extended by three months",
+      paragraphs: [
+        "The Ministry of Finance issued Notification No. 41/2026-Customs (ADD) on 22 December 2026. It amends the existing anti-dumping duty notification No. 77/2021-Customs (ADD), dated 27 December 2021, by replacing the previous end date of 26 March 2027 with 26 June 2027. The notification extends the period of the existing measure; it does not announce a new duty rate or a fresh product scope.",
+        "The measure concerns specified decor paper originating in or exported from China PR. The extension follows the ongoing sunset review conducted by the Directorate General of Trade Remedies (DGTR). Importers should distinguish the Ministry of Finance's customs notification, which changes the operative expiry date, from DGTR's review process and recommendations."
+      ]
+    },
+    {
+      id: "decor-paper-product-scope",
+      heading: "Product description matters more than a broad commercial label",
+      paragraphs: [
+        "The DGTR review describes the product under consideration as uncoated paper in reel form, generally 40–130 GSM, with specified absorbency, wet tensile strength and porosity characteristics, containing titanium dioxide or pigments as filler. It is used as base paper for high-pressure or low-pressure decorative laminates and includes specified surfacing, liner, barrier, shuttering, overlay and print-base papers. Printed decor paper classifiable under heading 4811 is excluded from the described scope.",
+        "The review identifies tariff classifications including 4805 91 00 and 4802 20 90, but also states that tariff codes are indicative and the product description defines the scope. An importer should not assume that every decorative paper product is covered, or that a different tariff heading automatically excludes a product. Technical specifications and intended use need to be checked against the complete legal description."
+      ]
+    },
+    {
+      id: "decor-paper-importer-actions",
+      heading: "Practical checks for Indian importers and buyers",
+      paragraphs: [
+        "Importers should review open purchase orders and shipments scheduled between March and June 2027, confirm whether the paper matches the notified technical scope, and check the applicable producer, exporter and country conditions in the principal notification as amended. Recalculate landed cost using the current notified duty table rather than relying on an old quotation or an earlier Bill of Entry. If the product is borderline, retain its GSM, absorbency, tensile strength, porosity, filler composition, reel format and end-use records for a defensible classification and scope assessment.",
+        "The December amendment only changes the expiry date. It should not be read as a confirmation that the duty will remain in force after 26 June 2027; a further legal instrument or outcome of the review may alter the position. GTI can assist with import-side document checks and trade-remedy monitoring, while importers should confirm the current notification and assessment with their customs broker or trade-remedy adviser before shipment."
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "What date does the decor paper anti-dumping duty now run until?",
+      answer: "Notification No. 41/2026-Customs (ADD) changes the stated end date to 26 June 2027."
+    },
+    {
+      question: "Does the December notification impose a new duty rate?",
+      answer: "No. It amends the expiry date in the existing Notification No. 77/2021-Customs (ADD); it does not set a new rate."
+    },
+    {
+      question: "Are all types of decorative paper covered?",
+      answer: "No. The DGTR description is specific to uncoated paper in reel form with defined technical characteristics and includes exclusions, including printed decor paper classifiable under heading 4811."
+    },
+    {
+      question: "Are the HS codes conclusive for determining scope?",
+      answer: "No. The DGTR review says tariff codes are indicative. The detailed product description and characteristics determine whether the goods fall within the measure."
+    }
+  ],
+  sources: [
+    { label: "CBIC — Notification No. 41/2026-Customs (ADD), 22 December 2026", url: "https://egazette.gov.in/WriteReadData/2026/279008.pdf" },
+    { label: "DGTR — Decor Paper anti-dumping investigation and sunset review record", url: "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-decor-paper-originating-or" },
+    { label: "DGTR — Initiation of 2026 sunset review, 23 June 2026", url: "https://dgtr.gov.in/sites/default/files/2026-06/Initiation%20Notification%20Decor%20Paper%20English.pdf" },
+    { label: "GTI Services — Import compliance and documentation advisory", url: "https://www.globaltradeintell.com/services" }
+  ]
+},
+
 ];
